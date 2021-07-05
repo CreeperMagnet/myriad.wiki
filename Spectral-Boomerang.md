@@ -1,0 +1,1 @@
+The spectral boomerang is the glowing version of the %s, crafted with glowstone. It can pass through walls and make mobs glow, but doesn't deal any damage. Incredibly useful for finding caves.

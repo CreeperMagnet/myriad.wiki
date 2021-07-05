@@ -1,0 +1,1 @@
+The tundra keep is a heavily guarded snowy illager fort, surrounded by %s and pillagers. Inside the structure, there are several valuable loot chests, and the main treasure... %s.

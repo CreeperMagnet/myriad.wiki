@@ -1,0 +1,1 @@
+End crystals will now heal players wearing dragon heads. Guess they aren't smart enough to tell you apart from the actual dragon.

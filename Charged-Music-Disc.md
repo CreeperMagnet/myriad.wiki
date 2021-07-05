@@ -1,0 +1,1 @@
+Charged music discs are obtained from charged creepers shot and killed by skeletons or %s. They make the weather thunder when put into a jukebox.

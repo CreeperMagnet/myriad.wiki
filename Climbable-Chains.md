@@ -1,0 +1,1 @@
+Chains can now be climbed by players. Very simple feature, but fun for builds and stuff.

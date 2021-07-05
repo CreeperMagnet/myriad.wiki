@@ -1,0 +1,1 @@
+If you wear a %s and approach a witch with no other players around, they will offer you various trades, such as buying potion ingredients and selling plants and materials for spider eyes. They even sell %s!

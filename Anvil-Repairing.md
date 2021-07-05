@@ -1,0 +1,1 @@
+Anvils can now be repaired using an iron block in a smithing table. Incredibly useful, especially if you don't want to waste any iron.

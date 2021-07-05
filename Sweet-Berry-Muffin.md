@@ -1,0 +1,1 @@
+Sweet berry muffins are a tasty food item. They're also superior to eating plain sweet berries, since you can't accidentally plant them.

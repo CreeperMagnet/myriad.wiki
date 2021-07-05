@@ -1,0 +1,1 @@
+The netherite ring is the netherite version of the %s. It shares the same potion behavior as the %s and it cannot be burned in lava or fire.

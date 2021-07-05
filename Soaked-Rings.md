@@ -1,0 +1,1 @@
+%s and %s rings can be soaked in potions by dropping them in a lingering cloud or by applying a lingering potion via %s. You get a small amount of their effect on right-click, using up durability.

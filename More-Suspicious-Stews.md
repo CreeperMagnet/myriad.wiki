@@ -1,0 +1,1 @@
+You can now make suspicious stew from chorus flowers to give yourself a short amount of levitation, or with flowering azaleas to give yourself water breathing.

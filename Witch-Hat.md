@@ -1,0 +1,1 @@
+Witch hats are a fun hat you can wear to look cool. They're dropped by witches. They can also be used to disguise yourself as a witch for %s.

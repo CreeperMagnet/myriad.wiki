@@ -1,0 +1,1 @@
+The phantom item frame is an amazing tool for decoration, and another use for phantom membranes. When you place an item in it, the frame surrounding it will turn invisible, leaving only the item.

@@ -1,0 +1,1 @@
+The main fuel for the %s. It can be found by breaking amethyst buds (not budding amethyst) that are not fully grown, or by smashing any amethyst block with an %s.

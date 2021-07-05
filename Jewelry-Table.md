@@ -1,0 +1,1 @@
+Used to apply %s, and %s to %s. It requires %s in order to add these items. If you add more than 20 dust, it will make your ring pristine, doubling its stats. There is also a helpful guide on the left of its GUI.

@@ -1,0 +1,1 @@
+Iceologers are very dangerous illager magicians that can summon massive blocks of falling ice. They will freeze you directly if you decide to retreat underneath cover. They also drop %s, and spawn in the %s.

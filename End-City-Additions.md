@@ -1,0 +1,1 @@
+End city additions are special sub-sections of the end city that spawn rarely off of normal end cities. They are filled with lots of loot, including their major treasure, the %s. However, watch out for the multitudes of shulkers.

@@ -1,0 +1,1 @@
+Snails are an adorable, portable slime farm that can be picked up with buckets. When fed beetroot, they create %s for 20 minutes. They can be bred with beetroot soup to make %s. There are six variants of snails that naturally spawn.

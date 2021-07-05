@@ -1,0 +1,1 @@
+Smoldering seekers are special compasses crafted with %s that point to nether fortresses when clicked in the nether. No more searching for eons! They can also be bound to lodestones and found in ruined portal loot.

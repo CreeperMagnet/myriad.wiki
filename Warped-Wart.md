@@ -1,0 +1,1 @@
+A key ingredient in making %s. Not very useful outside of that. There's also a warped wart block recipe added, requiring 2 nether wart and 2 warped roots, which doesn't quite deserve its own entry.

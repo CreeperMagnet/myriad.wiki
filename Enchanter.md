@@ -1,0 +1,1 @@
+Enchanters are a powerful "support class" illager that help their illager friends with magic. They are also the main guardians of the %s. They're a direct port from Minecraft Dungeons.

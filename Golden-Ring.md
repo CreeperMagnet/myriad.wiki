@@ -1,0 +1,1 @@
+This ring is the gold variant of the %s, and can also be used in a %s for different outcomes, such as longer potions with lower durability.

@@ -1,0 +1,1 @@
+Golden apple pie is the golden variant of %s. It can also be eaten three times to get golden apple potion effects. Three for two. Nice! There's an enchanted variant too.

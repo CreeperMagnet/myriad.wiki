@@ -1,0 +1,1 @@
+This food item drops from zombified piglins and zoglins, and replaces their rotten flesh drop. Make sure you cook it before eating.

@@ -1,0 +1,1 @@
+The locket is a helpful enchanting tool. On right-click, it stores experience points, and when shift-right-clicked, it gives you points back. It is dropped by %s, and can be found in %s.

@@ -1,0 +1,1 @@
+Gemstones are added to %s using a %s to give them attributes. They're made by putting %s, %s, %s, %s, %s, %s, %s, or %s into a stonecutter.

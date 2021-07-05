@@ -1,0 +1,1 @@
+Peculiar berries are sold by wandering traders and by %s. If you feed them to a chicken, said chicken will rarely lay spawn eggs based on the biome or structure it's in. For example, it could lay a husk egg in the desert.

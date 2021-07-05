@@ -1,0 +1,1 @@
+Masons now sell pristine %s, while toolsmiths sell %s. Masons will also buy a random shard item from you. Additionally, as an extra improvement, villagers will now explode when they sleep in the nether or end.

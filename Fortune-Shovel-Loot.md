@@ -1,0 +1,1 @@
+Shovels enchanted with fortune will now get loot when mining sand-like blocks, such as podzol, soul sand, and mycelium. This effect also applies to the sifter %s.

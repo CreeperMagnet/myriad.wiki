@@ -1,0 +1,1 @@
+This gemstone is made from stonecutting an amethyst shard. It adds the item preservation attribute when on a %s, which makes your dropped items glow and extends their despawn times. To apply it to a ring, use a %s.

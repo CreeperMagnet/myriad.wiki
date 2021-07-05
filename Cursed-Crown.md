@@ -1,0 +1,1 @@
+The cursed crown can be found by mining soul sand with a %s or in bastion loot. They change all of your mob and farming loot to gold, and come with built-in curse of binding. Yikes.

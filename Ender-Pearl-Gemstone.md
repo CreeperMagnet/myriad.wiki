@@ -1,0 +1,1 @@
+The ender pearl gemstone is made from putting an ender pearl in a stonecutter. When on a %s, it teleports nearby items to you. In order to apply it to a ring, you must use a %s.

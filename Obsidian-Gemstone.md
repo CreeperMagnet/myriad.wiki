@@ -1,0 +1,1 @@
+The obsidian gemstone is made from putting an %s in a stonecutter. It adds the knockback resistance attribute when on a %s. In order to apply it to a ring, you must use a %s.

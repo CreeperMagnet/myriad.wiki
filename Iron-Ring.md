@@ -1,0 +1,1 @@
+The iron ring is a new item that can be ornamented with gemstones via a %s, and have %s and enchantments as well. It's an incredibly useful tool.

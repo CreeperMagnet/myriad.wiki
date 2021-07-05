@@ -1,0 +1,1 @@
+Geomancers are very strange and dangerous illagers that only spawn deep underground. They summon magical pillars to trap and explode you, and drop cobbled deepslate, %s, amethyst shards, and %s.

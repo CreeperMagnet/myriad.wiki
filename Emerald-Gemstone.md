@@ -1,0 +1,1 @@
+The emerald gemstone is made from putting an emerald in a stonecutter. It adds the luck attribute when on a %s, which increases mob loot. In order to apply it to a ring, you must use a %s.

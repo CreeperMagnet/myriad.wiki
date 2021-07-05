@@ -1,0 +1,1 @@
+The diamond gemstone is made from putting a diamond in a stonecutter. It adds the health attribute when on a %s. In order to apply it to a ring, you must use a %s.

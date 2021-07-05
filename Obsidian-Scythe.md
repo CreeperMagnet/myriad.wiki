@@ -1,0 +1,1 @@
+This farming tool can mine entire groups of crops in one swoop, replanting the seeds as it goes. It's also a decent weapon, and is made from %s.

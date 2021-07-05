@@ -1,0 +1,1 @@
+Wither skeletons can now spawn rarely with either bows or a %s with wither.

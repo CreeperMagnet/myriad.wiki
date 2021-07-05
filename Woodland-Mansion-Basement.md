@@ -1,0 +1,1 @@
+The woodland mansion basement is a very dangerous sub-section of the woodland mansion. Filled with %s and other illagers, this area boasts lots of danger and lots of enchanting loot, including the %s.

@@ -1,0 +1,1 @@
+The prismarine crystal gemstone is made from putting prismarine crystals in a stonecutter. It adds the attack speed attribute when on a %s. In order to apply it to a ring, you must use a %s.

@@ -1,0 +1,1 @@
+Lingering potions of dolphin's grace can now be found rarely when fishing. Apply them to your %s or %s. Alternatively, you can also use them on yourself... but that's a bit wasteful.

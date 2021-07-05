@@ -1,0 +1,1 @@
+The obsidian mirror, made from %s, flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.

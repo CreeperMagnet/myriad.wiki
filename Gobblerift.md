@@ -1,0 +1,1 @@
+The gobblerift is a very unique carnivorous plant found within %s in a growable seedling form. After growing to full size, it will become hungry. If you feed it enough meat, it will begin digesting and form %s.

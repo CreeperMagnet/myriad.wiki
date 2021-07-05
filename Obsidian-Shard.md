@@ -1,0 +1,1 @@
+The obsidian shard is a crafting item used for multiple items, such as %s, %s, %s, and %s.

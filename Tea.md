@@ -1,0 +1,1 @@
+Tea is a useful remedy to negative potion effects. It is made using a %s and %s. Each tea gives a 5-minute immunity to a specific negative effect depending on the ingredients used. A list can be found under 'More Info'.

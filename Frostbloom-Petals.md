@@ -1,0 +1,1 @@
+When eaten, these petals give you regeneration, as well as slowness and an icy screen overlay. They are dropped by %s when bone-mealed, and are dropped by strays and %s. They can be made into a %s too.

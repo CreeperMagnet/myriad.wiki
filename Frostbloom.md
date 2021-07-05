@@ -1,0 +1,1 @@
+The frostbloom is a potent magical flower, found in %s. It freezes blocks, makes snow around it, damages blazes, magma cubes and striders, and heals snow golems. It also drops %s when bone-mealed.
