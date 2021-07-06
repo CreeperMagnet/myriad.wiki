@@ -1,12 +1,12 @@
 <details>
 <summary>More Info</summary>
 
-Durability: 300
+```Durability: 300
 
 Valid Enchantments:
  - Unbreaking
  - Mending
- - Curse of Vanishing
+ - Curse of Vanishing```
 </details>
 
 The spectral boomerang is the glowing version of the [normal boomerang](https://github.com/CreeperMagnet/the-creepers-code/wiki/Boomerang), crafted with glowstone. It can pass through walls and make mobs glow, but doesn't deal any damage. Incredibly useful for finding caves.

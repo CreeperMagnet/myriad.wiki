@@ -1,7 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-The normal variant gives +1 knockback resistance, while the pristine variant gives +2.
+```The normal variant gives +1 knockback resistance, while the pristine variant gives +2.```
 </details>
 
 The obsidian gemstone is made from putting an [obsidian shard](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard) in a stonecutter. It adds the knockback resistance attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

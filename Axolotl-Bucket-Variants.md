@@ -1,7 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-Fun fact: This feature is far too adorable.
+```Fun fact: This feature is far too adorable.```
 </details>
 
 Axolotl buckets now have proper variants, so you can see what type of axolotl you have in your bucket. This also works with baby axolotls, which are insanely cute.
