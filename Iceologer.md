@@ -3,16 +3,11 @@ Iceologers are very dangerous illager magicians that can summon massive blocks o
 <details>
 <summary>More Info</summary>
 
-
 Iceologers have 20 hearts, making them very durable, and even more deadly.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/iceologer_spawn_egg

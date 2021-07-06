@@ -3,16 +3,11 @@ Snails are an adorable, portable slime farm that can be picked up with buckets. 
 <details>
 <summary>More Info</summary>
 
-
 Snails take damage in deserts, mesas, savannahs, and every nether biome. ...except soul sand valleys. Perhaps there's a resaon for that?
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/snail_bucket

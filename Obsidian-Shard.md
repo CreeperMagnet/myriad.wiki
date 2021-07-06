@@ -3,16 +3,11 @@ The obsidian shard is a crafting item used for multiple items, such as [obsidian
 <details>
 <summary>More Info</summary>
 
-
 It takes a full 30 seconds to smelt one obsidian shard.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /give @s repeating_command_block

@@ -3,16 +3,11 @@ When eaten, these petals give you regeneration, as well as slowness and an icy s
 <details>
 <summary>More Info</summary>
 
-
 The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This makes it sub-par for PvP, but it's still very powerful for PvE.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/frostbloom_petals

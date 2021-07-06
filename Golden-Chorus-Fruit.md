@@ -3,16 +3,11 @@ Golden chorus fruit is the golden variant of normal chorus fruit. Similarly to i
 <details>
 <summary>More Info</summary>
 
-
 The maximum distance that you can teleport using this feature is 2000 blocks. However, it's completely random, so you're more likely to get around 1000 blocks.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/golden_chorus_fruit

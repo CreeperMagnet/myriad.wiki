@@ -3,6 +3,5 @@ Crying obsidian can now be smelted into normal obsidian, and obsidian can now be
 <details>
 <summary>More Info</summary>
 
-
 The crying obsidian recipe smelts slightly faster than usual, at 150% speed.
 </details>

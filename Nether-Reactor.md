@@ -3,16 +3,11 @@ The nether reactor gives friendlies fire resistance, gives striders Speed III, a
 <details>
 <summary>More Info</summary>
 
-
 The reactor will only clear wither I, so the reactor cannot be used to easily defeat the wither, which gives wither II.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/nether_reactor_core

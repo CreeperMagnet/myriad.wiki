@@ -3,7 +3,6 @@ The photometer is a useful tool that can be used to measure light level when in 
 <details>
 <summary>More Info</summary>
 
-
 The light levels are as follows;
  - Level 1: Bats can spawn
  - Level 2: All hostile mobs can spawn
@@ -13,10 +12,6 @@ The light levels are as follows;
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/photometer

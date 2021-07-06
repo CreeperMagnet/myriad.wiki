@@ -3,7 +3,6 @@ The iron ring is a new item that can be ornamented with gemstones via a [jewelry
 <details>
 <summary>More Info</summary>
 
-
 Durability: 100
 
 Valid Enchantments:
@@ -17,10 +16,6 @@ Valid Enchantments:
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/iron_ring

@@ -3,16 +3,11 @@ Enchanted golden carrots give you night vision for five minutes. They also clear
 <details>
 <summary>More Info</summary>
 
-
 The enchanted golden carrot gives the same amount of food bars as the normal golden carrot.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/enchanted_golden_carrot

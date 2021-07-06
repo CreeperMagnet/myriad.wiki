@@ -3,7 +3,6 @@ Used to apply [gemstones](https://github.com/CreeperMagnet/the-creepers-code/wik
 <details>
 <summary>More Info</summary>
 
-
 Ring Enchantments:
  - Mending
  - Unbreaking
@@ -14,10 +13,6 @@ Can also be used to repair gemstone rings by re-adding the same type of gemstone
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/jewelry_table

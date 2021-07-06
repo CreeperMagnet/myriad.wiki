@@ -3,6 +3,5 @@ When you damage a squid, they will now give blind all mobs in the surrounding wa
 <details>
 <summary>More Info</summary>
 
-
 The blindness effect lasts 10 seconds.
 </details>

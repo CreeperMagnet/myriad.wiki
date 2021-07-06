@@ -3,16 +3,11 @@ The emerald gemstone is made from putting an emerald in a stonecutter. It adds t
 <details>
 <summary>More Info</summary>
 
-
 With a normal emerald gemstone, mobs have a 25% of dropping double the loot. With a pristine gemstone, this is a 50% chance instead.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/emerald_gemstone

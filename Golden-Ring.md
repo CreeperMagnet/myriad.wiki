@@ -3,7 +3,6 @@ This ring is the gold variant of the [iron ring](https://github.com/CreeperMagne
 <details>
 <summary>More Info</summary>
 
-
 Durability: 50
 
 Valid Enchantments:
@@ -14,10 +13,6 @@ Valid Enchantments:
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/golden_ring

@@ -3,16 +3,11 @@ Sweet berry muffins are a tasty food item. They're also superior to eating plain
 <details>
 <summary>More Info</summary>
 
-
 Fun feature trivia: This feature was implemented after I started going insane after accidentally planting my berries hundreds of times over.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/sweet_berry_muffin

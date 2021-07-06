@@ -3,7 +3,6 @@ Campfires will now drop unlit campfires under certain circumstances. A full char
 <details>
 <summary>More Info</summary>
 
-
 Silk touch & no axe: Lit Campfire
 No silk touch & no axe: Coal drops
 Silk touch & axe: Lit Campfire

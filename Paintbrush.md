@@ -3,16 +3,11 @@ The paintbrush is a tool that can be used in conjunction with dyes in order to d
 <details>
 <summary>More Info</summary>
 
-
 The paintbrush automatically prioritizes the dye that is in your offhand. Makes for easy organization when building.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/paintbrush

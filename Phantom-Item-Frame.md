@@ -3,16 +3,11 @@ The phantom item frame is an amazing tool for decoration, and another use for ph
 <details>
 <summary>More Info</summary>
 
-
 Phantom item frames obey all breaking behaviors that item frames do. This is because Ellivers is amazing.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/phantom_item_frame

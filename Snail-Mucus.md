@@ -3,16 +3,11 @@ Snail mucus is the main product of the [snail](https://github.com/CreeperMagnet/
 <details>
 <summary>More Info</summary>
 
-
 Snail mucus is quite literally a retextured slime ball, so it has all the uses of a slime ball, including being able to be crafted into slime blocks.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/snail_mucus

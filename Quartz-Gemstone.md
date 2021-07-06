@@ -3,16 +3,11 @@ The quartz gemstone is made from putting quartz in a stonecutter. It adds the at
 <details>
 <summary>More Info</summary>
 
-
 The normal variant gives +10% attack damage, while the pristine variant gives +20%.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/quartz_gemstone

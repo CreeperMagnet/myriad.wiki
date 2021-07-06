@@ -3,6 +3,5 @@ Absorption now stacks, meaning you gain +2 (+8, if enchanted) absorption hearts 
 <details>
 <summary>More Info</summary>
 
-
 This effect also applies to both variants of golden apple pies.
 </details>

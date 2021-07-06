@@ -3,16 +3,11 @@ The locket is a helpful enchanting tool. On right-click, it stores experience po
 <details>
 <summary>More Info</summary>
 
-
 Fun feature trivia: The locket can store exactly one point less than 30 levels. This is due to an odd quirk in which the points needed to make 30 levels is a number with very few factors.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/locket_of_learning

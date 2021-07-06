@@ -3,16 +3,11 @@ This food item drops from zombified piglins and zoglins, and replaces their rott
 <details>
 <summary>More Info</summary>
 
-
 Gives nausea for 30 seconds and also angers all zombified piglins in the area.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/rotten_porkchop

@@ -3,6 +3,5 @@ Shovels enchanted with fortune will now get loot when mining sand-like blocks, s
 <details>
 <summary>More Info</summary>
 
-
 The loot also varies with the biome you're in. Desert sand has drastically different loot than ocean sand.
 </details>

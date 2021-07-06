@@ -3,16 +3,11 @@ Enchanters are a powerful "support class" illager that help their illager friend
 <details>
 <summary>More Info</summary>
 
-
 Enchanters have 10 hearts, making them one of the weaker illagers.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/enchanter_spawn_egg

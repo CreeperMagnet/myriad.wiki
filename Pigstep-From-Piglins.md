@@ -3,6 +3,5 @@ Creepers killed by a piglin with a bow will now drop a pigstep disc. Jam out to 
 <details>
 <summary>More Info</summary>
 
-
 Fun feature trivia: This feature was coded after I got sick and tired looking for bastions.
 </details>

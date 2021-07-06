@@ -3,6 +3,5 @@ Swords can now be tipped in potion effects by dropping them in lingering potion 
 <details>
 <summary>More Info</summary>
 
-
 Each potion has 60 durability.
 </details>

@@ -3,6 +3,5 @@ Drowned can now spawn covered in all variants of coral and also sponge. They wil
 <details>
 <summary>More Info</summary>
 
-
 These mobs will spawn more commonly in warm oceans.
 </details>

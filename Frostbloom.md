@@ -3,16 +3,11 @@ The frostbloom is a potent magical flower, found in [the tundra keep](https://gi
 <details>
 <summary>More Info</summary>
 
-
 The rate at which the frostbloom lays down snow is proportional to the random tick speed. This means you can run "/gamerule randomTickSpeed 1000", and it'll start snowing at super-speed. This also occurs when you bone-meal it.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/frostbloom

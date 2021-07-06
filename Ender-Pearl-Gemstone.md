@@ -3,16 +3,11 @@ The ender pearl gemstone is made from putting an ender pearl in a stonecutter. W
 <details>
 <summary>More Info</summary>
 
-
 The range for a normal ender pearl gemstone is 3 blocks, while the pristine variant has a 6-block range.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/ender_pearl_gemstone

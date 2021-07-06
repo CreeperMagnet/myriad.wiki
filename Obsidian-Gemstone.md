@@ -3,16 +3,11 @@ The obsidian gemstone is made from putting an [obsidian shard](https://github.co
 <details>
 <summary>More Info</summary>
 
-
 The normal variant gives +1 knockback resistance, while the pristine variant gives +2.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/obsidian_gemstone

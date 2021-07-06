@@ -3,16 +3,11 @@ This farming tool can mine entire groups of crops in one swoop, replanting the s
 <details>
 <summary>More Info</summary>
 
-
 The maximum range for the scythe "reaping" is four blocks from the player.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/obsidian_scythe

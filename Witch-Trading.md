@@ -3,6 +3,5 @@ If you wear a [witch hat](https://github.com/CreeperMagnet/the-creepers-code/wik
 <details>
 <summary>More Info</summary>
 
-
 Witches don't like it when you hit them, so they get mad if you do that while trading...
 </details>

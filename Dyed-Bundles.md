@@ -3,16 +3,11 @@ Bundles can now be dyed with every type of dye by adding the dye to the middle o
 <details>
 <summary>More Info</summary>
 
-
 There are 16 colors of dyed bundle. You cannot redye a bundle.
 </details>
 
 <details>
 <summary>Give Command</summary>
-
-
-
-
 
 ```
 /loot give @s loot tcc:items/dyed_bundle/green

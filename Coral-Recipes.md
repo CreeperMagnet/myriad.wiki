@@ -3,6 +3,5 @@ Coral fans and normal coral can be crafted into coral blocks. This also applies 
 <details>
 <summary>More Info</summary>
 
-
 Since coral fans and coral plants are farmable, this makes coral blocks fully renewable.
 </details>
