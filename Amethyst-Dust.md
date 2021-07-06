@@ -16,6 +16,13 @@ I wonder what amethyst dust tastes like.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Obtained by breaking amethyst buds (not budding amethyst blocks) before they are fully grown into amethyst clusters, or by smashing any amethyst block with an anvil
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

@@ -18,6 +18,15 @@ The rate at which the frostbloom lays down snow is proportional to the random ti
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Can be found in the tundra keep, 100% of the time.
+
+Iceologers also drop it about 5% of the time.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

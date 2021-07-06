@@ -16,6 +16,13 @@ This structure is technically a pillager outpost, so it spawns nearby villages a
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Can be found in mountain biomes, snowy taiga biomes, and the snowy tundra.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

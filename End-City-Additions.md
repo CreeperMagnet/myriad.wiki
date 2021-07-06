@@ -16,6 +16,13 @@ On average, an end city will have about one addition. Collecting the data for th
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Found attached to the bottom of large towers on end cities.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

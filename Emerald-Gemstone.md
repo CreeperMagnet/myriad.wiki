@@ -16,6 +16,13 @@ With a normal emerald gemstone, mobs have a 25% of dropping double the loot. Wit
 </details>
 
 <details>
+<summary>Recipe</summary>
+
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/emerald_gemstone.png" width=400 align=center>
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

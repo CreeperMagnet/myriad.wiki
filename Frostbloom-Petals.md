@@ -16,6 +16,13 @@ The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This m
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Dropped from strays 5% of the time, and dropped by iceologers 50% of the time.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

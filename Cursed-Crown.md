@@ -20,6 +20,13 @@ This feature does not affect incredibly powerful magic items, such as totems, dr
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+This item can be found in bastions, and can also be found by mining soul sand with a fortune shovel, about 1% of the time.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

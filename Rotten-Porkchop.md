@@ -18,6 +18,13 @@ Gives nausea for 30 seconds and also angers all zombified piglins in the area.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Dropped by zoglins and zombified piglins.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

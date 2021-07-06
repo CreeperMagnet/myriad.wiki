@@ -18,6 +18,13 @@ Fun feature trivia: Even I don't know if it's a food or a weapon.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Can be fished up about 1% of the time.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

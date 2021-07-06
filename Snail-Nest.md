@@ -16,6 +16,13 @@ Since this block drops about 10 clay when finished hatching, and it is created w
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Made by breeding two snails on some clay
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

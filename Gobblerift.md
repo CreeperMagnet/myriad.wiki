@@ -16,6 +16,13 @@ The amount of food it takes to fill a gobblerift is about 32 pieces. This can va
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Found in end city additions rarely
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

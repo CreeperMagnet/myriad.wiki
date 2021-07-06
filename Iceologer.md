@@ -16,6 +16,13 @@ Iceologers have 20 hearts, making them very durable, and even more deadly.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Spawns naturally in the tundra keep and in raids in snowy areas
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

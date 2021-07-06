@@ -16,6 +16,13 @@ Since pillager outposts spawn nearby villages, the 'pillage' variant of this ite
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Traded by wandering traders for 1-3 emeralds.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created

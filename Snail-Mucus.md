@@ -16,6 +16,13 @@ Snail mucus is quite literally a retextured slime ball, so it has all the uses o
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Made by snails that have been fed beetroot
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

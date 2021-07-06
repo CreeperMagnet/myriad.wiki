@@ -18,6 +18,13 @@ Witch hats will only drop if you kill the witch by hand, meaning that witch farm
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Dropped from witches about 7.5% of the time
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

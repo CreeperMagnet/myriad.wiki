@@ -16,6 +16,13 @@ Geomancers will always summon explosive pillars if you're within four blocks of 
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Spawn below y=40 in normal worlds, and below y=0 in extended worlds.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

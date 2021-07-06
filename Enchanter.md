@@ -16,6 +16,13 @@ Enchanters have 10 hearts, making them one of the weaker illagers.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Enchanters can be found within the woodland mansion basement, and they also spawn in raids rarely.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

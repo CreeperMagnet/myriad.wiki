@@ -16,6 +16,13 @@ Riftjuice displays the custom name and coordinates of the gobblerift it's harves
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Harvested from fully-grown gobblerifts that have digested meat
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

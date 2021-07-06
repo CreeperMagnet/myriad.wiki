@@ -16,6 +16,13 @@ Completed quest books give a reward of 6 to 9 emerald blocks.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Traded by cartographers. Price varies depending on type of quest.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

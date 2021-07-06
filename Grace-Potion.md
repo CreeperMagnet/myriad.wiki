@@ -18,6 +18,13 @@ Fun feature trivia: Until V0.4, this feature didn't actually give you any potion
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Drops from the "treasure" section of the fishing loot table about 10% of the time.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created

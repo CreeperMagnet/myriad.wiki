@@ -18,6 +18,17 @@ The levitation effect lasts 10 seconds, while the watering breathing effect last
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Drops from spruce leaves in mega taigas, 0.5% of the time.
+
+Also can be found when mining podzol with fortune about 1% of the time.
+
+Also traded by wandering traders for 20-30 emeralds.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

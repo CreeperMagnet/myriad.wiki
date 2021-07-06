@@ -16,6 +16,13 @@ There is always at least one locket of learning, inside the one major loot room 
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Can be found at the backside of every set of woodland mansion entrance stairs.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

@@ -16,6 +16,13 @@ Snails take damage in deserts, mesas, savannahs, and every nether biome. ...exce
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Snails spawn rarely in swamps
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

@@ -18,6 +18,13 @@ Fun feature trivia: The locket can store exactly one point less than 30 levels. 
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+The locket is dropped 2.5% of the time by enchanters, and always spawns at least once in the woodland mansion basement.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created

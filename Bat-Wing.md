@@ -16,6 +16,13 @@ Since bat wings' base item is technically rabbit hide, these can also be crafted
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Bat wings are dropped from bats, in amounts of 1-2. The chance of having two wings is increased by looting.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

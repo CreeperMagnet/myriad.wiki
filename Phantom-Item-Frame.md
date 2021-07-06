@@ -16,6 +16,13 @@ Phantom item frames obey all breaking behaviors that item frames do. This is bec
 </details>
 
 <details>
+<summary>Recipe</summary>
+
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/phantom_item_frame.png" width=400 align=center>
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [Ellivers](https://github.com/Ellivers): Created

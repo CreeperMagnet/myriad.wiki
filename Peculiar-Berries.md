@@ -16,6 +16,13 @@ The chance for a spawn egg is 25%, while the other 75% would be normal eggs.
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Traded by wandering traders and witches
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

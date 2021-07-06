@@ -16,6 +16,13 @@ The thunder lasts as long as the song lasts, making "blocks" at 5:45 the best so
 </details>
 
 <details>
+<summary>Wherabouts</summary>
+
+Dropped from charged creepers 100% of the time when killed by skeletons or piglins.
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created

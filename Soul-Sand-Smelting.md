@@ -16,6 +16,13 @@ This recipe smelts twice as fast as normal glass, because spooky reasons.
 </details>
 
 <details>
+<summary>Recipe</summary>
+
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/soul_sand_smelting.png" width=400 align=center>
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created
