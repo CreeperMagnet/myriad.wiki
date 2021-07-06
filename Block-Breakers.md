@@ -31,7 +31,7 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 <details>
 <summary>Recipe</summary>
 
-[[/images/recipes/nether_reactor.png|Recipe]]
+[[/images/recipes/block_breakers.png|Recipe]]
 
 </details>
 

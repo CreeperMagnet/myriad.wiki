@@ -18,7 +18,7 @@ There are 16 colors of dyed bundle. You cannot redye a bundle.
 <details>
 <summary>Recipe</summary>
 
-[[/images/recipes/phantom_item_frame.png|Recipe]]
+[[/images/recipes/dyed_bundles.png|Recipe]]
 
 </details>
 
