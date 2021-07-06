@@ -5,3 +5,9 @@ Gemstones are added to [rings](https://github.com/CreeperMagnet/the-creepers-cod
 
 There are way too many gemstones. I'm going insane.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>

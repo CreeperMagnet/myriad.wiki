@@ -5,3 +5,9 @@ End city additions are special sub-sections of the end city that spawn rarely of
 
 On average, an end city will have about one addition. Collecting the data for this measurement was very fun™.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

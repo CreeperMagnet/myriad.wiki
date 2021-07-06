@@ -12,6 +12,13 @@ Can also be used to repair gemstone rings by re-adding the same type of gemstone
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+Version 0.4: Added ring repairingVersion 0.5: Completely reworked pristine gemstones and removed some enchantments
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

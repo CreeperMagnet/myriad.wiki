@@ -7,6 +7,12 @@ Phantom item frames obey all breaking behaviors that item frames do. This is bec
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

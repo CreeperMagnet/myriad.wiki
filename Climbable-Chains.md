@@ -5,3 +5,9 @@ Chains can now be climbed by players. Very simple feature, but fun for builds an
 
 This feature also applies when the chain is sideways, meaning you can make interesting pseudo-ladders.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>

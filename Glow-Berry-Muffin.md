@@ -7,6 +7,12 @@ Fun fact: The texture for this item was fought about for many hours. It was funn
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

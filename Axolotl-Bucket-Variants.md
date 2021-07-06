@@ -5,3 +5,9 @@ Axolotl buckets now have proper variants, so you can see what type of axolotl yo
 
 Fun fact: This feature is far too adorable.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.5: Added
+</details>

@@ -5,3 +5,9 @@ Wither skeletons can now spawn rarely with either bows or a [tipped sword](https
 
 The chance for a bow is 1%, while the chance for a tipped sword is 5%.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>

@@ -5,3 +5,10 @@ Frost walker has undergone many tweaks. First off, when riding a horse and weari
 
 The horse frost walker only functions when you're riding the horse. That way, your horses won't randomly escape across oceans.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.3: Implemented horse frost walker
+Version 0.4: Implemented ice speed
+</details>

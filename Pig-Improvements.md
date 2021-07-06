@@ -5,3 +5,9 @@ In order to make pigs a better mob, and allow them to keep up with other livesto
 
 The chance for having 3 pigs is 50%
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

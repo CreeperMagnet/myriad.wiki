@@ -5,3 +5,9 @@ Tridents can now be repaired by surrounding a trident with eight prismarine crys
 
 This feature will remove any enchantments on the trident as well, so be careful.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.2: Implemented
+</details>

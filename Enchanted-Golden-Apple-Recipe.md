@@ -5,3 +5,9 @@ The enchanted golden apple recipe has been re-added. That's it. Having loot-excl
 
 Fun feature trivia: This recipe was added shortly after I read the code behind the "Balanced Diet" advancement and saw that an enchanted golden apple was required… ridiculous.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>

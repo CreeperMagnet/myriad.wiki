@@ -7,6 +7,13 @@ Fun feature trivia: Until V0.4, this feature didn't actually give you any potion
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+Version 0.4: Can now be used on rings and swords
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

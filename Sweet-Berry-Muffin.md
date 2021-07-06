@@ -7,6 +7,12 @@ Fun feature trivia: This feature was implemented after I started going insane af
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.2: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

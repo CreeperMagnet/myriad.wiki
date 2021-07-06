@@ -7,6 +7,12 @@ The normal variant gives 1 bonus xp point per kill, while the pristine variant g
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

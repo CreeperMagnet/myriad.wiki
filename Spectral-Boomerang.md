@@ -12,6 +12,12 @@ Valid Enchantments:
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

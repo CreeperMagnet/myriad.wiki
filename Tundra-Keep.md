@@ -5,3 +5,9 @@ The tundra keep is a heavily guarded snowy illager fort, surrounded by [iceologe
 
 This structure is technically a pillager outpost, so it spawns nearby villages and can be found using village or pillage explorer maps.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

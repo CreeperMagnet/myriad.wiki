@@ -7,6 +7,12 @@ The reactor will only clear wither I, so the reactor cannot be used to easily de
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

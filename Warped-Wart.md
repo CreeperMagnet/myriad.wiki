@@ -7,6 +7,12 @@ Fun feature trivia: I came up with this feature after realizing warped roots wer
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

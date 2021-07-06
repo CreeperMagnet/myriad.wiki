@@ -5,3 +5,9 @@ The monument has been completely reworked to include better loot, a better build
 
 The monument that is generated is always the same, except for the loot chests in the major loot room.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>

@@ -7,6 +7,12 @@ The chance for a spawn egg is 25%, while the other 75% would be normal eggs.
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.1: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

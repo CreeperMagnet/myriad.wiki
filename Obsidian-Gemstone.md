@@ -7,6 +7,12 @@ The normal variant gives +1 knockback resistance, while the pristine variant giv
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

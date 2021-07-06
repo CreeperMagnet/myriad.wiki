@@ -5,3 +5,9 @@ Snail nests are made by breeding two [snails](https://github.com/CreeperMagnet/t
 
 Since this block drops about 10 clay when finished hatching, and it is created with one clay block, it effectively makes clay renewable.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>

@@ -7,6 +7,12 @@ Snail mucus is quite literally a retextured slime ball, so it has all the uses o
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

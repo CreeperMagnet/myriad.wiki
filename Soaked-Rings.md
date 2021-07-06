@@ -5,3 +5,10 @@
 
 The total potion duration lasts about as long as a normal potion does, with a few small exceptions.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.1: Implemented
+Version 0.3: Added jewelry table functionality
+</details>

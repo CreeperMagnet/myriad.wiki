@@ -7,6 +7,13 @@ The maximum range for the scythe "reaping" is four blocks from the player.
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.1: Implemented
+Version 0.3: Added replanting behavior
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

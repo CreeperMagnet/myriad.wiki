@@ -7,6 +7,13 @@ The paintbrush automatically prioritizes the dye that is in your offhand. Makes 
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+Version 0.4: Added shulker dyeing
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

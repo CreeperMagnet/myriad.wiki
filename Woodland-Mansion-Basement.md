@@ -5,3 +5,9 @@ The woodland mansion basement is a very dangerous sub-section of the woodland ma
 
 There is always at least one locket of learning, inside the one major loot room at the back of the 'top' basement floor.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

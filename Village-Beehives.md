@@ -5,3 +5,9 @@ Some village farm plots now spawn with a beehive. These beehives even include 1-
 
 This feature only applies to savannah, taiga, and plains villages.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Added
+</details>

@@ -5,3 +5,9 @@ Soul sand can now be smelted into glass. This allows you to get glass from just 
 
 This recipe smelts twice as fast as normal glass, because spooky reasons.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>

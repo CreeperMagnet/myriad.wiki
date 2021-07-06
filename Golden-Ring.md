@@ -12,6 +12,15 @@ Valid Enchantments:
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.2: Implemented
+Version 0.3: Added gemstone support
+Version 0.4: Is now unstackable
+Version 0.5: Removed some enchantments
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

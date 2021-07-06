@@ -27,6 +27,13 @@ Hunger -> Saturation
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.1: Implemented
+Version 0.5: Now flips positive effects into negatives as well
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

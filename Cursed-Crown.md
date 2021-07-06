@@ -7,6 +7,14 @@ This feature does not affect incredibly powerful magic items, such as totems, dr
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+Version 0.4: Improved drop rates and added armor stand functionality
+Version 0.5: Heavily nerfed this feature
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

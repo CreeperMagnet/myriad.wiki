@@ -7,6 +7,13 @@ Fun feature trivia: This feature was implemented shortly after I spent two hours
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+Version 0.4: Added to ruined portal loot
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

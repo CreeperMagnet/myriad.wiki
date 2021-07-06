@@ -5,3 +5,9 @@ Anvils can now be repaired using an iron block in a smithing table. Incredibly u
 
 This recipe works off of any damaged anvil, repairing it to full, meaning it would be smartest to use this on a heavily damaged anvil.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Added
+</details>

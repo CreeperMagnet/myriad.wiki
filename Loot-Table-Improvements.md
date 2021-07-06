@@ -5,3 +5,10 @@ This datapack makes some changes to loot tables. Zombies drop iron nuggets, spid
 
 Fun feature trivia: The amount of iron nuggets dropped by zombies is the same rate at which zombie pigmen drop golden nuggets. In fact, that is what inspired the feature.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.2: Implemented
+Version 0.5: Made it so shulkers always drop 2 shells with looting III
+</details>

@@ -5,3 +5,9 @@ The large variants of ocean ruins now spawn with a small addition with more loot
 
 The chance to get an addition with a trident is 50%, while every other ruin addition has the nautilus shells.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>

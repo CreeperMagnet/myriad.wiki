@@ -5,3 +5,9 @@ Cake can now be easily broken and picked up again, without destroying the cake i
 
 There are eight possible states of cake.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

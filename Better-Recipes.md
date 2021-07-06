@@ -5,3 +5,11 @@ Many recipes have been improved. Stairs now have an output of 8, trapdoors have 
 
 Fun feature trivia: After V0.3, many of the blackstone recipes were implemented into vanilla.
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.1: Implemented most recipes
+Version 0.3: Removed many nonsensical recipes
+Version 0.5: Added deepslate recipes and 6-count trapdoor recipes
+</details>

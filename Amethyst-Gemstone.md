@@ -7,6 +7,12 @@ The normal variant makes you items despawn after 10 minutes, while the pristine 
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

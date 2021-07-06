@@ -8,3 +8,9 @@ No silk touch & no axe: Coal drops
 Silk touch & axe: Lit Campfire
 No silk touch & axe: Unlit Campfire
 </details>
+
+<details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>

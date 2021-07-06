@@ -7,6 +7,12 @@ The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This m
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

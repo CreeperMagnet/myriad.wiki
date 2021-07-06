@@ -7,6 +7,12 @@ Since pillager outposts spawn nearby villages, the 'pillage' variant of this ite
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

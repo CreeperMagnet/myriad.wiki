@@ -7,6 +7,12 @@ The maximum distance that you can teleport using this feature is 2000 blocks. Ho
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.4: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

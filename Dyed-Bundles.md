@@ -7,6 +7,12 @@ There are 16 colors of dyed bundle. You cannot redye a bundle.
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.5: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

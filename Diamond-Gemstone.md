@@ -7,6 +7,12 @@ The normal variant gives +1 heart, the pristine variant gives +2 hearts.
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.3: Implemented
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```

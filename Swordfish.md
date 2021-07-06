@@ -7,6 +7,13 @@ Fun feature trivia: Even I don't know if it's a food or a weapon.
 </details>
 
 <details>
+<summary>History</summary>
+
+Version 0.1: Implemented
+Version 0.2: Added the ability to eat
+</details>
+
+<details>
 <summary>Give Command</summary>
 
 ```
