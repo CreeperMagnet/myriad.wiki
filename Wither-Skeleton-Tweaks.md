@@ -1,1 +1,1 @@
-Wither skeletons can now spawn rarely with either bows or a %s with wither.
+Wither skeletons can now spawn rarely with either bows or a [tipped sword](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tipped-Swords) with wither.
