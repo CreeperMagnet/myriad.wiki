@@ -3,11 +3,13 @@ Ancient acorns are found rarely in mega tree taigas, where they drop from spruce
 <details>
 <summary>More Info</summary>
 
+
 The Haste II effect lasts five minutes.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/ancient_acorn

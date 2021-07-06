@@ -3,5 +3,6 @@ Masons now sell pristine [gemstones](https://github.com/CreeperMagnet/the-creepe
 <details>
 <summary>More Info</summary>
 
+
 ...perhaps there's a funny advancement for getting a villager to sleep in the nether?
 </details>

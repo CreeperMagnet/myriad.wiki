@@ -3,5 +3,6 @@ Riftjuice is a special liquid harvested from full-size [gobblerifts](https://git
 <details>
 <summary>More Info</summary>
 
+
 Riftjuice displays the custom name and coordinates of the gobblerift it's harvested from in its lore.
 </details>

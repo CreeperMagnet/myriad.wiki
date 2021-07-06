@@ -3,11 +3,13 @@ The lapis lazuli gemstone is made from putting lapis lazuli in a stonecutter. It
 <details>
 <summary>More Info</summary>
 
+
 The normal variant gives 1 bonus xp point per kill, while the pristine variant gives 2 per kill.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/lapis_lazuli_gemstone

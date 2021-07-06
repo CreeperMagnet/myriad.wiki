@@ -3,11 +3,13 @@ The teapot is used to create [tea](https://github.com/CreeperMagnet/the-creepers
 <details>
 <summary>More Info</summary>
 
+
 Tea cannot be brewed in a teapot if the campfire is not lit.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/teapot

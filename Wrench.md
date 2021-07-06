@@ -3,11 +3,13 @@ The wrench is a useful tool used to rotate lots of blocks. Chests, pillars, logs
 <details>
 <summary>More Info</summary>
 
+
 Wrenches can even rotate closed iron trapdoors to open them.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/wrench

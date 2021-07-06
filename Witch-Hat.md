@@ -3,11 +3,13 @@ Witch hats are a fun hat you can wear to look cool. They're dropped by witches. 
 <details>
 <summary>More Info</summary>
 
+
 Witch hats will only drop if you kill the witch by hand, meaning that witch farms won't get clogged up.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/witch_hat

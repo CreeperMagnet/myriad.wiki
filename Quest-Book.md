@@ -3,5 +3,6 @@ Quest books are sold by cartographers. If you complete their advancement objecti
 <details>
 <summary>More Info</summary>
 
+
 Completed quest books give a reward of 6 to 9 emerald blocks.
 </details>

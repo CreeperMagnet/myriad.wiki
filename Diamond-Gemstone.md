@@ -3,11 +3,13 @@ The diamond gemstone is made from putting a diamond in a stonecutter. It adds th
 <details>
 <summary>More Info</summary>
 
+
 The normal variant gives +1 heart, the pristine variant gives +2 hearts.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/diamond_gemstone

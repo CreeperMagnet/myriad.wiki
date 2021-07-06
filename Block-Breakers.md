@@ -3,6 +3,7 @@ Block breakers are made with any diamond tool or shears. When powered, they eat 
 <details>
 <summary>More Info</summary>
 
+
 Valid Enchantments:
  - Efficiency
  - Silk Touch
@@ -13,6 +14,7 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/block_breaker

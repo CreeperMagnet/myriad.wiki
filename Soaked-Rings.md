@@ -3,5 +3,6 @@
 <details>
 <summary>More Info</summary>
 
+
 The total potion duration lasts about as long as a normal potion does, with a few small exceptions.
 </details>

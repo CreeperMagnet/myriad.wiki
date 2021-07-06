@@ -3,6 +3,7 @@ The boomerang is a useful weapon that can bounce off walls, hitting multiple ene
 <details>
 <summary>More Info</summary>
 
+
 Durability: 300
 
 Valid Enchantments:
@@ -13,6 +14,7 @@ Valid Enchantments:
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/boomerang

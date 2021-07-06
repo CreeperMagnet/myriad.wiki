@@ -3,11 +3,13 @@ This gemstone is made from stonecutting an amethyst shard. It adds the item pres
 <details>
 <summary>More Info</summary>
 
+
 The normal variant makes you items despawn after 10 minutes, while the pristine variant makes them despawn after 15.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/amethyst_gemstone

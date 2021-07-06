@@ -3,11 +3,13 @@ Peculiar berries are sold by wandering traders and by [witches](https://github.c
 <details>
 <summary>More Info</summary>
 
+
 The chance for a spawn egg is 25%, while the other 75% would be normal eggs.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/peculiar_berries

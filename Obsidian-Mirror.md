@@ -3,6 +3,7 @@ The obsidian mirror, made from [obsidian shards](https://github.com/CreeperMagne
 <details>
 <summary>More Info</summary>
 
+
 Here are all the possible flips.
 <-> = goes both ways
  -> = goes one way
@@ -28,6 +29,7 @@ Hunger -> Saturation
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/obsidian_mirror

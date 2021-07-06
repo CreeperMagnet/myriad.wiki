@@ -3,6 +3,7 @@ The netherite ring is the netherite version of the [iron ring](https://github.co
 <details>
 <summary>More Info</summary>
 
+
 Durability: 175
 
 Valid Enchantments:
@@ -13,6 +14,7 @@ Valid Enchantments:
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/netherite_ring

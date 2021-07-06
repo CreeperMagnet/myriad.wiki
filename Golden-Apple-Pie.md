@@ -3,11 +3,13 @@ Golden apple pie is the golden variant of [normal apple pie](https://github.com/
 <details>
 <summary>More Info</summary>
 
+
 This feature is also affected by the "absorption improvements" feature. The effects given by the pie also decrease depending on the size of the piece you're eating.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/golden_apple_pie

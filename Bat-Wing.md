@@ -3,11 +3,13 @@ Bat wings are now dropped by bats and can be crafted into leather similarly to r
 <details>
 <summary>More Info</summary>
 
+
 Since bat wings' base item is technically rabbit hide, these can also be crafted into 1.17's handy bundles!
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/bat_wing

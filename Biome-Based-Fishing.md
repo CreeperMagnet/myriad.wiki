@@ -3,5 +3,6 @@ Fishing is now biome-based, meaning you can find different items/fish depending 
 <details>
 <summary>More Info</summary>
 
+
 As an additional bonus, salmon are more common in rivers, and pufferfish are more common in warm oceans.
 </details>

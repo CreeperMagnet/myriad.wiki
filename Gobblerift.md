@@ -3,11 +3,13 @@ The gobblerift is a very unique carnivorous plant found within [end city additio
 <details>
 <summary>More Info</summary>
 
+
 The amount of food it takes to fill a gobblerift is about 32 pieces. This can vary depending on your luck.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/gobblerift

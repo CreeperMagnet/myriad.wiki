@@ -3,11 +3,13 @@ This explorer map can lead you to either a village or a pillager outpost. It's a
 <details>
 <summary>More Info</summary>
 
+
 Since pillager outposts spawn nearby villages, the 'pillage' variant of this item is much more valuable.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/village_or_pillage_explorer_map

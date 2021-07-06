@@ -3,11 +3,13 @@ A key ingredient in making [tea](https://github.com/CreeperMagnet/the-creepers-c
 <details>
 <summary>More Info</summary>
 
+
 Fun feature trivia: I came up with this feature after realizing warped roots were practically useless. I'm still thinking of uses for the crimson variants...
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/warped_wart

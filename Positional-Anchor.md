@@ -3,11 +3,13 @@ The positional anchor is a useful technical block. When you insert an ender pear
 <details>
 <summary>More Info</summary>
 
+
 Positional anchors will also give out a comparator signal when filled, allowing you to attach even more fun redstone to it.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/positional_anchor

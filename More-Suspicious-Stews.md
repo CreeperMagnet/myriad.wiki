@@ -3,11 +3,13 @@ You can now make suspicious stew from chorus flowers to give yourself a short am
 <details>
 <summary>More Info</summary>
 
+
 The levitation effect lasts 10 seconds, while the watering breathing effect lasts 20 seconds.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/suspicious_stew

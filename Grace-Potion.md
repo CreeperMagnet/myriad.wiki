@@ -3,11 +3,13 @@ Lingering potions of dolphin's grace can now be found rarely when fishing. Apply
 <details>
 <summary>More Info</summary>
 
+
 Fun feature trivia: Until V0.4, this feature didn't actually give you any potion effects when thrown on the ground. Thanks, Chroma.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/grace_potion

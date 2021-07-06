@@ -3,11 +3,13 @@ The main fuel for the [jewelry table](https://github.com/CreeperMagnet/the-creep
 <details>
 <summary>More Info</summary>
 
+
 I wonder what amethyst dust tastes like.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/amethyst_dust

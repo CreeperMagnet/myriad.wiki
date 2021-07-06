@@ -3,11 +3,13 @@ Geomancers are very strange and dangerous illagers that only spawn deep undergro
 <details>
 <summary>More Info</summary>
 
+
 Geomancers will always summon explosive pillars if you're within four blocks of them.
 </details>
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/geomancer_spawn_egg

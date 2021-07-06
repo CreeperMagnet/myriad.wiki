@@ -3,6 +3,7 @@ Tea is a useful remedy to negative potion effects. It is made using a [teapot](h
 <details>
 <summary>More Info</summary>
 
+
 Dandelion: Nausea
 Wither Rose: Wither
 Glow Lichen: Blindness
@@ -23,6 +24,7 @@ this compendium.
 
 <details>
 <summary>Give Command</summary>
+
 
 ```
 /loot give @s loot tcc:items/teacup

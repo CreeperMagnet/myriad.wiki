@@ -3,5 +3,6 @@ This datapack makes some changes to loot tables. Zombies drop iron nuggets, spid
 <details>
 <summary>More Info</summary>
 
+
 Fun feature trivia: The amount of iron nuggets dropped by zombies is the same rate at which zombie pigmen drop golden nuggets. In fact, that is what inspired the feature.
 </details>
