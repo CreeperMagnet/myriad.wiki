@@ -1,1 +1,1 @@
-The emerald gemstone is made from putting an emerald in a stonecutter. It adds the luck attribute when on a %s, which increases mob loot. In order to apply it to a ring, you must use a %s.
+The emerald gemstone is made from putting an emerald in a stonecutter. It adds the luck attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), which increases mob loot. In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

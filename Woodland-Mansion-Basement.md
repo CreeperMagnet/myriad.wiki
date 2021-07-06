@@ -1,1 +1,1 @@
-The woodland mansion basement is a very dangerous sub-section of the woodland mansion. Filled with %s and other illagers, this area boasts lots of danger and lots of enchanting loot, including the %s.
+The woodland mansion basement is a very dangerous sub-section of the woodland mansion. Filled with [enchanters](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter) and other illagers, this area boasts lots of danger and lots of enchanting loot, including the [locket of learning](https://github.com/CreeperMagnet/the-creepers-code/wiki/Locket-of-Learning).

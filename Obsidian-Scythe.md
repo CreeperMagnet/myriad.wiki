@@ -1,1 +1,1 @@
-This farming tool can mine entire groups of crops in one swoop, replanting the seeds as it goes. It's also a decent weapon, and is made from %s.
+This farming tool can mine entire groups of crops in one swoop, replanting the seeds as it goes. It's also a decent weapon, and is made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard).

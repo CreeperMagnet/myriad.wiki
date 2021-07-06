@@ -1,1 +1,1 @@
-The lapis lazuli gemstone is made from putting lapis lazuli in a stonecutter. It adds the mob XP bonus attribute when on a %s, which gives you bonus XP on kills. In order to apply it to a ring, you must use a %s.
+The lapis lazuli gemstone is made from putting lapis lazuli in a stonecutter. It adds the mob XP bonus attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), which gives you bonus XP on kills. In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

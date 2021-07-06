@@ -1,1 +1,1 @@
-This ring is the gold variant of the %s, and can also be used in a %s for different outcomes, such as longer potions with lower durability.
+This ring is the gold variant of the [iron ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), and can also be used in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table) for different outcomes, such as longer potions with lower durability.
