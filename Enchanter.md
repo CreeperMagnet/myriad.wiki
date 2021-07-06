@@ -1,3 +1,5 @@
+[[/images/index_icons/025.png|icon]]
+
 Enchanters are a powerful "support class" illager that help their illager friends with magic. They are also the main guardians of the [woodland mansion basement](https://github.com/CreeperMagnet/the-creepers-code/wiki/Woodland-Mansion-Basement). They're a direct port from Minecraft Dungeons.
 
 <details>

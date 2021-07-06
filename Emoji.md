@@ -1,3 +1,5 @@
+[[/images/index_icons/022.png|icon]]
+
 If you type "/trigger tcc.emoji" in chat, a menu will come up with many various emoji you can click to print out. Express yourself! But not too much. We don't want another emoji movie.
 
 <details>

@@ -1,3 +1,5 @@
+[[/images/index_icons/053.png|icon]]
+
 Peculiar berries are sold by wandering traders and by [witches](https://github.com/CreeperMagnet/the-creepers-code/wiki/Witch-Trading). If you feed them to a chicken, said chicken will rarely lay spawn eggs based on the biome or structure it's in. For example, it could lay a husk egg in the desert.
 
 <details>

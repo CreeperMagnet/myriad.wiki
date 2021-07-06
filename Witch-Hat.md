@@ -1,3 +1,5 @@
+[[/images/index_icons/081.png|icon]]
+
 Witch hats are a fun hat you can wear to look cool. They're dropped by witches. They can also be used to disguise yourself as a witch for [witch trading](https://github.com/CreeperMagnet/the-creepers-code/wiki/Witch-Trading).
 
 <details>

@@ -1,3 +1,5 @@
+[[/images/index_icons/029.png|icon]]
+
 Frost walker has undergone many tweaks. First off, when riding a horse and wearing frost walker boots, the horse will also leave a trail of ice. Additionally, you'll move faster when you walk on packed, normal and blue ice with frost walker.
 
 <details>

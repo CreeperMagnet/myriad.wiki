@@ -1,3 +1,5 @@
+[[/images/index_icons/049.png|icon]]
+
 Crying obsidian can now be smelted into normal obsidian, and obsidian can now be crafted with 4 [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard).
 
 <details>

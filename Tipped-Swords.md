@@ -1,3 +1,5 @@
+[[/images/index_icons/074.png|icon]]
+
 Swords can now be tipped in potion effects by dropping them in lingering potion clouds. If you hit a mob with a tipped sword, they get the sword's effect, and some of the potion's durablitity will wear off the sword.
 
 <details>

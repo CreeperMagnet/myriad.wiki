@@ -1,3 +1,5 @@
+[[/images/index_icons/030.png|icon]]
+
 The frostbloom is a potent magical flower, found in [the tundra keep](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tundra-Keep). It freezes blocks, makes snow around it, damages blazes, magma cubes and striders, and heals snow golems. It also drops [frostbloom petals](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom-Petals) when bone-mealed.
 
 <details>

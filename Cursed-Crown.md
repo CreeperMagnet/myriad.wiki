@@ -1,3 +1,5 @@
+[[/images/index_icons/016.png|icon]]
+
 The cursed crown can be found by mining soul sand with a [fortune shovel](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fortune-Shovel-Loot) or in bastion loot. They change all of your mob and farming loot to gold, and come with built-in curse of binding. Yikes.
 
 <details>

@@ -1,3 +1,5 @@
+[[/images/index_icons/012.png|icon]]
+
 Axolotl buckets now have proper variants, so you can see what type of axolotl you have in your bucket. This also works with baby axolotls, which are insanely cute.
 
 <details>

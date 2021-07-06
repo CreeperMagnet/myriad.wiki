@@ -1,3 +1,5 @@
+[[/images/index_icons/003.png|icon]]
+
 Anvils dropped onto glass and amethyst blocks will smash them into a spray of particles! This also works on glowstone, which sprays out lots of fun potion effects. You can also crack blocks by dropping anvils on them too.
 
 <details>

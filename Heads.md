@@ -1,3 +1,5 @@
+[[/images/index_icons/037.png|icon]]
+
 Blazes, endermen, husks, strays, dragons, drowned, and players killed by charged creepers will now drop their heads. You can also craft your own head using the listed recipe.
 
 <details>

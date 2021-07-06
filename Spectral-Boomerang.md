@@ -1,3 +1,5 @@
+[[/images/index_icons/068.png|icon]]
+
 The spectral boomerang is the glowing version of the [normal boomerang](https://github.com/CreeperMagnet/the-creepers-code/wiki/Boomerang), crafted with glowstone. It can pass through walls and make mobs glow, but doesn't deal any damage. Incredibly useful for finding caves.
 
 <details>

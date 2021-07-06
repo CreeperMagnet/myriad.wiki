@@ -1,3 +1,5 @@
+[[/images/index_icons/056.png|icon]]
+
 The positional anchor is a useful technical block. When you insert an ender pearl inside it and power it, it will fire said ender pearl, teleporting you. It's very efficient for multiplayer or short-distance transport.
 
 <details>

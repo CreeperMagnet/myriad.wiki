@@ -1,3 +1,5 @@
+[[/images/index_icons/058.png|icon]]
+
 The quartz gemstone is made from putting quartz in a stonecutter. It adds the attack damage attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).
 
 <details>

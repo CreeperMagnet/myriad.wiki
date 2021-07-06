@@ -1,3 +1,5 @@
+[[/images/index_icons/024.png|icon]]
+
 Enchanted golden carrots give you night vision for five minutes. They also clear any blindness you may have. (Same for normal golden carrots.)
 
 <details>

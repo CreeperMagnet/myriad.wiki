@@ -1,3 +1,5 @@
+[[/images/index_icons/007.png|icon]]
+
 Fishing is now biome-based, meaning you can find different items/fish depending on the biome you're in. For example, you get shulker shells in the end rather than nautilus shells.
 
 <details>

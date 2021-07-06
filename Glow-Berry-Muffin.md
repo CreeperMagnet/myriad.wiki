@@ -1,3 +1,5 @@
+[[/images/index_icons/093.png|icon]]
+
 Glow berry muffins are a tasty food item. They're also superior to eating plain glow berries, since you can't accidentally plant them.
 
 <details>

@@ -1,3 +1,5 @@
+[[/images/index_icons/020.png|icon]]
+
 If you press shift mid-air when flying with elytra, they will close and you will fall. Dangerous, but it allows you to pull off tons of cool tricks!
 
 <details>

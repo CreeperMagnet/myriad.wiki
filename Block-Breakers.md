@@ -1,3 +1,5 @@
+[[/images/index_icons/008.png|icon]]
+
 Block breakers are made with any diamond tool or shears. When powered, they eat blocks, and "fart" the result out. They can be enchanted by "feeding" them enchanted books by throwing a book in front of their face and powering them.
 
 <details>

@@ -1,3 +1,5 @@
+[[/images/index_icons/085.png|icon]]
+
 Some village farm plots now spawn with a beehive. These beehives even include 1-2 bees inside. Easy bees for your towns!
 
 <details>

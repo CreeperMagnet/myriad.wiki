@@ -1,3 +1,5 @@
+[[/images/index_icons/040.png|icon]]
+
 Used to apply [gemstones](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gemstones), and [potions](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soaked-Rings) to [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). It requires [amethyst dust](https://github.com/CreeperMagnet/the-creepers-code/wiki/Amethyst-Dust) in order to add these items. If you add more than 20 dust, it will make your ring pristine, doubling its stats. There is also a helpful guide on the left of its GUI.
 
 <details>

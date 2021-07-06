@@ -1,3 +1,5 @@
+[[/images/index_icons/061.png|icon]]
+
 The gobblerift is a very unique carnivorous plant found within [end city additions](https://github.com/CreeperMagnet/the-creepers-code/wiki/End-City-Additions) in a growable seedling form. After growing to full size, it will become hungry. If you feed it enough meat, it will begin digesting and form [riftjuice](https://github.com/CreeperMagnet/the-creepers-code/wiki/Riftjuice-Bottle).
 
 <details>
