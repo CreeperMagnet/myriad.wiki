@@ -10,4 +10,5 @@ Since this block drops about 10 clay when finished hatching, and it is created w
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>

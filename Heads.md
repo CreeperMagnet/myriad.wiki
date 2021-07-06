@@ -11,6 +11,7 @@ As of V0.3, heads can now be crafted, making them hardcore-friendly. Making TCC 
 
 Version 0.1: Implemented
 Version 0.3: Implemented head recipe
+
 </details>
 
 <details>

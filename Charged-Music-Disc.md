@@ -10,6 +10,7 @@ The thunder lasts as long as the song lasts, making "blocks" at 5:45 the best so
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>
 
 <details>

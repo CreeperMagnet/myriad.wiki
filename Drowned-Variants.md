@@ -10,4 +10,5 @@ These mobs will spawn more commonly in warm oceans.
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>

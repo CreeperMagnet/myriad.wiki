@@ -10,4 +10,5 @@ There are eight possible states of cake.
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

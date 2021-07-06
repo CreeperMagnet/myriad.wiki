@@ -10,4 +10,5 @@ Fun feature trivia: Originally, this feature gave you fire resistance if you die
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

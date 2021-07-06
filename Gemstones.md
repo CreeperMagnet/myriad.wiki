@@ -10,4 +10,5 @@ There are way too many gemstones. I'm going insane.
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

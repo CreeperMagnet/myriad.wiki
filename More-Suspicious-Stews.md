@@ -11,6 +11,7 @@ The levitation effect lasts 10 seconds, while the watering breathing effect last
 
 Version 0.2: Implemented
 Version 0.5: Added flowering azalea stew
+
 </details>
 
 <details>

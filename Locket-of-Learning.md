@@ -11,6 +11,7 @@ Fun feature trivia: The locket can store exactly one point less than 30 levels. 
 
 Version 0.4: Implemented
 Version 0.5: Can now repair items with mending
+
 </details>
 
 <details>

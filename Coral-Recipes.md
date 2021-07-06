@@ -10,4 +10,5 @@ Since coral fans and coral plants are farmable, this makes coral blocks fully re
 <summary>History</summary>
 
 Version 0.2: Implemented
+
 </details>

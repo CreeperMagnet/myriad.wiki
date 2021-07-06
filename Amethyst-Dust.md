@@ -10,6 +10,7 @@ I wonder what amethyst dust tastes like.
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>
 
 <details>

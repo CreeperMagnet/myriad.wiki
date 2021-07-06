@@ -10,4 +10,5 @@ Witches don't like it when you hit them, so they get mad if you do that while tr
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

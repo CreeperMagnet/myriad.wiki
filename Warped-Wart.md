@@ -10,6 +10,7 @@ Fun feature trivia: I came up with this feature after realizing warped roots wer
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>
 
 <details>

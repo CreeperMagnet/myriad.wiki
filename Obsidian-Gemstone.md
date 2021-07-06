@@ -10,6 +10,7 @@ The normal variant gives +1 knockback resistance, while the pristine variant giv
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>
 
 <details>

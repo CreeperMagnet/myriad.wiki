@@ -10,6 +10,7 @@ Since bat wings' base item is technically rabbit hide, these can also be crafted
 <summary>History</summary>
 
 Version 0.2: Added
+
 </details>
 
 <details>

@@ -10,6 +10,7 @@ Since pillager outposts spawn nearby villages, the 'pillage' variant of this ite
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>
 
 <details>

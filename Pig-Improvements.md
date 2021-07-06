@@ -10,4 +10,5 @@ The chance for having 3 pigs is 50%
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

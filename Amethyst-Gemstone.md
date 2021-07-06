@@ -10,6 +10,7 @@ The normal variant makes you items despawn after 10 minutes, while the pristine 
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>
 
 <details>

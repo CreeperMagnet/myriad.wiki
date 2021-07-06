@@ -10,4 +10,5 @@ The blindness effect lasts exactly 30 seconds.
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>

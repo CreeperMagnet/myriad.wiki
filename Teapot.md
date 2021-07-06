@@ -10,6 +10,7 @@ Tea cannot be brewed in a teapot if the campfire is not lit.
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>
 
 <details>

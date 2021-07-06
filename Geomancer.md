@@ -10,6 +10,7 @@ Geomancers will always summon explosive pillars if you're within four blocks of 
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>
 
 <details>

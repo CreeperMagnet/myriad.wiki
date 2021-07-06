@@ -10,6 +10,7 @@ The normal variant gives 1 bonus xp point per kill, while the pristine variant g
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>
 
 <details>

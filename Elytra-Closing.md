@@ -10,4 +10,5 @@ This feature allows you to completely mitigate "kinetic energy" damage when you 
 <summary>History</summary>
 
 Version 0.2: Implemented
+
 </details>

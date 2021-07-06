@@ -10,4 +10,5 @@ There is always at least one locket of learning, inside the one major loot room 
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

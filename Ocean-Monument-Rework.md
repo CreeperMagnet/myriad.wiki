@@ -10,4 +10,5 @@ The monument that is generated is always the same, except for the loot chests in
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>

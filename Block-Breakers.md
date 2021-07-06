@@ -19,6 +19,7 @@ Version 0.2: Added the snipper variant
 Version 0.3: Added the harvester variant and enchantments
 Version 0.4: Added efficiency enchantment support and doTileDrops gamerule support
 Version 0.5: Can now be crafted with deepslate and blackstone
+
 </details>
 
 <details>

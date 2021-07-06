@@ -10,6 +10,7 @@ Snails take damage in deserts, mesas, savannahs, and every nether biome. ...exce
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>
 
 <details>

@@ -10,4 +10,5 @@ As an additional bonus, salmon are more common in rivers, and pufferfish are mor
 <summary>History</summary>
 
 Version 0.2: Implemented
+
 </details>

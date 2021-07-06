@@ -10,6 +10,7 @@ Iceologers have 20 hearts, making them very durable, and even more deadly.
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>
 
 <details>

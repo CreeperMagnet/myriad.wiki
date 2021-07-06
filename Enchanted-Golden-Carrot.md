@@ -10,6 +10,7 @@ The enchanted golden carrot gives the same amount of food bars as the normal gol
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>
 
 <details>

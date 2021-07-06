@@ -11,6 +11,7 @@ The paintbrush automatically prioritizes the dye that is in your offhand. Makes 
 
 Version 0.3: Implemented
 Version 0.4: Added shulker dyeing
+
 </details>
 
 <details>

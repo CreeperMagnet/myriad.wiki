@@ -15,6 +15,7 @@ Valid Enchantments:
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>
 
 <details>

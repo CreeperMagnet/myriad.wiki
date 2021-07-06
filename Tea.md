@@ -26,6 +26,7 @@ this compendium.
 
 Version 0.4: Implemented
 Version 0.5: Glow lichen now makes clearsight tea, rather than glowstone dust.
+
 </details>
 
 <details>

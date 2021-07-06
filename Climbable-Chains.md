@@ -10,4 +10,5 @@ This feature also applies when the chain is sideways, meaning you can make inter
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

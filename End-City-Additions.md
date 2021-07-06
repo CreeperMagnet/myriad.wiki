@@ -10,4 +10,5 @@ On average, an end city will have about one addition. Collecting the data for th
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

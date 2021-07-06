@@ -10,4 +10,5 @@ Fun feature trivia: This recipe was added shortly after I read the code behind t
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

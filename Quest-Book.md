@@ -10,4 +10,5 @@ Completed quest books give a reward of 6 to 9 emerald blocks.
 <summary>History</summary>
 
 Version 0.1: Implemented
+
 </details>

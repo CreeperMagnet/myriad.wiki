@@ -11,4 +11,5 @@ If you type "/trigger emoji set <number>", the number will print out the corresp
 
 Version 0.3: Implemented
 Version 0.5: Added many new emoji and improved GUI
+
 </details>

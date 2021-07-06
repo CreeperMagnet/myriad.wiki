@@ -12,4 +12,5 @@ Each potion has 60 durability.
 Version 0.1: Implemented
 Version 0.2: Now has durability
 Version 0.5: Can now longer have instant effects
+
 </details>

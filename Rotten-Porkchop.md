@@ -11,6 +11,7 @@ Gives nausea for 30 seconds and also angers all zombified piglins in the area.
 
 Version 0.1: Implemented
 Version 0.3: Now drop from zoglins
+
 </details>
 
 <details>

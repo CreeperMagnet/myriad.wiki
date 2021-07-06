@@ -10,4 +10,5 @@ This feature only applies to savannah, taiga, and plains villages.
 <summary>History</summary>
 
 Version 0.4: Added
+
 </details>

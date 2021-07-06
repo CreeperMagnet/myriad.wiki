@@ -11,6 +11,7 @@ Fun feature trivia: Even I don't know if it's a food or a weapon.
 
 Version 0.1: Implemented
 Version 0.2: Added the ability to eat
+
 </details>
 
 <details>

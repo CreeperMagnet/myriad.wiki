@@ -10,4 +10,5 @@ Riftjuice displays the custom name and coordinates of the gobblerift it's harves
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

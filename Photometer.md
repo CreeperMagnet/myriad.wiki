@@ -14,6 +14,7 @@ The light levels are as follows;
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>
 
 <details>

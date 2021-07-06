@@ -10,4 +10,5 @@ This feature will remove any enchantments on the trident as well, so be careful.
 <summary>History</summary>
 
 Version 0.2: Implemented
+
 </details>

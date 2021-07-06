@@ -10,4 +10,5 @@ Fun feature trivia: This feature was coded after I got sick and tired looking fo
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

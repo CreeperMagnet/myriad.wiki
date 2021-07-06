@@ -10,6 +10,7 @@ This feature is also affected by the "absorption improvements" feature. The effe
 <summary>History</summary>
 
 Version 0.2: Implemented
+
 </details>
 
 <details>

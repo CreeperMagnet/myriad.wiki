@@ -10,4 +10,5 @@ Fun fact: This feature is far too adorable.
 <summary>History</summary>
 
 Version 0.5: Added
+
 </details>

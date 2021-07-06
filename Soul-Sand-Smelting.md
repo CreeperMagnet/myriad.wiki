@@ -10,4 +10,5 @@ This recipe smelts twice as fast as normal glass, because spooky reasons.
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 </details>

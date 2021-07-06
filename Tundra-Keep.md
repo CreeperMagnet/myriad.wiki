@@ -10,4 +10,5 @@ This structure is technically a pillager outpost, so it spawns nearby villages a
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 </details>

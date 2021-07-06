@@ -10,4 +10,5 @@ The chance to get an addition with a trident is 50%, while every other ruin addi
 <summary>History</summary>
 
 Version 0.5: Implemented
+
 </details>

@@ -10,4 +10,5 @@ This recipe works off of any damaged anvil, repairing it to full, meaning it wou
 <summary>History</summary>
 
 Version 0.4: Added
+
 </details>

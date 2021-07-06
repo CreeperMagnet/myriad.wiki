@@ -11,6 +11,7 @@ Positional anchors will also give out a comparator signal when filled, allowing 
 
 Version 0.4: Implemented
 Version 0.5: Changed the recipe to use deepslate rather than purpur
+
 </details>
 
 <details>
