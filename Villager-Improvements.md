@@ -1,7 +1,8 @@
 <details>
 <summary>More Info</summary>
 
-```...perhaps there's a funny advancement for getting a villager to sleep in the nether?```
+```...perhaps there's a funny advancement for getting a villager to sleep in the nether?
+```
 </details>
 
 Masons now sell pristine [gemstones](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gemstones), while toolsmiths sell [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). Masons will also buy a random shard item from you. Additionally, as an extra improvement, villagers will now explode when they sleep in the nether or end.

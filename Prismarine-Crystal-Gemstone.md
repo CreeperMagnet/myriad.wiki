@@ -1,7 +1,8 @@
 <details>
 <summary>More Info</summary>
 
-```The normal variant gives +10% attack speed, while the pristine variant gives +20%.```
+```The normal variant gives +10% attack speed, while the pristine variant gives +20%.
+```
 </details>
 
 The prismarine crystal gemstone is made from putting prismarine crystals in a stonecutter. It adds the attack speed attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

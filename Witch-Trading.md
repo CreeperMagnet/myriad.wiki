@@ -1,7 +1,8 @@
 <details>
 <summary>More Info</summary>
 
-```Witches don't like it when you hit them, so they get mad if you do that while trading...```
+```Witches don't like it when you hit them, so they get mad if you do that while trading...
+```
 </details>
 
 If you wear a [witch hat](https://github.com/CreeperMagnet/the-creepers-code/wiki/Witch-Hat) and approach a witch with no other players around, they will offer you various trades, such as buying potion ingredients and selling plants and materials for spider eyes. They even sell [peculiar berries](https://github.com/CreeperMagnet/the-creepers-code/wiki/Peculiar-Berries)!

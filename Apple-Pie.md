@@ -1,7 +1,8 @@
 <details>
 <summary>More Info</summary>
 
-```You can eat this item three times, for 4 hunger the first time, 3 the second, and 2 the last.```
+```You can eat this item three times, for 4 hunger the first time, 3 the second, and 2 the last.
+```
 </details>
 
 Apple pie is a unique food item that can be eaten three times, as it has three slices. Don't eat the last slice of your friend's pie though, they'll get mad.
