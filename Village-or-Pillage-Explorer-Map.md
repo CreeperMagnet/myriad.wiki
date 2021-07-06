@@ -1,15 +1,22 @@
 This explorer map can lead you to either a village or a pillager outpost. It's a 50/50 chance for either, and you won't know until you follow the map. Good luck!
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Since pillager outposts spawn nearby villages, the 'pillage' variant of this item is much more valuable.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+[ChromaKey](https://github.com/ChromaKey81): Created
 
 </details>
 

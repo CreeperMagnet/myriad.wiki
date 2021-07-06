@@ -1,6 +1,13 @@
 The netherite ring is the netherite version of the [iron ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). It shares the same potion behavior as the [golden ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Ring) and it cannot be burned in lava or fire.
 
 <details>
+<summary>History</summary>
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Durability: 175
@@ -12,9 +19,9 @@ Valid Enchantments:
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

@@ -1,6 +1,13 @@
 The photometer is a useful tool that can be used to measure light level when in either of your hands. The levels it shows are directly correlated to what mobs can spawn there. See the 'more info' icon.
 
 <details>
+<summary>History</summary>
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 The light levels are as follows;
@@ -11,9 +18,9 @@ The light levels are as follows;
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

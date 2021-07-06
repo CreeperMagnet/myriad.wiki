@@ -1,15 +1,22 @@
 Snail mucus is the main product of the [snail](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail), and is created after feeding it beetroot. It can be used to lengthen the effects of [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea), and also can be used as slime in recipes.
 
 <details>
+<summary>History</summary>
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Snail mucus is quite literally a retextured slime ball, so it has all the uses of a slime ball, including being able to be crafted into slime blocks.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

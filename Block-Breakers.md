@@ -1,17 +1,6 @@
 Block breakers are made with any diamond tool or shears. When powered, they eat blocks, and "fart" the result out. They can be enchanted by "feeding" them enchanted books by throwing a book in front of their face and powering them.
 
 <details>
-<summary>More Info</summary>
-
-Valid Enchantments:
- - Efficiency
- - Silk Touch
- - Fortune
-
-Efficiency affects how many blocks the block breaker can break in front of it, while silk touch and fortune have the expected effects.
-</details>
-
-<details>
 <summary>History</summary>
 
 [Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
@@ -23,6 +12,28 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 [Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added efficiency enchantment support and doTileDrops gamerule support
 
 [Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Can now be crafted with deepslate and blackstone
+
+</details>
+
+<details>
+<summary>More Info</summary>
+
+Valid Enchantments:
+ - Efficiency
+ - Silk Touch
+ - Fortune
+
+Efficiency affects how many blocks the block breaker can break in front of it, while silk touch and fortune have the expected effects.
+</details>
+
+<details>
+<summary>Contributors</summary>
+
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
+
+[ChromaKey](https://github.com/ChromaKey81): Implemented efficiency enchantments
+
+[Ellivers](https://github.com/Ellivers): Rewrote majority of the code
 
 </details>
 

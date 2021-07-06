@@ -1,15 +1,22 @@
 The phantom item frame is an amazing tool for decoration, and another use for phantom membranes. When you place an item in it, the frame surrounding it will turn invisible, leaving only the item.
 
 <details>
+<summary>History</summary>
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Phantom item frames obey all breaking behaviors that item frames do. This is because Ellivers is amazing.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+[Ellivers](https://github.com/Ellivers): Created
 
 </details>
 

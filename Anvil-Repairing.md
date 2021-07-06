@@ -1,14 +1,23 @@
 Anvils can now be repaired using an iron block in a smithing table. Incredibly useful, especially if you don't want to waste any iron.
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 This recipe works off of any damaged anvil, repairing it to full, meaning it would be smartest to use this on a heavily damaged anvil.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added
+Magnogen: Suggested
+
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>

@@ -1,17 +1,26 @@
 The positional anchor is a useful technical block. When you insert an ender pearl inside it and power it, it will fire said ender pearl, teleporting you. It's very efficient for multiplayer or short-distance transport.
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Changed the recipe to use deepslate rather than purpur
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Positional anchors will also give out a comparator signal when filled, allowing you to attach even more fun redstone to it.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+[TheNuclearNexus](https://github.com/TheNuclearNexus): Implemented
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Changed the recipe to use deepslate rather than purpur
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created and recoded
 
 </details>
 

@@ -1,14 +1,23 @@
 Riftjuice is a special liquid harvested from full-size [gobblerifts](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gobblerift) that have digested some meat. When drank, riftjuice teleports you back to the location of the gobblerift you took it from. This doesn't work if the gobblerift is broken or moved.
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Riftjuice displays the custom name and coordinates of the gobblerift it's harvested from in its lore.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
+
+[Ellivers](https://github.com/Ellivers): Made sounds
 
 </details>

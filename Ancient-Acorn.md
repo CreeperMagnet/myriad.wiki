@@ -1,12 +1,6 @@
 Ancient acorns are found rarely in mega tree taigas, where they drop from spruce leaves, or from mining podzol with a fortune shovel. When eaten, you gain Haste II. They are also traded by wandering traders.
 
 <details>
-<summary>More Info</summary>
-
-The Haste II effect lasts five minutes.
-</details>
-
-<details>
 <summary>History</summary>
 
 [Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Added
@@ -16,6 +10,19 @@ The Haste II effect lasts five minutes.
 [Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be brewed into a tea
 
 [Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Nerfed the duration and are now traded by wandering traders
+
+</details>
+
+<details>
+<summary>More Info</summary>
+
+The Haste II effect lasts five minutes.
+</details>
+
+<details>
+<summary>Contributors</summary>
+
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

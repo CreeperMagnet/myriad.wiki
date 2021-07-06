@@ -1,6 +1,15 @@
 Tea is a useful remedy to negative potion effects. It is made using a [teapot](https://github.com/CreeperMagnet/the-creepers-code/wiki/Teapot) and [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart). Each tea gives a 5-minute immunity to a specific negative effect depending on the ingredients used. A list can be found under 'More Info'.
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Glow lichen now makes clearsight tea, rather than glowstone dust.
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Dandelion: Nausea
@@ -22,11 +31,9 @@ this compendium.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
-
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Glow lichen now makes clearsight tea, rather than glowstone dust.
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

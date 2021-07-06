@@ -1,17 +1,24 @@
 This farming tool can mine entire groups of crops in one swoop, replanting the seeds as it goes. It's also a decent weapon, and is made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard).
 
 <details>
+<summary>History</summary>
+
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
+
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added replanting behavior
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 The maximum range for the scythe "reaping" is four blocks from the player.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
-
-[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added replanting behavior
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

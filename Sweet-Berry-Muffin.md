@@ -1,15 +1,22 @@
 Sweet berry muffins are a tasty food item. They're also superior to eating plain sweet berries, since you can't accidentally plant them.
 
 <details>
+<summary>History</summary>
+
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Fun feature trivia: This feature was implemented after I started going insane after accidentally planting my berries hundreds of times over.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

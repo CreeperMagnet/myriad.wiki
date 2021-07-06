@@ -1,15 +1,22 @@
 The main fuel for the [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table). It can be found by breaking amethyst buds (not budding amethyst) that are not fully grown, or by smashing any amethyst block with an [anvil](https://github.com/CreeperMagnet/the-creepers-code/wiki/Anvil-Smashing).
 
 <details>
+<summary>History</summary>
+
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 I wonder what amethyst dust tastes like.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

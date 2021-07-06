@@ -1,17 +1,24 @@
 The paintbrush is a tool that can be used in conjunction with dyes in order to dye blocks. It can be used on concrete, shulker boxes, and many other things. It can also cycle paintings' art and color shulkers.
 
 <details>
+<summary>History</summary>
+
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added shulker dyeing
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 The paintbrush automatically prioritizes the dye that is in your offhand. Makes for easy organization when building.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
-
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added shulker dyeing
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

@@ -1,17 +1,24 @@
 Witch hats are a fun hat you can wear to look cool. They're dropped by witches. They can also be used to disguise yourself as a witch for [witch trading](https://github.com/CreeperMagnet/the-creepers-code/wiki/Witch-Trading).
 
 <details>
+<summary>History</summary>
+
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be used in witch trading, drop rate has been tripled, and added armor stand functionality
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Witch hats will only drop if you kill the witch by hand, meaning that witch farms won't get clogged up.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
-
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be used in witch trading, drop rate has been tripled, and added armor stand functionality
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

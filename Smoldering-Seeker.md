@@ -1,17 +1,26 @@
 Smoldering seekers are special compasses crafted with [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard) that point to nether fortresses when clicked in the nether. No more searching for eons! They can also be bound to lodestones and found in ruined portal loot.
 
 <details>
+<summary>History</summary>
+
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added to ruined portal loot
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Fun feature trivia: This feature was implemented shortly after I spent two hours unsuccessfully trying to find a nether fortress.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added to ruined portal loot
+Hinge: Suggested ruined portal loot
 
 </details>
 

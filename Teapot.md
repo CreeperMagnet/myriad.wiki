@@ -1,15 +1,22 @@
 The teapot is used to create [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) using [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart). To begin, you must put the teapot on top of a lit campfire and fill it with water. Then, add the wart and your ingredient of choice, and take it out using a teacup. (Recipe shown on '%1$s' page.)
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Tea cannot be brewed in a teapot if the campfire is not lit.
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 

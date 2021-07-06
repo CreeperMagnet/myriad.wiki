@@ -1,15 +1,22 @@
 A key ingredient in making [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea). Not very useful outside of that. There's also a warped wart block recipe added, requiring 2 nether wart and 2 warped roots, which doesn't quite deserve its own entry.
 
 <details>
+<summary>History</summary>
+
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+
+</details>
+
+<details>
 <summary>More Info</summary>
 
 Fun feature trivia: I came up with this feature after realizing warped roots were practically useless. I'm still thinking of uses for the crimson variants...
 </details>
 
 <details>
-<summary>History</summary>
+<summary>Contributors</summary>
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+[CreeperMagnet_](https://github.com/CreeperMagnet): Created
 
 </details>
 
