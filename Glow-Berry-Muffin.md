@@ -18,7 +18,7 @@ Fun fact: The texture for this item was fought about for many hours. It was funn
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/glow_berry_muffin.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/glow_berry_muffin.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

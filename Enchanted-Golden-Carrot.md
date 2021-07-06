@@ -18,7 +18,7 @@ The enchanted golden carrot gives the same amount of food bars as the normal gol
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/enchanted_golden_carrot.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/enchanted_golden_carrot.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

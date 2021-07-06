@@ -18,7 +18,7 @@ Fun feature trivia: This feature was implemented after I started going insane af
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/sweet_berry_muffin.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/sweet_berry_muffin.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

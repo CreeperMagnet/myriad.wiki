@@ -18,7 +18,7 @@ The normal variant gives +1 heart, the pristine variant gives +2 hearts.
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/diamond_gemstone.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/diamond_gemstone.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

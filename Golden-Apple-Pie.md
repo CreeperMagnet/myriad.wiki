@@ -18,7 +18,7 @@ This feature is also affected by the "absorption improvements" feature. The effe
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/golden_apple_pie.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/golden_apple_pie.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

@@ -20,7 +20,7 @@ As of V0.3, heads can now be crafted, making them hardcore-friendly. Making TCC 
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/heads.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/heads.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

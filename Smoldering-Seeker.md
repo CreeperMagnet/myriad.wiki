@@ -20,7 +20,7 @@ Fun feature trivia: This feature was implemented shortly after I spent two hours
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/smoldering_seeker.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/smoldering_seeker.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

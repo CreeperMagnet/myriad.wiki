@@ -18,7 +18,7 @@ The range for a normal ender pearl gemstone is 3 blocks, while the pristine vari
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/ender_pearl_gemstone.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/ender_pearl_gemstone.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 

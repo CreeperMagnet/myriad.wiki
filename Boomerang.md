@@ -25,7 +25,7 @@ Valid Enchantments:
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/boomerang.png" width=400 align=center>
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/boomerang.png" width=400 align=center,style="image-rendering:pixelated">
 
 </details>
 
