@@ -16,13 +16,6 @@ Fun feature trivia: This recipe was added shortly after I read the code behind t
 </details>
 
 <details>
-<summary>Recipe</summary>
-
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/enchanted_golden_apple_recipe.png" width=400 align=center>
-
-</details>
-
-<details>
 <summary>Contributors</summary>
 
 [CreeperMagnet_](https://github.com/CreeperMagnet): Created

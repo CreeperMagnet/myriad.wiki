@@ -16,13 +16,6 @@ This recipe works off of any damaged anvil, repairing it to full, meaning it wou
 </details>
 
 <details>
-<summary>Recipe</summary>
-
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/anvil_repairing.png" width=400 align=center>
-
-</details>
-
-<details>
 <summary>Contributors</summary>
 
 Magnogen: Suggested
