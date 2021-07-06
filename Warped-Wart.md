@@ -1,7 +1,16 @@
+A key ingredient in making [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea). Not very useful outside of that. There's also a warped wart block recipe added, requiring 2 nether wart and 2 warped roots, which doesn't quite deserve its own entry.
+
 <details>
 <summary>More Info</summary>
 
 Fun feature trivia: I came up with this feature after realizing warped roots were practically useless. I'm still thinking of uses for the crimson variants...
 </details>
 
-A key ingredient in making [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea). Not very useful outside of that. There's also a warped wart block recipe added, requiring 2 nether wart and 2 warped roots, which doesn't quite deserve its own entry.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/warped_wart
+```
+
+</details>

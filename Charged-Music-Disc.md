@@ -1,7 +1,16 @@
+Charged music discs are obtained from charged creepers shot and killed by skeletons or [piglins](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pigstep-From-Piglins). They make the weather thunder when put into a jukebox.
+
 <details>
 <summary>More Info</summary>
 
 The thunder lasts as long as the song lasts, making "blocks" at 5:45 the best song for this feature.
 </details>
 
-Charged music discs are obtained from charged creepers shot and killed by skeletons or [piglins](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pigstep-From-Piglins). They make the weather thunder when put into a jukebox.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/charged_music_disc
+```
+
+</details>

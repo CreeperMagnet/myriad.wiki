@@ -1,7 +1,16 @@
+The paintbrush is a tool that can be used in conjunction with dyes in order to dye blocks. It can be used on concrete, shulker boxes, and many other things. It can also cycle paintings' art and color shulkers.
+
 <details>
 <summary>More Info</summary>
 
 The paintbrush automatically prioritizes the dye that is in your offhand. Makes for easy organization when building.
 </details>
 
-The paintbrush is a tool that can be used in conjunction with dyes in order to dye blocks. It can be used on concrete, shulker boxes, and many other things. It can also cycle paintings' art and color shulkers.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/paintbrush
+```
+
+</details>

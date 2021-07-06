@@ -1,7 +1,7 @@
+The monument has been completely reworked to include better loot, a better build, and tons of other general improvements. You now even get a trident for raiding it!
+
 <details>
 <summary>More Info</summary>
 
 The monument that is generated is always the same, except for the loot chests in the major loot room.
 </details>
-
-The monument has been completely reworked to include better loot, a better build, and tons of other general improvements. You now even get a trident for raiding it!

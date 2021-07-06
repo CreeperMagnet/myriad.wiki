@@ -1,7 +1,16 @@
+You can now make suspicious stew from chorus flowers to give yourself a short amount of levitation, or with flowering azaleas to give yourself water breathing.
+
 <details>
 <summary>More Info</summary>
 
 The levitation effect lasts 10 seconds, while the watering breathing effect lasts 20 seconds.
 </details>
 
-You can now make suspicious stew from chorus flowers to give yourself a short amount of levitation, or with flowering azaleas to give yourself water breathing.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/suspicious_stew
+```
+
+</details>

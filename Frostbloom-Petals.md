@@ -1,7 +1,16 @@
+When eaten, these petals give you regeneration, as well as slowness and an icy screen overlay. They are dropped by [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed, and are dropped by strays and [iceologers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer). They can be made into a [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) too.
+
 <details>
 <summary>More Info</summary>
 
 The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This makes it sub-par for PvP, but it's still very powerful for PvE.
 </details>
 
-When eaten, these petals give you regeneration, as well as slowness and an icy screen overlay. They are dropped by [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed, and are dropped by strays and [iceologers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer). They can be made into a [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) too.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/frostbloom_petals
+```
+
+</details>

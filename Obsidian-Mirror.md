@@ -1,3 +1,5 @@
+The obsidian mirror, made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard), flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.
+
 <details>
 <summary>More Info</summary>
 
@@ -24,4 +26,11 @@ Resistance -> Wither
 Hunger -> Saturation
 </details>
 
-The obsidian mirror, made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard), flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/obsidian_mirror
+```
+
+</details>

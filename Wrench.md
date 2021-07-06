@@ -1,7 +1,16 @@
+The wrench is a useful tool used to rotate lots of blocks. Chests, pillars, logs, etc. They can also see how many bees are in a hive and measure horse statistics.
+
 <details>
 <summary>More Info</summary>
 
 Wrenches can even rotate closed iron trapdoors to open them.
 </details>
 
-The wrench is a useful tool used to rotate lots of blocks. Chests, pillars, logs, etc. They can also see how many bees are in a hive and measure horse statistics.
+<details>
+<summary>Give Command</summary>
+
+```
+/loot give @s loot tcc:items/wrench
+```
+
+</details>
