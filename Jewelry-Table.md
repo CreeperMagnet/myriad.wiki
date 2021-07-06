@@ -16,6 +16,9 @@ Can also be used to repair gemstone rings by re-adding the same type of gemstone
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/jewelry_table
 ```

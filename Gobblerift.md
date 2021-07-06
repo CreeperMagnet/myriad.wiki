@@ -11,6 +11,9 @@ The amount of food it takes to fill a gobblerift is about 32 pieces. This can va
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/gobblerift
 ```

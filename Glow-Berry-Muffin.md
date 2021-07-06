@@ -11,6 +11,9 @@ Fun fact: The texture for this item was fought about for many hours. It was funn
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/glow_berry_muffin
 ```

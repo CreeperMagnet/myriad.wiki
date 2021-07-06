@@ -11,6 +11,9 @@ It takes a full 30 seconds to smelt one obsidian shard.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /give @s repeating_command_block
 ```

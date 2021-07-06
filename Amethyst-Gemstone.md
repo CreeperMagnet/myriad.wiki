@@ -11,6 +11,9 @@ The normal variant makes you items despawn after 10 minutes, while the pristine 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/amethyst_gemstone
 ```

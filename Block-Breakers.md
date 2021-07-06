@@ -16,6 +16,9 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/block_breaker
 ```

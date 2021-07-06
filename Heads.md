@@ -11,6 +11,9 @@ As of V0.3, heads can now be crafted, making them hardcore-friendly. Making TCC 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:recipes/player_head
 ```

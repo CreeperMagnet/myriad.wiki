@@ -11,6 +11,9 @@ The rate at which the frostbloom lays down snow is proportional to the random ti
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/frostbloom
 ```

@@ -11,6 +11,9 @@ The normal variant gives +10% attack speed, while the pristine variant gives +20
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/prismarine_crystal_gemstone
 ```

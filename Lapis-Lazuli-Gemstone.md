@@ -11,6 +11,9 @@ The normal variant gives 1 bonus xp point per kill, while the pristine variant g
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/lapis_lazuli_gemstone
 ```

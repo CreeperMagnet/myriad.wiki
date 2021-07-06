@@ -11,6 +11,9 @@ The levitation effect lasts 10 seconds, while the watering breathing effect last
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/suspicious_stew
 ```

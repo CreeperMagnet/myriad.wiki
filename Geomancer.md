@@ -11,6 +11,9 @@ Geomancers will always summon explosive pillars if you're within four blocks of 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/geomancer_spawn_egg
 ```

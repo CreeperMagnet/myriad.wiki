@@ -11,6 +11,9 @@ Fun feature trivia: This feature was implemented after I started going insane af
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/sweet_berry_muffin
 ```

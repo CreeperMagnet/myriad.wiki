@@ -11,6 +11,9 @@ Since pillager outposts spawn nearby villages, the 'pillage' variant of this ite
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/village_or_pillage_explorer_map
 ```

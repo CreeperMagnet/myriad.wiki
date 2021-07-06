@@ -11,6 +11,9 @@ The normal variant gives +1 knockback resistance, while the pristine variant giv
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/obsidian_gemstone
 ```

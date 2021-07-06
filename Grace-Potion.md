@@ -11,6 +11,9 @@ Fun feature trivia: Until V0.4, this feature didn't actually give you any potion
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/grace_potion
 ```

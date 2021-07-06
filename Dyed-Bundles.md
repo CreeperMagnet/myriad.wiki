@@ -11,6 +11,9 @@ There are 16 colors of dyed bundle. You cannot redye a bundle.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/dyed_bundle/green
 ```

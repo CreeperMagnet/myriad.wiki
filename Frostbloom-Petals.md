@@ -11,6 +11,9 @@ The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This m
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/frostbloom_petals
 ```

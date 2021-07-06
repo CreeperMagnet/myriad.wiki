@@ -11,6 +11,9 @@ Since bat wings' base item is technically rabbit hide, these can also be crafted
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/bat_wing
 ```

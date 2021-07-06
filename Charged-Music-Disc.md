@@ -11,6 +11,9 @@ The thunder lasts as long as the song lasts, making "blocks" at 5:45 the best so
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/charged_music_disc
 ```

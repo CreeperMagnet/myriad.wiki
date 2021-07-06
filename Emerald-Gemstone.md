@@ -11,6 +11,9 @@ With a normal emerald gemstone, mobs have a 25% of dropping double the loot. Wit
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/emerald_gemstone
 ```

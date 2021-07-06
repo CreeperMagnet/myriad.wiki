@@ -11,6 +11,9 @@ The normal variant gives +10% attack damage, while the pristine variant gives +2
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/quartz_gemstone
 ```

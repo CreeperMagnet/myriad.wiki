@@ -19,6 +19,9 @@ Valid Enchantments:
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/iron_ring
 ```

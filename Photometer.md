@@ -15,6 +15,9 @@ The light levels are as follows;
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/photometer
 ```

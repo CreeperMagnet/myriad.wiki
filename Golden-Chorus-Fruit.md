@@ -11,6 +11,9 @@ The maximum distance that you can teleport using this feature is 2000 blocks. Ho
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/golden_chorus_fruit
 ```

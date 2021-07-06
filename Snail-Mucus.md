@@ -11,6 +11,9 @@ Snail mucus is quite literally a retextured slime ball, so it has all the uses o
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/snail_mucus
 ```

@@ -11,6 +11,9 @@ The normal variant gives +1 heart, the pristine variant gives +2 hearts.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/diamond_gemstone
 ```

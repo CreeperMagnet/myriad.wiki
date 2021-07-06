@@ -11,6 +11,9 @@ Positional anchors will also give out a comparator signal when filled, allowing 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/positional_anchor
 ```

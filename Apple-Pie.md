@@ -11,6 +11,9 @@ You can eat this item three times, for 4 hunger the first time, 3 the second, an
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/apple_pie
 ```

@@ -11,6 +11,9 @@ The maximum range for the scythe "reaping" is four blocks from the player.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/obsidian_scythe
 ```

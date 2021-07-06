@@ -11,6 +11,9 @@ Fun feature trivia: This feature was implemented shortly after I spent two hours
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/smoldering_seeker
 ```

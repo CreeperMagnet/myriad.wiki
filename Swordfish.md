@@ -11,6 +11,9 @@ Fun feature trivia: Even I don't know if it's a food or a weapon.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/swordfish
 ```

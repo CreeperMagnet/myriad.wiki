@@ -11,6 +11,9 @@ Enchanters have 10 hearts, making them one of the weaker illagers.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/enchanter_spawn_egg
 ```

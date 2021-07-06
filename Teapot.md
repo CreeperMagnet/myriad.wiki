@@ -11,6 +11,9 @@ Tea cannot be brewed in a teapot if the campfire is not lit.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/teapot
 ```

@@ -11,6 +11,9 @@ The chance for a spawn egg is 25%, while the other 75% would be normal eggs.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/peculiar_berries
 ```

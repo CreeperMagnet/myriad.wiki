@@ -11,6 +11,9 @@ Iceologers have 20 hearts, making them very durable, and even more deadly.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/iceologer_spawn_egg
 ```

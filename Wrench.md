@@ -11,6 +11,9 @@ Wrenches can even rotate closed iron trapdoors to open them.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/wrench
 ```

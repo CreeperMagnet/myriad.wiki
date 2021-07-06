@@ -11,6 +11,9 @@ Phantom item frames obey all breaking behaviors that item frames do. This is bec
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/phantom_item_frame
 ```

@@ -11,6 +11,9 @@ I wonder what amethyst dust tastes like.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/amethyst_dust
 ```

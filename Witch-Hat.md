@@ -11,6 +11,9 @@ Witch hats will only drop if you kill the witch by hand, meaning that witch farm
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/witch_hat
 ```

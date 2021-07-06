@@ -11,6 +11,9 @@ Snails take damage in deserts, mesas, savannahs, and every nether biome. ...exce
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/snail_bucket
 ```

@@ -11,6 +11,9 @@ The reactor will only clear wither I, so the reactor cannot be used to easily de
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/nether_reactor_core
 ```

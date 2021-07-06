@@ -11,6 +11,9 @@ Fun feature trivia: The locket can store exactly one point less than 30 levels. 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/locket_of_learning
 ```

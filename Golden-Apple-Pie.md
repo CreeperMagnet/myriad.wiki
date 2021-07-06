@@ -11,6 +11,9 @@ This feature is also affected by the "absorption improvements" feature. The effe
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/golden_apple_pie
 ```

@@ -11,6 +11,9 @@ The Haste II effect lasts five minutes.
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/ancient_acorn
 ```

@@ -11,6 +11,9 @@ Fun feature trivia: I came up with this feature after realizing warped roots wer
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/warped_wart
 ```

@@ -11,6 +11,9 @@ The paintbrush automatically prioritizes the dye that is in your offhand. Makes 
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/paintbrush
 ```

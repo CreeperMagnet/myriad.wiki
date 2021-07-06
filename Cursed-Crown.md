@@ -11,6 +11,9 @@ This feature does not affect incredibly powerful magic items, such as totems, dr
 <summary>Give Command</summary>
 
 
+
+
+
 ```
 /loot give @s loot tcc:items/cursed_crown
 ```
