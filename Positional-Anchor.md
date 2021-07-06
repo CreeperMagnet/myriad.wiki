@@ -18,6 +18,13 @@ Positional anchors will also give out a comparator signal when filled, allowing 
 </details>
 
 <details>
+<summary>Recipe</summary>
+
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/positional_anchor.png" width=400 align=center>
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [TheNuclearNexus](https://github.com/TheNuclearNexus): Implemented

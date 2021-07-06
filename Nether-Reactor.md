@@ -16,6 +16,13 @@ The reactor will only clear wither I, so the reactor cannot be used to easily de
 </details>
 
 <details>
+<summary>Recipe</summary>
+
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/nether_reactor.png" width=400 align=center>
+
+</details>
+
+<details>
 <summary>Contributors</summary>
 
 [ChromaKey](https://github.com/ChromaKey81): Created
