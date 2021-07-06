@@ -9,7 +9,7 @@ The regeneration effect lasts 15 seconds, while the ice lasts 30 seconds. This m
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>
 

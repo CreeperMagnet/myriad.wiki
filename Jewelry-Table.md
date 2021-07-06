@@ -14,11 +14,11 @@ Can also be used to repair gemstone rings by re-adding the same type of gemstone
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.4: Added ring repairing
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added ring repairing
 
-Version 0.5: Completely reworked pristine gemstones and removed some enchantments
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Completely reworked pristine gemstones and removed some enchantments
 
 </details>
 

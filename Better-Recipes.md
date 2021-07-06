@@ -9,10 +9,10 @@ Fun feature trivia: After V0.3, many of the blackstone recipes were implemented 
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented most recipes
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented most recipes
 
-Version 0.3: Removed many nonsensical recipes
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Removed many nonsensical recipes
 
-Version 0.5: Added deepslate recipes and 6-count trapdoor recipes
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Added deepslate recipes and 6-count trapdoor recipes
 
 </details>

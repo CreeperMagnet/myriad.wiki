@@ -9,6 +9,6 @@ Fun feature trivia: Originally, this feature gave you fire resistance if you die
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
 </details>

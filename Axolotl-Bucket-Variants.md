@@ -9,6 +9,6 @@ Fun fact: This feature is far too adorable.
 <details>
 <summary>History</summary>
 
-Version 0.5: Added
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Added
 
 </details>

@@ -9,6 +9,6 @@ Fun feature trivia: This is likely the smallest TCC feature ever. So small, this
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>

@@ -9,9 +9,9 @@ Wrenches can even rotate closed iron trapdoors to open them.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.4: Optimized and added more supported blocks
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Optimized and added more supported blocks
 
 </details>
 

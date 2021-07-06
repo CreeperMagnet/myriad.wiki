@@ -9,9 +9,9 @@ As of V0.3, heads can now be crafted, making them hardcore-friendly. Making TCC 
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.3: Implemented head recipe
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented head recipe
 
 </details>
 

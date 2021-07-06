@@ -9,10 +9,10 @@ Each potion has 60 durability.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.2: Now has durability
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Now has durability
 
-Version 0.5: Can now longer have instant effects
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Can now longer have instant effects
 
 </details>

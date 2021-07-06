@@ -9,7 +9,7 @@ Enchanters have 10 hearts, making them one of the weaker illagers.
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>
 

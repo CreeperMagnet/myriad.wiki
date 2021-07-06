@@ -9,6 +9,6 @@ The monument that is generated is always the same, except for the loot chests in
 <details>
 <summary>History</summary>
 
-Version 0.5: Implemented
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
 
 </details>

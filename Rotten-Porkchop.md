@@ -9,9 +9,9 @@ Gives nausea for 30 seconds and also angers all zombified piglins in the area.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.3: Now drop from zoglins
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Now drop from zoglins
 
 </details>
 

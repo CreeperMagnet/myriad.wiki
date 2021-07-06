@@ -29,9 +29,9 @@ Hunger -> Saturation
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.5: Now flips positive effects into negatives as well
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Now flips positive effects into negatives as well
 
 </details>
 

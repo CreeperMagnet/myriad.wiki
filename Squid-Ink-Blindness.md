@@ -9,6 +9,6 @@ The blindness effect lasts 10 seconds.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
 </details>

@@ -9,10 +9,10 @@ When smashing glowstone, it gives all mobs in a 5-block radius glowing for a min
 <details>
 <summary>History</summary>
 
-Version 0.3: Added
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added
 
-Version 0.4: Can now crack blocks as well
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now crack blocks as well
 
-Version 0.5: Can now smash amethyst blocks
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Can now smash amethyst blocks
 
 </details>

@@ -9,9 +9,9 @@ The normal variant gives +10% attack damage, while the pristine variant gives +2
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.4: Reduced attribute values
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Reduced attribute values
 
 </details>
 

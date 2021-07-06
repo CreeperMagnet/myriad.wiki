@@ -9,11 +9,11 @@ This feature does not affect incredibly powerful magic items, such as totems, dr
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.4: Improved drop rates and added armor stand functionality
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Improved drop rates and added armor stand functionality
 
-Version 0.5: Heavily nerfed this feature
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Heavily nerfed this feature
 
 </details>
 

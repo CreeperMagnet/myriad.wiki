@@ -14,9 +14,9 @@ Valid Enchantments:
 <details>
 <summary>History</summary>
 
-Version 0.1: Added the boomerang
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Added the boomerang
 
-Version 0.4: Fixed neutral mob and wither damage
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Fixed neutral mob and wither damage
 
 </details>
 

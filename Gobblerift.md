@@ -9,7 +9,7 @@ The amount of food it takes to fill a gobblerift is about 32 pieces. This can va
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>
 

@@ -9,9 +9,9 @@ Fun feature trivia: Until V0.4, this feature didn't actually give you any potion
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.4: Can now be used on rings and swords
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be used on rings and swords
 
 </details>
 

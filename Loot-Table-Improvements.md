@@ -9,8 +9,8 @@ Fun feature trivia: The amount of iron nuggets dropped by zombies is the same ra
 <details>
 <summary>History</summary>
 
-Version 0.2: Implemented
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Implemented
 
-Version 0.5: Made it so shulkers always drop 2 shells with looting III
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Made it so shulkers always drop 2 shells with looting III
 
 </details>

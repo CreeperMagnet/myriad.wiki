@@ -9,7 +9,7 @@ The chance for a spawn egg is 25%, while the other 75% would be normal eggs.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
 </details>
 

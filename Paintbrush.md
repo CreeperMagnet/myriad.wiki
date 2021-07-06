@@ -9,9 +9,9 @@ The paintbrush automatically prioritizes the dye that is in your offhand. Makes 
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.4: Added shulker dyeing
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added shulker dyeing
 
 </details>
 

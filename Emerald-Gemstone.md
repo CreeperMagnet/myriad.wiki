@@ -9,7 +9,7 @@ With a normal emerald gemstone, mobs have a 25% of dropping double the loot. Wit
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
 </details>
 

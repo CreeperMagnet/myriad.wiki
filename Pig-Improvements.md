@@ -9,6 +9,6 @@ The chance for having 3 pigs is 50%
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>

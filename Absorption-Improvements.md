@@ -9,8 +9,8 @@ This effect also applies to both variants of golden apple pies.
 <details>
 <summary>History</summary>
 
-Version 0.3: Added this feature
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added this feature
 
-Version 0.4: Tweaked values
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Tweaked values
 
 </details>

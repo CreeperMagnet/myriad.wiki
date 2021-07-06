@@ -9,13 +9,13 @@ The Haste II effect lasts five minutes.
 <details>
 <summary>History</summary>
 
-Version 0.1: Added
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Added
 
-Version 0.3: Now gives haste instead of health boost
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Now gives haste instead of health boost
 
-Version 0.4: Can now be brewed into a tea
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be brewed into a tea
 
-Version 0.5: Nerfed the duration and are now traded by wandering traders
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Nerfed the duration and are now traded by wandering traders
 
 </details>
 

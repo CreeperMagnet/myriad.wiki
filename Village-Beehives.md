@@ -9,6 +9,6 @@ This feature only applies to savannah, taiga, and plains villages.
 <details>
 <summary>History</summary>
 
-Version 0.4: Added
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added
 
 </details>

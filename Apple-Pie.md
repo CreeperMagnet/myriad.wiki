@@ -9,7 +9,7 @@ You can eat this item three times, for 4 hunger the first time, 3 the second, an
 <details>
 <summary>History</summary>
 
-Version 0.2: Added
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Added
 
 </details>
 

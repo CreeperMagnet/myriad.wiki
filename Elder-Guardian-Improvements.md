@@ -9,8 +9,8 @@ A small technical note: This feature does not fully get rid of all mining fatigu
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
-Version 0.5: Made it so all elder guardians must be fully eliminated to clear the effect
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Made it so all elder guardians must be fully eliminated to clear the effect
 
 </details>

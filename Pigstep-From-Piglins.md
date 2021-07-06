@@ -9,6 +9,6 @@ Fun feature trivia: This feature was coded after I got sick and tired looking fo
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
 </details>

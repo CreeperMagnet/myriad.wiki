@@ -9,6 +9,6 @@ Since this block drops about 10 clay when finished hatching, and it is created w
 <details>
 <summary>History</summary>
 
-Version 0.5: Implemented
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
 
 </details>

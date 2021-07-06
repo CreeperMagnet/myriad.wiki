@@ -9,11 +9,11 @@ It takes a full 30 seconds to smelt one obsidian shard.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.2: Can now only be made in blast furnaces
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Can now only be made in blast furnaces
 
-Version 0.3: Can now be used to craft smoldering seekers and obsidian gemstones
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Can now be used to craft smoldering seekers and obsidian gemstones
 
 </details>
 

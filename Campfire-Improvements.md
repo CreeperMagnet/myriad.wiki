@@ -12,6 +12,6 @@ No silk touch & axe: Unlit Campfire
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>

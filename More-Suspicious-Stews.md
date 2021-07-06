@@ -9,9 +9,9 @@ The levitation effect lasts 10 seconds, while the watering breathing effect last
 <details>
 <summary>History</summary>
 
-Version 0.2: Implemented
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Implemented
 
-Version 0.5: Added flowering azalea stew
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Added flowering azalea stew
 
 </details>
 

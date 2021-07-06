@@ -9,8 +9,8 @@ Masons now sell pristine [gemstones](https://github.com/CreeperMagnet/the-creepe
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.5: Removed cycling trades and added villager bed exploding
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Removed cycling trades and added villager bed exploding
 
 </details>

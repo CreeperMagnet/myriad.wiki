@@ -14,13 +14,13 @@ Valid Enchantments:
 <details>
 <summary>History</summary>
 
-Version 0.2: Implemented
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Implemented
 
-Version 0.3: Added gemstone support
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added gemstone support
 
-Version 0.4: Is now unstackable
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Is now unstackable
 
-Version 0.5: Removed some enchantments
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Removed some enchantments
 
 </details>
 

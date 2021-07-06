@@ -9,6 +9,6 @@ This recipe works off of any damaged anvil, repairing it to full, meaning it wou
 <details>
 <summary>History</summary>
 
-Version 0.4: Added
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added
 
 </details>

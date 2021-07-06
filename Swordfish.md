@@ -9,9 +9,9 @@ Fun feature trivia: Even I don't know if it's a food or a weapon.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.2: Added the ability to eat
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Added the ability to eat
 
 </details>
 

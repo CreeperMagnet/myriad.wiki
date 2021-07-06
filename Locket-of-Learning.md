@@ -9,9 +9,9 @@ Fun feature trivia: The locket can store exactly one point less than 30 levels. 
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
-Version 0.5: Can now repair items with mending
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Can now repair items with mending
 
 </details>
 

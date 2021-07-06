@@ -9,7 +9,7 @@ Since bat wings' base item is technically rabbit hide, these can also be crafted
 <details>
 <summary>History</summary>
 
-Version 0.2: Added
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Added
 
 </details>
 

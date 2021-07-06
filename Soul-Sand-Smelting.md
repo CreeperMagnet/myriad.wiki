@@ -9,6 +9,6 @@ This recipe smelts twice as fast as normal glass, because spooky reasons.
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
 </details>

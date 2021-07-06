@@ -9,8 +9,8 @@ If you type "/trigger emoji set <number>", the number will print out the corresp
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.5: Added many new emoji and improved GUI
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Added many new emoji and improved GUI
 
 </details>

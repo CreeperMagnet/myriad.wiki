@@ -9,6 +9,6 @@ The sounds will play rarely, as to not get rid of the creeper's ability to sneak
 <details>
 <summary>History</summary>
 
-Version 0.5: Implemented
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Implemented
 
 </details>

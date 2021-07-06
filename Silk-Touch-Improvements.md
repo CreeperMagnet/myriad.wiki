@@ -9,8 +9,8 @@ Fun feature trivia: The grass path feature was implemented after I started going
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented
 
-Version 0.5: Removed cauldrons due to Mojang removing functionality, added ability to silk touch infested deepslate
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Removed cauldrons due to Mojang removing functionality, added ability to silk touch infested deepslate
 
 </details>

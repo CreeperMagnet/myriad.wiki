@@ -9,9 +9,9 @@ Witch hats will only drop if you kill the witch by hand, meaning that witch farm
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.4: Can now be used in witch trading, drop rate has been tripled, and added armor stand functionality
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Can now be used in witch trading, drop rate has been tripled, and added armor stand functionality
 
 </details>
 

@@ -9,6 +9,6 @@ Witches don't like it when you hit them, so they get mad if you do that while tr
 <details>
 <summary>History</summary>
 
-Version 0.4: Implemented
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
 
 </details>

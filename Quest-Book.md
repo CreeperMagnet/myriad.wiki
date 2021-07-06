@@ -9,6 +9,6 @@ Completed quest books give a reward of 6 to 9 emerald blocks.
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
 </details>

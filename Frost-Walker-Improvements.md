@@ -9,8 +9,8 @@ The horse frost walker only functions when you're riding the horse. That way, yo
 <details>
 <summary>History</summary>
 
-Version 0.3: Implemented horse frost walker
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Implemented horse frost walker
 
-Version 0.4: Implemented ice speed
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented ice speed
 
 </details>

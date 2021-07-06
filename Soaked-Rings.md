@@ -9,8 +9,8 @@ The total potion duration lasts about as long as a normal potion does, with a fe
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.3: Added jewelry table functionality
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added jewelry table functionality
 
 </details>

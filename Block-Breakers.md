@@ -14,15 +14,15 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 <details>
 <summary>History</summary>
 
-Version 0.1: Implemented
+[Version 0.1](https://thecreeperscode.com/development/0-1-changelog/): Implemented
 
-Version 0.2: Added the snipper variant
+[Version 0.2](https://thecreeperscode.com/development/0-2-changelog/): Added the snipper variant
 
-Version 0.3: Added the harvester variant and enchantments
+[Version 0.3](https://thecreeperscode.com/development/0-3-changelog/): Added the harvester variant and enchantments
 
-Version 0.4: Added efficiency enchantment support and doTileDrops gamerule support
+[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Added efficiency enchantment support and doTileDrops gamerule support
 
-Version 0.5: Can now be crafted with deepslate and blackstone
+[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Can now be crafted with deepslate and blackstone
 
 </details>
 
