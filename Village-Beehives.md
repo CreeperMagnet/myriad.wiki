@@ -3,4 +3,5 @@
 
 This feature only applies to savannah, taiga, and plains villages.
 </details>
+
 Some village farm plots now spawn with a beehive. These beehives even include 1-2 bees inside. Easy bees for your towns!

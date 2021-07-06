@@ -3,4 +3,5 @@
 
 The maximum distance that you can teleport using this feature is 2000 blocks. However, it's completely random, so you're more likely to get around 1000 blocks.
 </details>
+
 Golden chorus fruit is the golden variant of normal chorus fruit. Similarly to its golden apple cousin, it has increased effects due to the gold added to it. In this case, rather than teleporting you a short distance, it teleports you very far.

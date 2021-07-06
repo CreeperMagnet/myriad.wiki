@@ -3,4 +3,5 @@
 
 The total potion duration lasts about as long as a normal potion does, with a few small exceptions.
 </details>
+
 [Iron](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring) and [gold](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Ring) rings can be soaked in potions by dropping them in a lingering cloud or by applying a lingering potion via [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table). You get a small amount of their effect on right-click, using up durability.

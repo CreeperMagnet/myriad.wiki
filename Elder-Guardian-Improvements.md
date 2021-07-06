@@ -3,4 +3,5 @@
 
 A small technical note: This feature does not fully get rid of all mining fatigue in an ocean monument, since there are three elder guardians. You still need to kill all three to remove the fatigue.
 </details>
+
 Elder guardians will now clear any mining fatigue effect you have when you kill them. This makes finishing off ocean monuments much easier to work with, albeit still risky due to the amount of elder guardians. See "More Info".

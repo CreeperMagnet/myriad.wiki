@@ -3,4 +3,5 @@
 
 Since bat wings' base item is technically rabbit hide, these can also be crafted into 1.17's handy bundles!
 </details>
+
 Bat wings are now dropped by bats and can be crafted into leather similarly to rabbit hide, in a 2x2 square. Helpful for early-game leather!

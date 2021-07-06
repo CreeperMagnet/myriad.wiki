@@ -3,4 +3,5 @@
 
 Gives nausea for 30 seconds and also angers all zombified piglins in the area.
 </details>
+
 This food item drops from zombified piglins and zoglins, and replaces their rotten flesh drop. Make sure you cook it before eating.

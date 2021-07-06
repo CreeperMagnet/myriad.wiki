@@ -3,4 +3,5 @@
 
 The chance for a bow is 1%, while the chance for a tipped sword is 5%.
 </details>
+
 Wither skeletons can now spawn rarely with either bows or a [tipped sword](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tipped-Swords) with wither.

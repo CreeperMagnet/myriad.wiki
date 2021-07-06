@@ -3,4 +3,5 @@
 
 The rate at which the frostbloom lays down snow is proportional to the random tick speed. This means you can run "/gamerule randomTickSpeed 1000", and it'll start snowing at super-speed. This also occurs when you bone-meal it.
 </details>
+
 The frostbloom is a potent magical flower, found in [the tundra keep](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tundra-Keep). It freezes blocks, makes snow around it, damages blazes, magma cubes and striders, and heals snow golems. It also drops [frostbloom petals](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom-Petals) when bone-mealed.

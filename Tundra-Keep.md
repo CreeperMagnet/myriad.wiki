@@ -3,4 +3,5 @@
 
 This structure is technically a pillager outpost, so it spawns nearby villages and can be found using village or pillage explorer maps.
 </details>
+
 The tundra keep is a heavily guarded snowy illager fort, surrounded by [iceologers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer) and pillagers. Inside the structure, there are several valuable loot chests, and the main treasure... [the frostbloom](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom).
