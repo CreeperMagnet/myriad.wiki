@@ -1,8 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-```The normal variant gives +1 heart, the pristine variant gives +2 hearts.
-```
+The normal variant gives +1 heart, the pristine variant gives +2 hearts.
 </details>
 
 The diamond gemstone is made from putting a diamond in a stonecutter. It adds the health attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

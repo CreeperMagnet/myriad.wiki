@@ -1,8 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-```The horse frost walker only functions when you're riding the horse. That way, your horses won't randomly escape across oceans.
-```
+The horse frost walker only functions when you're riding the horse. That way, your horses won't randomly escape across oceans.
 </details>
 
 Frost walker has undergone many tweaks. First off, when riding a horse and wearing frost walker boots, the horse will also leave a trail of ice. Additionally, you'll move faster when you walk on packed, normal and blue ice with frost walker.

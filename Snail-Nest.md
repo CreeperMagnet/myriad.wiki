@@ -1,8 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-```Since this block drops about 10 clay when finished hatching, and it is created with one clay block, it effectively makes clay renewable.
-```
+Since this block drops about 10 clay when finished hatching, and it is created with one clay block, it effectively makes clay renewable.
 </details>
 
 Snail nests are made by breeding two [snails](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail) with beetroot soup and letting one place its eggs on clay beneath it. When the block is finished hatching after about 30 minutes, it drops lots of clay, plenty of [snail mucus](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail-Mucus), and 1-2 snails.

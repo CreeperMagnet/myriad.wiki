@@ -1,7 +1,7 @@
 <details>
 <summary>More Info</summary>
 
-```Durability: 100
+Durability: 100
 
 Valid Enchantments:
  - Mending
@@ -10,7 +10,6 @@ Valid Enchantments:
  - Flame
  - Channeling
  - Curse of Vanishing
-```
 </details>
 
 The iron ring is a new item that can be ornamented with gemstones via a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table), and have [potion effects](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soaked-Rings) and enchantments as well. It's an incredibly useful tool.

@@ -1,12 +1,11 @@
 <details>
 <summary>More Info</summary>
 
-```The light levels are as follows;
+The light levels are as follows;
  - Level 1: Bats can spawn
  - Level 2: All hostile mobs can spawn
  - Level 3: Nether mobs can spawn 
  - Level 4: No mobs can spawn
-```
 </details>
 
 The photometer is a useful tool that can be used to measure light level when in either of your hands. The levels it shows are directly correlated to what mobs can spawn there. See the 'more info' icon.
