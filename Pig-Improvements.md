@@ -1,1 +1,6 @@
+<details>
+<summary>More Info</summary>
+
+The chance for having 3 pigs is 50%
+</details>
 In order to make pigs a better mob, and allow them to keep up with other livestock, they will now have 2-3 babies when breeding, rather than just one.

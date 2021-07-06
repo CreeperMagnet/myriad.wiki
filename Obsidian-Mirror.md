@@ -1,1 +1,26 @@
+<details>
+<summary>More Info</summary>
+
+Here are all the possible flips.
+<-> = goes both ways
+ -> = goes one way
+Regeneration <-> Poison
+Speed <-> Slowness
+Haste <-> Mining Fatigue
+Strength <-> Weakness
+Blindness <-> Night Vision
+Glowing <-> Invisibility
+Levitation <-> Slow Falling
+Luck <-> Bad Luck
+Night Vision <-> Fire Resistance
+
+Jump Boost -> Slowness
+Nausea -> Night Vision
+Dolphin's Grace -> Slowness
+Wither -> Regeneration
+Health Boost -> Poison
+Absorption -> Poison
+Resistance -> Wither
+Hunger -> Saturation
+</details>
 The obsidian mirror, made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard), flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.

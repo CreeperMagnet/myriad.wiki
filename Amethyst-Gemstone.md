@@ -1,1 +1,6 @@
+<details>
+<summary>More Info</summary>
+
+The normal variant makes you items despawn after 10 minutes, while the pristine variant makes them despawn after 15.
+</details>
 This gemstone is made from stonecutting an amethyst shard. It adds the item preservation attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), which makes your dropped items glow and extends their despawn times. To apply it to a ring, use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).

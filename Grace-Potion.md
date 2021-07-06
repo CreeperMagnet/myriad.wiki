@@ -1,1 +1,6 @@
+<details>
+<summary>More Info</summary>
+
+Fun feature trivia: Until V0.4, this feature didn't actually give you any potion effects when thrown on the ground. Thanks, Chroma.
+</details>
 Lingering potions of dolphin's grace can now be found rarely when fishing. Apply them to your [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soaked-Rings) or [sword](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tipped-Swords). Alternatively, you can also use them on yourself... but that's a bit wasteful.

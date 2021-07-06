@@ -1,1 +1,21 @@
+<details>
+<summary>More Info</summary>
+
+Dandelion: Nausea
+Wither Rose: Wither
+Glow Lichen: Blindness
+Ink Sac: Glowing
+Blaze Powder: Weakness
+Rabbit's Foot: Bad Luck
+Honey Bottle: Poison
+Sweet Berries: Hunger
+Riftjuice: Levitation
+Frostbloom Petals: Slowness
+Ancient Acorn: Mining Fatigue
+
+The last three of these are
+special TCC items, which each
+have their own entries within
+this compendium.
+</details>
 Tea is a useful remedy to negative potion effects. It is made using a [teapot](https://github.com/CreeperMagnet/the-creepers-code/wiki/Teapot) and [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart). Each tea gives a 5-minute immunity to a specific negative effect depending on the ingredients used. A list can be found under 'More Info'.
