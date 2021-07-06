@@ -10,6 +10,7 @@ The horse frost walker only functions when you're riding the horse. That way, yo
 <summary>History</summary>
 
 Version 0.3: Implemented horse frost walker
+
 Version 0.4: Implemented ice speed
 
 </details>

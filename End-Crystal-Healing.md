@@ -10,6 +10,7 @@ The crystal applies an effect of regeneration I for 10 seconds, and will work fo
 <summary>History</summary>
 
 Version 0.1: Implemented
+
 Version 0.4: Removed laggy visual pointer from end crystal to player
 
 </details>

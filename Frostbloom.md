@@ -10,6 +10,7 @@ The rate at which the frostbloom lays down snow is proportional to the random ti
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 Version 0.5: Added strider/magma cube damage
 
 </details>

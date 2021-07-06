@@ -10,6 +10,7 @@ The loot also varies with the biome you're in. Desert sand has drastically diffe
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 Version 0.4: This feature now applies to block breakers. Some loot has also been tweaked as well.
 
 </details>

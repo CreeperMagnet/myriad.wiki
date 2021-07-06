@@ -15,6 +15,7 @@ Valid Enchantments:
 <summary>History</summary>
 
 Version 0.1: Added the boomerang
+
 Version 0.4: Fixed neutral mob and wither damage
 
 </details>

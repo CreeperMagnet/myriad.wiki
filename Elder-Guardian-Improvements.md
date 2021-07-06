@@ -10,6 +10,7 @@ A small technical note: This feature does not fully get rid of all mining fatigu
 <summary>History</summary>
 
 Version 0.4: Implemented
+
 Version 0.5: Made it so all elder guardians must be fully eliminated to clear the effect
 
 </details>

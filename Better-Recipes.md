@@ -10,7 +10,9 @@ Fun feature trivia: After V0.3, many of the blackstone recipes were implemented 
 <summary>History</summary>
 
 Version 0.1: Implemented most recipes
+
 Version 0.3: Removed many nonsensical recipes
+
 Version 0.5: Added deepslate recipes and 6-count trapdoor recipes
 
 </details>

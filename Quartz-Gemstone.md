@@ -10,6 +10,7 @@ The normal variant gives +10% attack damage, while the pristine variant gives +2
 <summary>History</summary>
 
 Version 0.3: Implemented
+
 Version 0.4: Reduced attribute values
 
 </details>
