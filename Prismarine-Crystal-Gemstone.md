@@ -20,7 +20,7 @@ The normal variant gives +10% attack speed, while the pristine variant gives +20
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/prismarine_crystal_gemstone.png" width=400 align=center style="image-rendering:pixelated">
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/prismarine_crystal_gemstone.png" width=400 align=center>
 
 </details>
 

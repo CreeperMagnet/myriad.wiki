@@ -20,7 +20,7 @@ The paintbrush automatically prioritizes the dye that is in your offhand. Makes 
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/paintbrush.png" width=400 align=center style="image-rendering:pixelated">
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/paintbrush.png" width=400 align=center>
 
 </details>
 
