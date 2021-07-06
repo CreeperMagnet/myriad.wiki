@@ -1,4 +1,4 @@
-[[/images/index_icons/027.png|icon]]
+[[/images/index_icons/027.png|Icon]]
 
 The ender pearl gemstone is made from putting an ender pearl in a stonecutter. When on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), it teleports nearby items to you. In order to apply it to a ring, you must use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).
 

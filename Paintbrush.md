@@ -1,4 +1,4 @@
-[[/images/index_icons/052.png|icon]]
+[[/images/index_icons/052.png|Icon]]
 
 The paintbrush is a tool that can be used in conjunction with dyes in order to dye blocks. It can be used on concrete, shulker boxes, and many other things. It can also cycle paintings' art and color shulkers.
 

@@ -1,4 +1,4 @@
-[[/images/index_icons/079.png|icon]]
+[[/images/index_icons/079.png|Icon]]
 
 Masons now sell pristine [gemstones](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gemstones), while toolsmiths sell [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring). Masons will also buy a random shard item from you. Additionally, as an extra improvement, villagers will now explode when they sleep in the nether or end.
 

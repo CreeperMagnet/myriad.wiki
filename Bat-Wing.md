@@ -1,4 +1,4 @@
-[[/images/index_icons/005.png|icon]]
+[[/images/index_icons/005.png|Icon]]
 
 Bat wings are now dropped by bats and can be crafted into leather similarly to rabbit hide, in a 2x2 square. Helpful for early-game leather!
 

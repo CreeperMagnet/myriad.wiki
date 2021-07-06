@@ -1,4 +1,4 @@
-[[/images/index_icons/036.png|icon]]
+[[/images/index_icons/036.png|Icon]]
 
 Lingering potions of dolphin's grace can now be found rarely when fishing. Apply them to your [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soaked-Rings) or [sword](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tipped-Swords). Alternatively, you can also use them on yourself... but that's a bit wasteful.
 

@@ -1,4 +1,4 @@
-[[/images/index_icons/099.png|icon]]
+[[/images/index_icons/099.png|Icon]]
 
 The monument has been completely reworked to include better loot, a better build, and tons of other general improvements. You now even get a trident for raiding it!
 

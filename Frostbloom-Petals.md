@@ -1,4 +1,4 @@
-[[/images/index_icons/031.png|icon]]
+[[/images/index_icons/031.png|Icon]]
 
 When eaten, these petals give you regeneration, as well as slowness and an icy screen overlay. They are dropped by [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed, and are dropped by strays and [iceologers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer). They can be made into a [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) too.
 

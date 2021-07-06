@@ -1,4 +1,4 @@
-[[/images/index_icons/045.png|icon]]
+[[/images/index_icons/045.png|Icon]]
 
 This datapack makes some changes to loot tables. Zombies drop iron nuggets, spiders drop cobwebs rarely, zombie villagers drop emeralds rarely, and shulkers drop 1-2 shells, instead of 0-1. jeb_ sheep will also now drop a random wool on death.
 

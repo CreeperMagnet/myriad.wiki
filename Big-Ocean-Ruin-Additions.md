@@ -1,4 +1,4 @@
-[[/images/index_icons/100.png|icon]]
+[[/images/index_icons/100.png|Icon]]
 
 The large variants of ocean ruins now spawn with a small addition with more loot. This loot is either two nautilus shells or a trident. These additions do not apply to the small ocean ruins.
 

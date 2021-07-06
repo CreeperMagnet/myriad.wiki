@@ -1,4 +1,4 @@
-[[/images/index_icons/075.png|icon]]
+[[/images/index_icons/075.png|Icon]]
 
 Totems of Undying will now give you water breathing if you died in water, and also levitation and slow falling if you fall in the void.
 

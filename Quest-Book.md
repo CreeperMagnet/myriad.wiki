@@ -1,4 +1,4 @@
-[[/images/index_icons/059.png|icon]]
+[[/images/index_icons/059.png|Icon]]
 
 Quest books are sold by cartographers. If you complete their advancement objectives, you can collect an emerald reward. There are four kinds of quest, each with special tasks: Rogue, Mage, Healer, and Warrior.
 

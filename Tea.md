@@ -1,4 +1,4 @@
-[[/images/index_icons/072.png|icon]]
+[[/images/index_icons/072.png|Icon]]
 
 Tea is a useful remedy to negative potion effects. It is made using a [teapot](https://github.com/CreeperMagnet/the-creepers-code/wiki/Teapot) and [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart). Each tea gives a 5-minute immunity to a specific negative effect depending on the ingredients used. A list can be found under 'More Info'.
 

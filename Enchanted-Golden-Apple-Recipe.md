@@ -1,4 +1,4 @@
-[[/images/index_icons/023.png|icon]]
+[[/images/index_icons/023.png|Icon]]
 
 The enchanted golden apple recipe has been re-added. That's it. Having loot-exclusive items is lame.
 

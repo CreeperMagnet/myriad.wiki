@@ -1,4 +1,4 @@
-[[/images/index_icons/046.png|icon]]
+[[/images/index_icons/046.png|Icon]]
 
 The nether reactor gives friendlies fire resistance, gives striders Speed III, and clears Wither I in a 64 block radius. It is activated by placing blocks in the pattern shown in the recipe, with the 'core' in the middle.
 

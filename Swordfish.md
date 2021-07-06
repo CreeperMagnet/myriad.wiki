@@ -1,4 +1,4 @@
-[[/images/index_icons/071.png|icon]]
+[[/images/index_icons/071.png|Icon]]
 
 The swordfish is a food... or is it a weapon? I don't know. You can figure it out yourself when you fish one up.
 

@@ -1,4 +1,4 @@
-[[/images/index_icons/097.png|icon]]
+[[/images/index_icons/097.png|Icon]]
 
 Charged creepers now make ambient crackling noises.
 

@@ -1,4 +1,4 @@
-[[/images/index_icons/088.png|icon]]
+[[/images/index_icons/088.png|Icon]]
 
 This gemstone is made from stonecutting an amethyst shard. It adds the item preservation attribute when on a [ring](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iron-Ring), which makes your dropped items glow and extends their despawn times. To apply it to a ring, use a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry-Table).
 

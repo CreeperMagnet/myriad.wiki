@@ -1,4 +1,4 @@
-[[/images/index_icons/013.png|icon]]
+[[/images/index_icons/013.png|Icon]]
 
 Charged music discs are obtained from charged creepers shot and killed by skeletons or [piglins](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pigstep-From-Piglins). They make the weather thunder when put into a jukebox.
 

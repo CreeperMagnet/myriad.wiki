@@ -1,4 +1,4 @@
-[[/images/index_icons/067.png|icon]]
+[[/images/index_icons/067.png|Icon]]
 
 Soul sand can now be smelted into glass. This allows you to get glass from just the nether, for you weirdos that want to play nether-only survival.
 

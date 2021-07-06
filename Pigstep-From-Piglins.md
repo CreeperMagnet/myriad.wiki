@@ -1,4 +1,4 @@
-[[/images/index_icons/055.png|icon]]
+[[/images/index_icons/055.png|Icon]]
 
 Creepers killed by a piglin with a bow will now drop a pigstep disc. Jam out to nether tunes even if you don't have bastions nearby!
 

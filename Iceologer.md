@@ -1,4 +1,4 @@
-[[/images/index_icons/038.png|icon]]
+[[/images/index_icons/038.png|Icon]]
 
 Iceologers are very dangerous illager magicians that can summon massive blocks of falling ice. They will freeze you directly if you decide to retreat underneath cover. They also drop [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom), and spawn in the [tundra keep](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tundra-Keep).
 

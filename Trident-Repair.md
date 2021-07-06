@@ -1,4 +1,4 @@
-[[/images/index_icons/076.png|icon]]
+[[/images/index_icons/076.png|Icon]]
 
 Tridents can now be repaired by surrounding a trident with eight prismarine crystals.
 

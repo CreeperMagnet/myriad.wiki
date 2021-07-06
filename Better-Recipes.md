@@ -1,4 +1,4 @@
-[[/images/index_icons/006.png|icon]]
+[[/images/index_icons/006.png|Icon]]
 
 Many recipes have been improved. Stairs now have an output of 8, trapdoors have an output of 6, prismarine recipes have been generally improved, and many stone items can be crafted with blackstone or deepslate.
 

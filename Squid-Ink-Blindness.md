@@ -1,4 +1,4 @@
-[[/images/index_icons/069.png|icon]]
+[[/images/index_icons/069.png|Icon]]
 
 When you damage a squid, they will now give blind all mobs in the surrounding water. You can use this in conjunction with creepers to make some lingering potion clouds… perhaps you can use this on [rings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soaked-Rings) or [swords](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tipped-Swords)?
 

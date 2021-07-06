@@ -1,4 +1,4 @@
-[[/images/index_icons/095.png|icon]]
+[[/images/index_icons/095.png|Icon]]
 
 The glow lichen zombie spawns rarely below y=40 in normal worlds, below y=0 in extended worlds, and drops glow lichen. It also gives the blindness effect on hit.
 

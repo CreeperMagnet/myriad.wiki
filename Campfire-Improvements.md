@@ -1,4 +1,4 @@
-[[/images/index_icons/011.png|icon]]
+[[/images/index_icons/011.png|Icon]]
 
 Campfires will now drop unlit campfires under certain circumstances. A full chart can be seen under the magifying glass, which shows "More Info". This feature also applies to soul campfires.
 

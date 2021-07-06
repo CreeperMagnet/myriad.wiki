@@ -1,4 +1,4 @@
-[[/images/index_icons/078.png|icon]]
+[[/images/index_icons/078.png|Icon]]
 
 This explorer map can lead you to either a village or a pillager outpost. It's a 50/50 chance for either, and you won't know until you follow the map. Good luck!
 

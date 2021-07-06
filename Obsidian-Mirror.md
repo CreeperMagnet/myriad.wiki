@@ -1,4 +1,4 @@
-[[/images/index_icons/048.png|icon]]
+[[/images/index_icons/048.png|Icon]]
 
 The obsidian mirror, made from [obsidian shards](https://github.com/CreeperMagnet/the-creepers-code/wiki/Obsidian-Shard), flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.
 

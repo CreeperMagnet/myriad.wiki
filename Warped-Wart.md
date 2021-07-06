@@ -1,4 +1,4 @@
-[[/images/index_icons/080.png|icon]]
+[[/images/index_icons/080.png|Icon]]
 
 A key ingredient in making [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea). Not very useful outside of that. There's also a warped wart block recipe added, requiring 2 nether wart and 2 warped roots, which doesn't quite deserve its own entry.
 

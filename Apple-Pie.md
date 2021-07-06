@@ -1,4 +1,4 @@
-[[/images/index_icons/004.png|icon]]
+[[/images/index_icons/004.png|Icon]]
 
 Apple pie is a unique food item that can be eaten three times, as it has three slices. Don't eat the last slice of your friend's pie though, they'll get mad.
 
