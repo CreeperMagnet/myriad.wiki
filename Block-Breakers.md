@@ -31,7 +31,7 @@ Efficiency affects how many blocks the block breaker can break in front of it, w
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/nether_reactor.png" width=400 align=center>
+[[/images/recipes/nether_reactor.png|Recipe]]
 
 </details>
 

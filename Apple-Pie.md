@@ -18,7 +18,7 @@ You can eat this item three times, for 4 hunger the first time, 3 the second, an
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/apple_pie.png" width=400 align=center>
+[[/images/recipes/apple_pie.png|Recipe]]
 
 </details>
 

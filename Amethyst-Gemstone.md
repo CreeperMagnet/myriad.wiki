@@ -18,7 +18,7 @@ The normal variant makes you items despawn after 10 minutes, while the pristine 
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/amethyst_gemstone.png" width=400 align=center>
+[[/images/recipes/amethyst_gemstone.png|Recipe]]
 
 </details>
 

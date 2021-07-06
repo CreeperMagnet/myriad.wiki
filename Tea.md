@@ -35,7 +35,7 @@ this compendium.
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/tea.png" width=400 align=center>
+[[/images/recipes/tea.png|Recipe]]
 
 </details>
 

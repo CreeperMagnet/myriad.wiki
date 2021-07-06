@@ -23,7 +23,7 @@ Valid Enchantments:
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/netherite_ring.png" width=400 align=center>
+[[/images/recipes/netherite_ring.png|Recipe]]
 
 </details>
 
