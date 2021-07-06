@@ -18,7 +18,7 @@ The maximum distance that you can teleport using this feature is 2000 blocks. Ho
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/golden_chorus_fruit.png" width=400 align=center,style="image-rendering:pixelated">
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/golden_chorus_fruit.png" width=400 align=center style="image-rendering:pixelated">
 
 </details>
 

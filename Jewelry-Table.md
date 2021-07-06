@@ -27,7 +27,7 @@ Can also be used to repair gemstone rings by re-adding the same type of gemstone
 <details>
 <summary>Recipe</summary>
 
-<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/jewelry_table.png" width=400 align=center,style="image-rendering:pixelated">
+<img src="https://github.com/CreeperMagnet/the-creepers-code/raw/master/resourcepack/assets/tcc/textures/gui/compendium/recipes/jewelry_table.png" width=400 align=center style="image-rendering:pixelated">
 
 </details>
 
