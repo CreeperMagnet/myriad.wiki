@@ -10,6 +10,7 @@ This effect also applies to both variants of golden apple pies.
 <summary>History</summary>
 
 Version 0.3: Added this feature
+
 Version 0.4: Tweaked values
 
 </details>
