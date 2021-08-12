@@ -14,17 +14,17 @@ Tea is a useful remedy to negative potion effects. It is made using a [teapot](h
 <details>
 <summary>More Info</summary>
 
-Dandelion: Nausea
-Wither Rose: Wither
-Glow Lichen: Blindness
-Ink Sac: Glowing
-Blaze Powder: Weakness
-Rabbit's Foot: Bad Luck
-Honey Bottle: Poison
-Sweet Berries: Hunger
-Riftjuice: Levitation
-Frostbloom Petals: Slowness
-Ancient Acorn: Mining Fatigue
+* Dandelion: Nausea
+* Wither Rose: Wither
+* Glow Lichen: Blindness
+* Ink Sac: Glowing
+* Blaze Powder: Weakness
+* Rabbit's Foot: Bad Luck
+* Honey Bottle: Poison
+* Sweet Berries: Hunger
+* Riftjuice: Levitation
+* Frostbloom Petals: Slowness
+* Ancient Acorn: Mining Fatigue
 
 The last three of these are
 special TCC items, which each
