@@ -18,6 +18,6 @@ The blindness effect lasts exactly 30 seconds.
 <details>
 <summary>Contributors</summary>
 
-[CreeperMagnet_](https://github.com/CreeperMagnet): Created
+[Ellivers](https://github.com/Ellivers): Created
 
 </details>
