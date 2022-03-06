@@ -15,5 +15,6 @@ So, I made two helpful tools for you to understand it all.
 
 The first, this wiki. You can see sorted categories on the sidebar to the right.
 
-The second, the compendium, the in-game guidebook. To get a compendium in-game, run the command
-/trigger tcc.compendium. It gives the exact same data that this wiki does.
+This wiki does not contain images of features or recipes. Those are contained in-game in the compendium.
+
+The second, the compendium, the in-game guidebook. To get a compendium in-game, run the command /trigger tcc.compendium. The compendium gives quite a bit more information than this wiki does. 
