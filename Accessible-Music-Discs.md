@@ -1,0 +1,1 @@
+Creepers killed by piglins now drop a pigstep disc. Creepers killed by shulkers now drop an otherside disc. Jam out to tunes even if you don't have any structures nearby!

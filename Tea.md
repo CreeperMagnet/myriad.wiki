@@ -1,56 +1,26 @@
-[[/images/index_icons/072.png|Icon]]
+Tea is a remedy to negative potion effects. It is made using a teapot, [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart), and an ingredient. It gives a 5-minute immunity to a specific negative effect, depending on the ingredient used. The next pages explain this process. To make a specific tea:
+1. Add water bottle
+2. Add [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart)
+3. Add your ingredient
+4. Add [snail mucus](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail-Mucus) to extend duration of tea to 7:30 (optional)
+5. Take out your tea with a glass bottle
 
-Tea is a useful remedy to negative potion effects. It is made using a [teapot](https://github.com/CreeperMagnet/the-creepers-code/wiki/Teapot) and [warped wart](https://github.com/CreeperMagnet/the-creepers-code/wiki/Warped-Wart). Each tea gives a 5-minute immunity to a specific negative effect depending on the ingredients used. A list can be found under 'More Info'.
+The next pages list ingredients/immunities. Wither Rose: Wither
 
-<details>
-<summary>History</summary>
+Dandelion: Nausea
 
-[Version 0.4](https://thecreeperscode.com/development/0-4-changelog/): Implemented
+Sea Pickle: Blindness
 
-[Version 0.5](https://thecreeperscode.com/development/0-5-changelog/): Glow lichen now makes clearsight tea, rather than glowstone dust.
+Ink Sac: Glowing
 
-</details>
+Rabbit's Foot: Bad Luck
 
-<details>
-<summary>More Info</summary>
+Honey Bottle: Poison Sweet Berries: Hunger
 
-* Dandelion: Nausea
-* Wither Rose: Wither
-* Glow Lichen: Blindness
-* Ink Sac: Glowing
-* Blaze Powder: Weakness
-* Rabbit's Foot: Bad Luck
-* Honey Bottle: Poison
-* Sweet Berries: Hunger
-* Riftjuice: Levitation
-* Frostbloom Petals: Slowness
-* Ancient Acorn: Mining Fatigue
+[Ancient Acorn](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ancient-Acorn): Mining Fatigue
 
-The last three of these are
-special TCC items, which each
-have their own entries within
-this compendium.
-</details>
+[Sightless Eye](https://github.com/CreeperMagnet/the-creepers-code/wiki/Sightless-Eye): Weakness
 
-<details>
-<summary>Recipe</summary>
+[Frostbloom Petals](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom-Petals): Slowness
 
-[[/images/recipes/tea.png|Recipe]]
-
-</details>
-
-<details>
-<summary>Contributors</summary>
-
-[CreeperMagnet_](https://github.com/CreeperMagnet): Created
-
-</details>
-
-<details>
-<summary>Give Command</summary>
-
-```
-/loot give @s loot tcc:items/teacup
-```
-
-</details>
+[Riftjuice](https://github.com/CreeperMagnet/the-creepers-code/wiki/Riftjuice-Bottle): Levitation

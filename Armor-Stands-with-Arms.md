@@ -1,0 +1,1 @@
+You can now put arms onto armor stands by adding sticks to them in a crafting table. You can also pose said armor stands by right-clicking them with a [wrench](https://github.com/CreeperMagnet/the-creepers-code/wiki/Wrench) to give them some cool poses.

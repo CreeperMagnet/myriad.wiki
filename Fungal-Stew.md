@@ -1,0 +1,1 @@
+You can now make a stew from a variety of nether plants mixed together. When eaten, it gives fire resistance for 15 seconds. Useful for surviving short encounters with lava... or surviving in the nether without any other food sources.

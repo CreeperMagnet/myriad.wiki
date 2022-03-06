@@ -1,0 +1,1 @@
+This ring is made from putting a diamond and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It gives +1 heart when in your offhand, or +2 if the ring is made from netherite. It loses durability when you take damage.

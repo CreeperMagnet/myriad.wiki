@@ -1,0 +1,1 @@
+This ring is made from putting an emerald and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It gives +1 bonus saturation when you eat food while in your offhand, or +2 if the ring is made from netherite. It loses durability when you eat food.

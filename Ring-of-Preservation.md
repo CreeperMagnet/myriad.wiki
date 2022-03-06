@@ -1,0 +1,1 @@
+This ring is made from putting an amethyst shard and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It dropped items glow and have a 10 minute despawn timer, or 15 with a netherite ring. This includes items you drop on death. It loses durability when it makes items glow.
