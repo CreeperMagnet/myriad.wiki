@@ -1,1 +1,1 @@
-Apple pie is a unique food item that can be eaten three times, as it has three slices. It gives four hunger bars the first time, three the second, and two the last. Don't eat the last slice of your friend's pie though, they'll get mad.
+Apple pie is a unique food item that can be eaten three times, as it has three slices. Three apples for three slices! Don't eat the last slice of your friend's pie though, they'll get mad. There's also a [golden apple pie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Apple-Pie).
