@@ -1,1 +1,1 @@
-Absorption now stacks, meaning you gain +2 (+8, if enchanted) absorption hearts every time you eat a golden apple, up to a max of 10. The effect also wears off if you lose the hearts. This 'stacking' also applies to [golden apple pies](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Apple-Pie).
+The absorption effect is now removed if lose all your absorption hearts by taking damage.

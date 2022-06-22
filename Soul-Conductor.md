@@ -1,0 +1,1 @@
+The soul conductor is a powerful transport block. Attaching two conductors with sculk and clicking one will transport you to the other. There are also complex mechanics involving more than two conductors, which are described in [this document](https://thecreeperscode.com/development/soul-conductor-guide).

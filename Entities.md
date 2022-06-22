@@ -1,13 +1,13 @@
 This is a simple page listing each and every entity-related feature in this datapack.
 
+* [Geomancer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Geomancer)
+* [Jeweler](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jeweler)
 * [Elder Guardian Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Elder-Guardian-Improvements)
 * [Enchanter](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter)
 * [Witch Trading](https://github.com/CreeperMagnet/the-creepers-code/wiki/Witch-Trading)
 * [Iceologer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer)
 * [Snail](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail)
 * [Glow Lichen Zombie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Glow-Lichen-Zombie)
-* [Geomancer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Geomancer)
-* [Jeweler](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jeweler)
 * [Pig Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pig-Improvements)
 * [Improved Piglin Bartering](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Piglin-Bartering)
 * [Axolotl Bucket Variants](https://github.com/CreeperMagnet/the-creepers-code/wiki/Axolotl-Bucket-Variants)

@@ -1,1 +1,1 @@
-The monument has been completely reworked to include better loot, a better build, and tons of other general improvements. You now even get a trident for raiding it!
+The ocean monument has been completely reworked to include better loot, a better build, and a completely randomized interior maze. You also get much better loot: a trident, 24 gold blocks, and 32 sponge.

@@ -1,1 +1,1 @@
-Elder guardians will now clear any mining fatigue effect you have when you kill them. This makes finishing off ocean monuments much easier to work with, albeit still difficult since you need to kill three elder guardians.
+Elder guardians will now clear any mining fatigue effect you have when you kill them. They will also give the effect every second while you're inside the monument in order to prevent cheesing with milk or continual respawning.

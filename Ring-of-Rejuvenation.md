@@ -1,0 +1,1 @@
+This ring is made by using an echo shard and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It gives +1 health while in your offhand when you kill a mob, consuming its xp in the process, or +2 health if the ring is netherite. It loses durability when you kill mobs.

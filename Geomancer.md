@@ -1,1 +1,3 @@
-Geomancers are very strange and dangerous illagers that only spawn deep underground. They summon magical pillars to trap and explode you, and drop cobbled deepslate, amethyst shards, and [amethyst dust](https://github.com/CreeperMagnet/the-creepers-code/wiki/Amethyst-Dust).
+Geomancers are very strange and terrifying illagers that only spawn in the deepslate layer and in the [geode outpost](https://github.com/CreeperMagnet/the-creepers-code/wiki/Geode-Outpost). They summon magical pillars to trap and explode you, which can be quite a dangerous combo.
+
+They drop amethyst shards and [amethyst dust](https://github.com/CreeperMagnet/the-creepers-code/wiki/Amethyst-Dust). They also drop budding amethyst 2.5% of the time. They are a major part of the [echo shard renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Echo-Shard-Renewability) feature.

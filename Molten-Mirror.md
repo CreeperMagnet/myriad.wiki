@@ -1,8 +1,12 @@
-The molten mirror is a magic device that flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV. Here is the full list of which effects flip into which, each labeled with either a one-way sign (→) or a two-way sign (↔), indicating whether the flip goes both ways.
+The molten mirror is a magic device that flips effects. It takes damage per effect flipped based on the amplifier of the effect. It can only flip to a maximum amplifier of II. For example, luck IV flips to bad luck II, rather than bad luck IV.
+
+Here is the full list of which effects flip into which, each labeled with either a one-way sign (→) or a two-way sign (↔), indicating whether the flip goes both ways.
 
 Speed↔Slowness
 
-Regeneration↔Poison Strength↔Weakness
+Regeneration↔Poison
+
+Strength↔Weakness
 
 Haste↔Mining Fatigue
 
@@ -12,7 +16,9 @@ Invisibility↔Glowing
 
 Slow Falling↔Levitation
 
-Water Breathing↔Fire Resistance Luck↔Bad Luck
+Water Breathing↔Fire Resistance
+
+Luck↔Bad Luck
 
 Jump Boost→Slowness
 
@@ -22,7 +28,9 @@ Dolphin's Grace→Slowness
 
 Hunger→Saturation
 
-Health Boost→Poison Absorption→Poison
+Health Boost→Poison
+
+Absorption→Poison
 
 Resistance→Wither
 

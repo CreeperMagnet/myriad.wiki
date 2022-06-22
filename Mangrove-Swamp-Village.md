@@ -1,0 +1,1 @@
+Villages now spawn in the mangrove swamp, with paths intertwined between mangrove roots, unique mangrove buildings, and [snail](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail) pens. Cartographers trade a map to either this structure or the [tundra keep](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tundra-Keep) for 20-30 emeralds.

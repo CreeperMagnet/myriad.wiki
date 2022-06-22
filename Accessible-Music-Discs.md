@@ -1,1 +1,1 @@
-Creepers killed by piglins now drop a pigstep disc. Creepers killed by shulkers now drop an otherside disc. Jam out to tunes even if you don't have any structures nearby!
+Creepers killed by piglins now drop a pigstep disc. Creepers killed by shulkers now drop an otherside disc. Creepers killed by wardens now drop "5" music disc shards. Jam out to tunes even if you don't have any structures nearby!
