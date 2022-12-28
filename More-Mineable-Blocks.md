@@ -1,0 +1,1 @@
+More blocks now have proper tools. Glass-like blocks, levers, frosted ice, and heads can now be mined faster with pickaxes. Cactus, honeycomb, cakes, and froglights can be mined faster with hoes.

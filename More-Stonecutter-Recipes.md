@@ -1,0 +1,1 @@
+Stone and deepslate can be cut into cobblestone and cobbled deepslate to make building easier when working with silk touch. Also, prismarine can be cut into prismarine bricks.

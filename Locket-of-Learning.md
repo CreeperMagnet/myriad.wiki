@@ -1,2 +1,2 @@
 The locket is a helpful enchanting tool. On right-click, it stores experience points, and when shift-right-
-clicked, it gives you points back. It is dropped by [enchanters](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter), and can be found in [woodland mansion basements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Woodland-Mansion-Basement).
+clicked, it gives you points back. It is dropped by [enchanters](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter), and can be found in [woodland mansion basements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Woodland-Mansion-Rework).

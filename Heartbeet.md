@@ -1,0 +1,1 @@
+Heartbeets are a rare food dropped by fully grown beetroot plants 5% of the time. They give 30 seconds of health boost when eaten, and fill as much hunger as a golden carrot. They can also be brewed into [potions of fortitude](https://github.com/CreeperMagnet/the-creepers-code/wiki/Potion-of-Fortitude).

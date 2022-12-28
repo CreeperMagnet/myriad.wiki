@@ -1,1 +1,1 @@
-The cursed crown can be found in bastion loot and [bartering](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Piglin-Bartering). It changes all non-gold items dropped by mobs to gold and comes with curse of binding. Yikes. It accepts helmet enchantments and has 200 durability that decreases on kill or when you're hurt.
+The cursed crown can be found in bastion loot. It changes all non-gold items dropped by mobs to gold and comes with curse of binding. Yikes. It accepts helmet enchantments and has 200 durability that decreases on kill or when you're hurt.

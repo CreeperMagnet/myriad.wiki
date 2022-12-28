@@ -10,3 +10,4 @@ This is a simple page listing each and every block-related feature in this datap
 * [Nether Reactor](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Reactor)
 * [Climbable Chains](https://github.com/CreeperMagnet/the-creepers-code/wiki/Climbable-Chains)
 * [Phantom Item Frame](https://github.com/CreeperMagnet/the-creepers-code/wiki/Phantom-Item-Frame)
+* [More Mineable Blocks](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mineable-Blocks)

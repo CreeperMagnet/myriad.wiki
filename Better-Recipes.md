@@ -1,1 +1,1 @@
-Many recipes have been improved. Stairs now have an output of 8, trapdoors have an output of 6, prismarine recipes have been generally improved, and many stone items can be crafted with blackstone or deepslate.
+Many recipes have been improved. Stairs and trapdoors now have an output of 6, prismarine recipes have been improved, many stone items can be crafted with blackstone or deepslate, and the WHITE tulip crafts into WHITE dye, not gray.

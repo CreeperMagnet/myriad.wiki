@@ -1,1 +1,1 @@
-Silk touch now picks up farmland, grass paths, filled composters, infested blocks, moonlight detectors, charged respawn anchors, and note blocks.
+Silk touch now picks up farmland, grass paths, filled composters, infested blocks, charged respawn anchors, and note blocks.

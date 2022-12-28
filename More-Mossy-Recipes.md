@@ -1,0 +1,1 @@
+Mossy cobblestone and mossy stone brick blocks (stairs, walls, and slabs) can now be crafted with a single moss block or vine combined with the non-mossy block you wish to mossify. No more wasting resources if you just want one mossy block!
