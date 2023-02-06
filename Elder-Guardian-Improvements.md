@@ -1,1 +1,1 @@
-Elder guardians will now clear any mining fatigue effect you have when you kill them. They will also give the effect every second while you're inside the monument in order to prevent cheesing with milk or continual respawning.
+Elder guardians now clear any mining fatigue you have when you kill them. They also give the effect constantly while you're inside the monument to prevent cheesing. They also drop 1-2 nautilus shells instead of a single wet sponge.

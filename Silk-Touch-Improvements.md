@@ -1,1 +1,1 @@
-Silk touch now picks up farmland, grass paths, filled composters, infested blocks, charged respawn anchors, and note blocks.
+Silk touch now picks up farmland, grass paths, filled composters, infested blocks, charged respawn anchors, and note blocks. Bee nests and hives will also show if they have honey in the inventory as well.

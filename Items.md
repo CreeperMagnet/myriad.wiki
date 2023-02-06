@@ -18,6 +18,7 @@ This is a simple page listing each and every item-related feature in this datapa
 * [Riftjuice Bottle](https://github.com/CreeperMagnet/the-creepers-code/wiki/Riftjuice-Bottle)
 * [Heartbeet](https://github.com/CreeperMagnet/the-creepers-code/wiki/Heartbeet)
 * [Potion of Fortitude](https://github.com/CreeperMagnet/the-creepers-code/wiki/Potion-of-Fortitude)
+* [Banner Pattern Duplication](https://github.com/CreeperMagnet/the-creepers-code/wiki/Banner-Pattern-Duplication)
 * [Molten Mirror](https://github.com/CreeperMagnet/the-creepers-code/wiki/Molten-Mirror)
 * [Smoldering Seeker](https://github.com/CreeperMagnet/the-creepers-code/wiki/Smoldering-Seeker)
 * [Apple Pie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Apple-Pie)
