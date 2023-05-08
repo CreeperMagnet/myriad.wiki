@@ -31,7 +31,6 @@ This is a simple page listing each and every item-related feature in this datapa
 * [Glow Berry Muffin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Glow-Berry-Muffin)
 * [Dyed Bundles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Dyed-Bundles)
 * [Bat Wing](https://github.com/CreeperMagnet/the-creepers-code/wiki/Bat-Wing)
-* [Charged Music Disc](https://github.com/CreeperMagnet/the-creepers-code/wiki/Charged-Music-Disc)
 * [Wrench](https://github.com/CreeperMagnet/the-creepers-code/wiki/Wrench)
 * [Paintbrush](https://github.com/CreeperMagnet/the-creepers-code/wiki/Paintbrush)
 * [Boomerang](https://github.com/CreeperMagnet/the-creepers-code/wiki/Boomerang)

@@ -1,1 +1,0 @@
-Charged music discs are obtained from charged creepers killed by skeletons (or [piglins/shulkers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Accessible-Music-Discs)). They make the weather thunder when put into a jukebox. The thunder lasts as long as the song lasts, making "blocks" the best song at 5:45.

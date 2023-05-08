@@ -1,0 +1,1 @@
+The absorption effect is now removed if lose all your absorption hearts by taking damage.
