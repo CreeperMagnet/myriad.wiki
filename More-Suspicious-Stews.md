@@ -1,1 +1,1 @@
-You can now make suspicious stew from chorus flowers to give yourself 10 seconds of levitation, or with flowering azaleas to give yourself 20 seconds of water breathing.
+You can now make suspicious stew from chorus flowers to give yourself 10 seconds of levitation, with flowering azaleas to give yourself 20 seconds of water breathing, or with pink petals to give yourself regeneration for 10 seconds.

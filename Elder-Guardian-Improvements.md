@@ -1,1 +1,1 @@
-Elder guardians now clear any mining fatigue you have when you kill them. They also give the effect constantly while you're inside the monument to prevent cheesing. They also drop 1-2 nautilus shells instead of a single wet sponge.
+Elder guardians now clear mining fatigue when you kill them. They also give it constantly while you're in the monument to prevent cheesing. They also drop 1-2 nautilus shells. Guardians struck by lightning turn into elder guardians.

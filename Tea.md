@@ -13,11 +13,9 @@ Wither Rose: Wither
 
 Dandelion: Nausea
 
-Sea Pickle: Blindness
+Torchflower: Blindness
 
 Ink Sac: Glowing
-
-Rabbit's Foot: Bad Luck
 
 Honey Bottle: Poison
 
@@ -31,6 +29,8 @@ Wet Sponge: Mining Fatigue
 
 [Riftjuice](https://github.com/CreeperMagnet/the-creepers-code/wiki/Riftjuice-Bottle): Levitation
 
-Echo Shard: Darkness Immunity
+Rabbit's Foot: Bad Luck
+
+Echo Shard: Darkness
 
 Darkness immunity tea works especially well with the [echo shard renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Echo-Shard-Renewability) mechanic.

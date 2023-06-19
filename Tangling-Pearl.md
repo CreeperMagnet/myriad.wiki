@@ -1,1 +1,1 @@
-The tangling pearl is a simple item made from twisting vines and an ender pearl. When right-clicked, it turns on and will teleport nearby items to you when in your inventory. It does not teleport items you drop. Right-click again to turn it off.
+The tangling pearl is a simple item made from twisting vines and an ender pearl. When right-clicked, it turns on and will teleport nearby items and xp to you when in your inventory. It does not teleport items you drop. Right-click again to turn it off.
