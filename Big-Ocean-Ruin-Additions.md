@@ -1,1 +1,0 @@
-The large ocean ruins now spawn with a small loot room. This loot is either two nautilus shells or a trident, each with a 50% chance. These additions do not apply to the small ocean ruins.

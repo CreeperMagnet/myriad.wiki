@@ -1,1 +1,0 @@
-This ring is made from putting quartz and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It gives you +10% attack damage while in your offhand, or +20% if the ring is made from netherite. It loses durability when you deal damage.

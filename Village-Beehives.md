@@ -1,1 +1,0 @@
-Village farm plots now spawn with a beehive. These beehives even include 1-2 bees inside. Easy bees for your towns! This feature does not apply to the more "extreme" snowy and desert villages.

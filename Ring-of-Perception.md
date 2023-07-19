@@ -1,1 +1,0 @@
-This ring is made from putting lapis lazuli and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It gives you 1 bonus xp point per kill while in your offhand, or 2 points if the ring is made from netherite. It loses durability when you kill mobs.

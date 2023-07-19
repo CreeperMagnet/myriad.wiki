@@ -1,1 +1,0 @@
-This ring is made from putting an ender pearl and a metal in a [jewelry table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jewelry). It attracts items within 3 blocks while in your offhand, or 6 blocks if the ring is made from netherite. It loses durability when it attracts items.
