@@ -2,4 +2,5 @@ Diluted potions are a new potion type, created by brewing [amethyst dust](https:
 
 
 [[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc/textures/gui/compendium/images/diluted_potions.png]]
+
 An example of brewing some diluted potions.
