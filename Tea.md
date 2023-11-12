@@ -34,3 +34,7 @@ Rabbit's Foot: Bad Luck
 Echo Shard: Darkness
 
 Darkness immunity tea works especially well with the [echo shard renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Echo-Shard-Renewability) mechanic.
+
+[[recipes/tea.png]]
+
+The recipe for the teapot.
