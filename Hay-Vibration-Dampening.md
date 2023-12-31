@@ -1,0 +1,1 @@
+Hay blocks can now be used to dampen sculk vibrations, similarly to wool blocks and carpet.

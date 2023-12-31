@@ -1,0 +1,1 @@
+Zombie villagers' rare iron ingot drop has been replaced with an emerald instead. Makes a tiny bit more sense.

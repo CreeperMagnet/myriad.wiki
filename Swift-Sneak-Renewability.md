@@ -1,0 +1,1 @@
+You can now rarely fish up swift sneak enchanted books by fishing in the deep dark. Just make sure that the pool you're fishing in is large enough to get [treasure](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fishing-Treasure-Particles).

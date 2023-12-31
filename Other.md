@@ -1,7 +1,12 @@
-This is a simple page listing every feature that doesn’t quite fit into any other category.
 
-* [Absorption Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Absorption-Improvements)
-* [End Crystal Healing](https://github.com/CreeperMagnet/the-creepers-code/wiki/End-Crystal-Healing)
-* [Silk Touch Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Silk-Touch-Improvements)
+* [Accessible Music Discs](https://github.com/CreeperMagnet/the-creepers-code/wiki/Accessible-Music-Discs)
+* [Biome-Based Fishing](https://github.com/CreeperMagnet/the-creepers-code/wiki/Biome-Based-Fishing)
+* [Compendium Guide](https://github.com/CreeperMagnet/the-creepers-code/wiki/Compendium-Guide)
 * [Emoji](https://github.com/CreeperMagnet/the-creepers-code/wiki/Emoji)
+* [Fishing Treasure Particles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fishing-Treasure-Particles)
 * [Frost Walker Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frost-Walker-Improvements)
+* [Improved Trident Loyalty](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Trident-Loyalty)
+* [Pottery Sherd Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pottery-Sherd-Renewability)
+* [Silk Touch Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Silk-Touch-Improvements)
+* [Smithing Template Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Smithing-Template-Renewability)
+* [Swift Sneak Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Swift-Sneak-Renewability)

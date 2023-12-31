@@ -35,6 +35,10 @@ Echo Shard: Darkness
 
 Darkness immunity tea works especially well with the [echo shard renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Echo-Shard-Renewability) mechanic.
 
+[[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/tea.png]]
+
+The teapot must be placed on a lit campfire to make tea inside it.
+
 [[recipes/tea.png]]
 
 The recipe for the teapot.

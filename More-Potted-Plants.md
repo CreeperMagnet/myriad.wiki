@@ -1,0 +1,1 @@
+Rose bushes, twisting vines, sunflowers, lilacs, peonies, pitcher plants, small dripleafs, big dripleafs, chorus flowers, sweet berries, [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom), and [gobblerifts](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gobblerift) can now all be placed in flower pots.

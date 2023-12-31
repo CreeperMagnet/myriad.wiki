@@ -1,0 +1,1 @@
+Cobbled deepslate and blackstone can now be used to craft dispensers, droppers, pistons, observers, and levers. Additionally, raw deepslate can be used to craft repeaters, stonecutters, and comparators.

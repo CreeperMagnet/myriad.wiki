@@ -1,0 +1,13 @@
+
+* [Banner Pattern Duplication](https://github.com/CreeperMagnet/the-creepers-code/wiki/Banner-Pattern-Duplication)
+* [Consistent Loom Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Loom-Recipe)
+* [Consistent Stair Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Stair-Recipe-Yield)
+* [Consistent Trapdoor Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Trapdoor-Recipe-Yield)
+* [Coral Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Coral-Recipes)
+* [Cracked Deepslate Tile Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cracked-Deepslate-Tile-Recipes)
+* [Improved Prismarine Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Prismarine-Recipes)
+* [Logical White Tulip Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Logical-White-Tulip-Recipe)
+* [More Mossy Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mossy-Recipes)
+* [More Stonecutter Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stonecutter-Recipes)
+* [More Stone Substitutions](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stone-Substitutions)
+* [Sculk Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Sculk-Recipe)

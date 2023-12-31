@@ -1,0 +1,1 @@
+The ender dragon now drops a dragon head when killed by a charged creeper. Good luck making that happen.

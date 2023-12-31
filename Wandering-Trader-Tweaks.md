@@ -1,1 +1,0 @@
-Wandering traders now have two extra trades: One selling either mycelium or spore blossoms, and another selling either [snail buckets](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail), [amethyst dust](https://github.com/CreeperMagnet/the-creepers-code/wiki/Amethyst-Dust), or [swordfish](https://github.com/CreeperMagnet/the-creepers-code/wiki/Swordfish).

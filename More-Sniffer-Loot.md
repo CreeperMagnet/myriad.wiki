@@ -1,0 +1,1 @@
+Sniffers now dig up 5-10 ancient seeds at a time, rather than just one at a time. They can also dig up [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when in cold biomes.

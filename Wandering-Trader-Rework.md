@@ -13,5 +13,3 @@ Wandering traders have now been completely reworked. They now have seven new tra
 7. Four emeralds for ocean items (Coral plants, sea pickles, kelp, nautilus shells, turtle eggs)
 
 8. Five emeralds for a bucketed mob ([snail](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail), axolotl, pufferfish, cod, salmon, tropical fish, tadpole)
-
-Trader llamas also now spawn with chests containing some food and emeralds so you can buy things from the trader even if you don't have emeralds, and so you get a food reward from the trader even if you don't want to buy anything.

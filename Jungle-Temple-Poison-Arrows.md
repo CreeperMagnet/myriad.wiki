@@ -1,1 +1,0 @@
-Jungle temple dispensers now have poison arrows, rather than normal arrows. Incredibly simple!

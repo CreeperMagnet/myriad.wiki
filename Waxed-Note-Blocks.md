@@ -1,0 +1,1 @@
+You can now right-click on note blocks with honeycomb to wax them and prevent further changes to the already set note. Helpful if you want to prevent accidental mis-clicks causing your songs to get out of tune.

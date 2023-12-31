@@ -1,1 +1,5 @@
-You can now make a stew from a variety of nether plants mixed together. When eaten, it gives fire resistance for 15 seconds. Useful for surviving short encounters with lava... or surviving in the nether without any other food sources.
+You can now make a stew by combining both crimson and warped fungi. It gives as much hunger as mushroom stew, and makes surviving in the nether easier without any other food sources.
+
+[[recipes/fungal_stew.png]]
+
+The above recipe is shapeless, and can be placed anywhere in the crafting menu.

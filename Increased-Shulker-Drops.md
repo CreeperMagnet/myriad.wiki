@@ -1,0 +1,1 @@
+Shulkers now drop 1-2 shulker shells, rather than 0-1. With looting III, they will always drop two shells.

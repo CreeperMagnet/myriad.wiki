@@ -6,6 +6,6 @@ Ocean Ruin Sherds: Fished up rarely above ocean ruins
 
 Desert Sherds: Found in suspicious sand rarely dropped by husks
 
-[Nether Brick Sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Brick-Pottery): Found in suspicious gravel rarely bartered by piglins
+[Nether Brick Sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Brick-Pottery): Found in suspicious gravel rarely bartered by piglins, and the 'crop' sherd is sold by the wandering witch.
 
-The 'crop' nether brick pottery sherd is also sold by the wandering witch.
+[Prismarine Sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Prismarine-Pottery): Dropped by guardians 5% of the time.

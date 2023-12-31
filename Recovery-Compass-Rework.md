@@ -1,1 +1,1 @@
-The recovery compass has been fully reworked. When you die, the items you drop will glow blue and never despawn. Additionally, the recovery compass with stay with you when you respawn.
+The recovery compass has been fully reworked. When you die with a recovery compass in your inventory, the items you drop will glow blue and never despawn. Additionally, the recovery compass will respawn with you.

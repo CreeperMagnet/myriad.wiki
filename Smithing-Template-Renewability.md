@@ -4,7 +4,7 @@ These methods are listed on the next pages.
 
 Coast: Can be fished up as treasure
 
-Sentry: Dropped 1/3rd of the time by ravagers
+Sentry: Dropped 1/10th of the time by ravagers
 
 Vex: Dropped 1/3rd of the time by evokers in mansions
 
@@ -20,4 +20,6 @@ Snout: Found in suspicious gravel rarely traded by piglins
 
 Netherite Upgrade: Dropped by the wither
 
-Wild, Rib, Spire, Silence, Ward: Nonrenewable [for now ;)]
+Wild: Dropped by [overgrown](https://github.com/CreeperMagnet/the-creepers-code/wiki/Overgrown) 10% of the time.
+
+Rib, Spire, Silence, Ward: Nonrenewable [for now ;)]
