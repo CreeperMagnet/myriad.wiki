@@ -1,0 +1,1 @@
+Cats can now bring [bat wings](https://github.com/CreeperMagnet/the-creepers-code/wiki/Bat-Wing) and 'cat' music discs as part of their morning gift pool.

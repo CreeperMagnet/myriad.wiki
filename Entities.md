@@ -9,6 +9,7 @@
 * [Glow Lichen Zombie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Glow-Lichen-Zombie)
 * [Iceologer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer)
 * [Increased Shulker Drops](https://github.com/CreeperMagnet/the-creepers-code/wiki/Increased-Shulker-Drops)
+* [More Cat Morning Gifts](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Cat-Morning-Gifts)
 * [More Sniffer Loot](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Sniffer-Loot)
 * [Overgrown](https://github.com/CreeperMagnet/the-creepers-code/wiki/Overgrown)
 * [Pig Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pig-Improvements)

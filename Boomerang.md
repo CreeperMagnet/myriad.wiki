@@ -1,4 +1,10 @@
-The boomerang is a fun weapon that bounces off walls, hits multiple enemies, and comes back to you! It also breaks any crops it flies through, making it a great farming tool too. It has 300 durability and accepts unbreaking, mending, and vanishing.
+The boomerang is a fun weapon that bounces off walls, hits multiple enemies, and comes back to you!
+
+It has 300 durability and accepts unbreaking, mending, and vanishing.
+
+It also breaks any crops or plants it flies through, replanting seeds if possible.
+
+If it is caught on fire with lava, fire, or a campfire, it will smelt potatoes, cactus and chorus plants into their cooked results.
 
 [[recipes/boomerang.png]]
 
