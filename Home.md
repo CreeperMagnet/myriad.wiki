@@ -15,6 +15,6 @@ So, I made two helpful tools for you to understand it all.
 
 The first, this wiki. You can see sorted categories on the sidebar to the right.
 
-This wiki does not contain images of features or recipes. Those are contained in-game in the compendium.
+This wiki is complete, but not the best at conveying information.
 
-The second, the compendium, the in-game guidebook. To get a compendium in-game, run the command /trigger tcc.compendium. The compendium gives quite a bit more information than this wiki does. 
+The second, the compendium, the in-game guidebook. To get a compendium in-game, craft gunpowder and a book together. You also spawn with one. The compendium gives the best experience for learning about TCC. 
