@@ -2,7 +2,7 @@ Many (but not all) smithing templates are now renewable via various methods.
 
 These methods are listed on the next pages.
 
-Coast: Can be fished up as treasure
+Coast: Can be fished up above shipwrecks
 
 Sentry: Dropped 1/10th of the time by ravagers
 

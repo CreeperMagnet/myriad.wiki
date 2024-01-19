@@ -2,7 +2,7 @@ The wandering witch is a new type of trader that spawns at night. Wandering trad
 
 Wandering witches have 10 trades, listed on the following pages.
 
-1. 10 redstone, 10 glowstone dust, 10 gunpowder, or 12 glass bottles for 4 spider eyes
+1. 10 redstone, 10 glowstone dust, 10 gunpowder, 1 [amethyst dust](https://github.com/CreeperMagnet/the-creepers-code/wiki/Amethyst-Dust), or 12 glass bottles for 4 spider eyes
 
 2. Brewing stand or 10 nether wart for 2 fermented spider eyes
 

@@ -2,4 +2,4 @@ The tangling pearl is a simple item made from twisting vines and an ender pearl.
 
 [[recipes/tangling_pearl.png]]
 
-The above recipe is shapeless and can be placed anywhere in the crafting menu.
+That's a lot of twisting vines. Good luck finding a warped forest.
