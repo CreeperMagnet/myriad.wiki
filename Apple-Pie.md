@@ -1,4 +1,4 @@
-Apple pie is a unique food item that can be eaten three times, as it has three slices. Three apples for three slices! Don't eat the last slice of your friend's pie though, they'll get mad. There's also a [golden apple pie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Apple-Pie).
+Apple pie is a nourishing new food item that gives usage to apples if you don't have any gold to make golden apples. It's basically the apple version of pumpkin pie. There's also a [golden apple pie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Apple-Pie).
 
 [[recipes/apple_pie.png]]
 

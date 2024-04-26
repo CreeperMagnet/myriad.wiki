@@ -1,5 +1,4 @@
 
-* [Banner Pattern Duplication](https://github.com/CreeperMagnet/the-creepers-code/wiki/Banner-Pattern-Duplication)
 * [Consistent Loom Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Loom-Recipe)
 * [Consistent Stair Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Stair-Recipe-Yield)
 * [Consistent Trapdoor Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Trapdoor-Recipe-Yield)

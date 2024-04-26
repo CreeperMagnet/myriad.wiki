@@ -4,7 +4,7 @@
 * [Compendium Guide](https://github.com/CreeperMagnet/the-creepers-code/wiki/Compendium-Guide)
 * [Emoji](https://github.com/CreeperMagnet/the-creepers-code/wiki/Emoji)
 * [Fishing Treasure Particles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fishing-Treasure-Particles)
-* [Frost Walker Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frost-Walker-Improvements)
+* [Frost Walker Horses](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frost-Walker-Horses)
 * [Improved Trident Loyalty](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Trident-Loyalty)
 * [Pottery Sherd Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pottery-Sherd-Renewability)
 * [Silk Touch Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Silk-Touch-Improvements)
