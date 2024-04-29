@@ -4,6 +4,7 @@
 * [Consistent Trapdoor Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Trapdoor-Recipe-Yield)
 * [Coral Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Coral-Recipes)
 * [Cracked Deepslate Tile Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cracked-Deepslate-Tile-Recipes)
+* [Grouped Glazed Terracotta Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Grouped-Glazed-Terracotta-Recipes)
 * [Improved Prismarine Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Prismarine-Recipes)
 * [Logical White Tulip Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Logical-White-Tulip-Recipe)
 * [More Mossy Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mossy-Recipes)
