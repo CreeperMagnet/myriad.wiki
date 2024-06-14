@@ -1,4 +1,4 @@
-Smoldering seekers are special compasses crafted with nether bricks that point to nether fortresses when clicked in the nether. No more searching for eons! They can also be bound to lodestones and found in ruined portal loot.
+Smoldering seekers are special compasses crafted with nether bricks that point to nether fortresses when clicked in the nether. No more searching for eons! They can also be bound to lodestones for a cooler base compass.
 
 [[recipes/smoldering_seeker.png]]
 
