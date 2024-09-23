@@ -1,0 +1,1 @@
+Emerald ore now drops 1-4 emeralds, rather than just 1, making exploring mountains with fortune III a slightly more viable option for getting a few emeralds.

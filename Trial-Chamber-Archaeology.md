@@ -1,0 +1,1 @@
+Dead ends in trial chambers will now include small sections of suspicious gravel at dead ends, instead of cobbled deepslate. The loot contains trial chamber sherds, trims, and banner patterns.

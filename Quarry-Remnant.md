@@ -1,0 +1,5 @@
+The quarry remnant is a long-forgotten piglin mine, filled to the brim with ancient debris and loot. The center of the structure has a burnt out [nether reactor core](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Reactor), emanating an energy that the [reactive seeker](https://github.com/CreeperMagnet/the-creepers-code/wiki/Reactive-Seeker) can pick up.
+
+The structure contains many magma cube spawners, and rewards at least 13 ancient debris. The structure has many winding hallways, so be sure to bring plenty of blocks to keep track of where you've been.
+
+It also has archaeology with 3 [nether brick pottery sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Brick-Pottery): "Armor", "Core", and "Molten", as well as netherite upgrades. If the [armor trim addon](https://github.com/CreeperMagnet/the-creepers-code/wiki/Armor-Trim-Addon) is installed, the "Remnant" armor trim can also be found in the structure's loot.

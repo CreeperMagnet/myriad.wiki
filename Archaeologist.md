@@ -2,14 +2,24 @@ The archaeologist is a new villager that uses the [pottery table](https://github
 
 Its trades are listed on the following pages.
 
-Level 1: Emeralds -> sand, red sand, or gravel; Emeralds -> enchanted brush
+Level 1: 1 emerald -> 4 sand, red sand, or gravel; 7-10 emeralds -> enchanted brush
 
-Level 2: Clay balls -> emerald; Emeralds -> blank decorated pot
+Level 2: 10 copper ingots -> 1 emerald; 1 emerald -> decorated pot
 
-Level 3: Emerald -> concrete powder; Feathers -> emerald
+Level 3: 1 emerald -> 4 random concrete powder; 12 feathers -> 1 emerald
 
-Level 4: Emeralds -> "Friend" pottery sherd (enabling [pottery sherd renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pottery-Sherd-Renewability)); Emeralds + compass -> trail ruins explorer map
+Level 4: 1 emerald -> 4 calcite, deepslate, or tuff; 10-24 emeralds -> enchanted diamond shovel
 
-Level 5: Random trail ruins armor trim [smithing template](https://github.com/CreeperMagnet/the-creepers-code/wiki/Smithing-Template-Renewability)
+Level 5: 20-30 emeralds and a compass -> explorer map to an archaeology site based on the biome outfit the villager has.
 
-When you have hero of the village, archaeologists will give you sniffer eggs and "friend" pottery sherds.
+The structure for each biome outfit is listed on the next page.
+
+Taiga/Plains: Trail Ruins
+Snowy: [Ancient City](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ancient-City-Archaeology)
+Jungle: [Jungle Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jungle-Temple-Rework)
+Desert: Desert Temple, [Desert Well](https://github.com/CreeperMagnet/the-creepers-code/wiki/Desert-Well-Rework)
+Swamp: Ocean Ruins
+Savanna: [Badlands Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Badlands-Temple)
+The [villager rework pack](https://minecraft.wiki/w/Villager_Trade_Rebalance) is very helpful for this feature.
+
+When you have hero of the village, archaeologists will give you bricks, decorated pots, and brushes.

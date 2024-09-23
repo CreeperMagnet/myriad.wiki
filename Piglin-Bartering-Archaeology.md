@@ -1,0 +1,1 @@
+Piglins can now rarely barter suspicious gravel instead of normal gravel, which can contain 1 of 3 [nether brick pottery sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Brick-Pottery): "Beast", "Hunter", or "Ranger". It can also rarely have the "Snout" armor trim, making it renewable.

@@ -1,1 +1,1 @@
-Chains can now be climbed like ladders. Very simple feature, but fun for builds and stuff.
+Chains can now be climbed like ladders. Very simple feature, but fun for builds.

@@ -1,3 +1,1 @@
-When eaten, these petals give regeneration II for 8 seconds, as well as slowness II for 30 seconds. Very powerful healing, but at the cost of your mobility.
-
-Frostbloom petals drop from [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed, and are dropped by strays 5% of the time and by [iceologers](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer) 50% of the time. They can be made into a [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) too.
+When eaten, these petals give regeneration II for 8s and slowness II for 30s. Very powerful healing, but at the cost of your mobility. They drop from [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed. They can be made into a [tea](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tea) too.

@@ -1,0 +1,1 @@
+When riding any mount and wearing frost walker boots, the mount will also leave a trail of ice. Makes horses much more useful, and prevents your striders from taking damage from the cold water.

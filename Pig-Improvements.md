@@ -1,1 +1,1 @@
-In order to make pigs a better mob and allow them to keep up with other livestock, they will now have 2-3 babies when breeding rather than just one. The chance for 3 babies at once is 50%.
+In order to make pigs a better mob and allow them to keep up with other livestock, they will now have 2-3 babies when breeding rather than just one. The chance for 3 babies at once is 50%. They also have a 1/256 chance to have 8 babies at once.

@@ -39,7 +39,7 @@ Pitcher Plant: Infested
 
 Armadillo Scute: Weaving
 
-Turtle Scute: Wind Charged
+Breeze Rod: Wind Charged
 
 Tadpole Bucket: Oozing
 

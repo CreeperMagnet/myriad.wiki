@@ -1,0 +1,1 @@
+Gilded blackstone has been reworked to function similarly to an ore. It now drops the same amount of nuggets as nether gold ore, and can be smelted down to an ingot when silk-touched into its block form.

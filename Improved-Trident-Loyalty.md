@@ -1,1 +1,0 @@
-The loyalty enchantment now allows tridents to return even when you accidentally throw them into the void.

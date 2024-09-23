@@ -1,1 +1,0 @@
-When riding a horse, skeleton horse, or donkey and wearing frost walker boots, the horse will also leave a trail of ice.

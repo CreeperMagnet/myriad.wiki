@@ -1,0 +1,1 @@
+The ancient city now has small archaeology sections, which include the "Mourner" and "Plenty" pottery sherds (transferred from the [cold ocean ruin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Ruin-Archaeology-Rework)), along with swift sneak books, the "Ward" trim, and the "Silence" trim (incredibly rarely.)

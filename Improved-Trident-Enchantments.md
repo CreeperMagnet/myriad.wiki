@@ -1,0 +1,1 @@
+The loyalty enchantment now allows tridents to return even when you accidentally throw them into the void. Also, impaling now deals more damage to mobs in water or rain instead of just aquatic mobs.

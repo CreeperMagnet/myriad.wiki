@@ -1,4 +1,4 @@
-Small bubble pop particles now spawn around fishing bobbers if the area you're fishing in is too small to yield treasure. This feature is especially helpful for [swift sneak renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Swift-Sneak-Renewability).
+Small bubble pop particles now spawn around fishing bobbers if the area you're fishing in is too small to yield treasure. Makes sure you're not missing out on treasure from your fishing sessions!
 
 [[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/fishing_treasure_particles.png]]
 

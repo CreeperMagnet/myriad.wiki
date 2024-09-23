@@ -1,0 +1,1 @@
+The desert well has been slightly reworked. Its loot now has enchanted fishing rods, metal nuggets, emeralds, and the dune armor trim. It also has two layers of suspicious sand rather than one.

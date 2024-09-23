@@ -1,0 +1,1 @@
+Massive veins of [gilded blackstone](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gilded-Blackstone-Rework) now spawn rarely in basalt deltas, with small amounts of raw gold blocks hidden below the ore surface. These veins can have >3000 blocks of gilded blackstone, so keep an eye out in your local basalt deltas!

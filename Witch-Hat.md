@@ -10,7 +10,9 @@ Ghast: Drops 2 more ghast tears & 2 more gunpowder
 
 Phantom: Drops 2 more phantom membrane
 
-Magma Cube: Drops 2 more magma cream (only if large/medium)
+Magma Cube: Drops 2 more magma cream
+
+Breeze: Drops 2 more breeze rods
 
 Spiders: Drop 2 more spider eyes
 

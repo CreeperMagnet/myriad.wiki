@@ -1,5 +1,3 @@
-Jungle temples have been reworked with more rooms and a whole underground area. At the end, the [cursed crown](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cursed-Crown) awaits, giving you mining fatigue until it is collected. To get to the lower sections of the temple, you must solve a lever puzzle.
+Jungle temples have been reworked to include have slightly better traps, loot, and puzzles. It rewards slightly more loot, along with emerald blocks sometimes hidden throughout. It also has an archaeology section now.
 
-[[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/jungle_temple_rework.png]]
-
-The outside of the temple. Maybe those pillars could represent something...
+The archaeology section contains 3 sherds: "Angler", "Shelter", and "Snort", all transferred from the [warm ocean ruin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Ruin-Archaeology-Rework). This section is also now the only place you can find the wild armor trim, rather than in the structure's chests.

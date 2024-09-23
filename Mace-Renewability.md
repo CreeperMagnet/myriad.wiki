@@ -1,0 +1,1 @@
+Zombies and husks spawning from ominous trial spawners now have a rare chance to spawn holding a heavily damaged wind burst I mace, which they drop 10% of the time. Renewable, but very very difficult. Good luck.

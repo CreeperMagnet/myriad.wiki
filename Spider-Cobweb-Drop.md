@@ -1,1 +1,0 @@
-Spiders and cave spiders now have a 2.5% chance to drop a cobweb on death, making cobwebs renewable.
