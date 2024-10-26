@@ -2,4 +2,4 @@ The wrench is a useful tool used to rotate lots of blocks. Chests, pillars, logs
 
 [[recipes/wrench.png]]
 
-Yay, more things to make with copper!
+Yay, more things to make with copper! It is also repaired with copper.

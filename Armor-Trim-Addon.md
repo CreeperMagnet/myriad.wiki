@@ -8,4 +8,6 @@ Barren: Found in [badlands temple](https://github.com/CreeperMagnet/the-creepers
 
 Interloper: Found in [refuge remains](https://github.com/CreeperMagnet/the-creepers-code/wiki/Refuge-Remains) archaeology
 
-Remnant: Found in the [secret structure](https://github.com/CreeperMagnet/the-creepers-code/wiki/Quarry-Remnant) you can find using the [reactive seeker](https://github.com/CreeperMagnet/the-creepers-code/wiki/Reactive-Seeker).
+Secret Trim: Found in the [secret structure](https://github.com/CreeperMagnet/the-creepers-code/wiki/Quarry-Remnant) you can find using the [reactive seeker](https://github.com/CreeperMagnet/the-creepers-code/wiki/Reactive-Seeker).
+
+Good luck finding them all!

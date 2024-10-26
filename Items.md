@@ -7,7 +7,6 @@
 * [Boomerang](https://github.com/CreeperMagnet/the-creepers-code/wiki/Boomerang)
 * [Cursed Crown](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cursed-Crown)
 * [Diluted Potions](https://github.com/CreeperMagnet/the-creepers-code/wiki/Diluted-Potions)
-* [Dyed Bundles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Dyed-Bundles)
 * [Echo Shard Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Echo-Shard-Renewability)
 * [Enchanted Golden Carrot](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanted-Golden-Carrot)
 * [Potion of Fortitude](https://github.com/CreeperMagnet/the-creepers-code/wiki/Potion-of-Fortitude)
