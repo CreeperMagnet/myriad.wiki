@@ -1,1 +1,3 @@
 The desert well has been slightly reworked. Its loot now has enchanted fishing rods, metal nuggets, emeralds, and the dune armor trim. It also has two layers of suspicious sand rather than one.
+
+Desert [archaeologist](https://github.com/CreeperMagnet/the-creepers-code/wiki/Archaeologist) villagers (those with a desert outfit, found in desert villages) also trade a map to this structure if you can't find one in the vast desert.

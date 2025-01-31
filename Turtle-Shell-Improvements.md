@@ -1,1 +1,1 @@
-Turtle shells have received two important changes. Turtle scutes now take 20 minutes to despawn, and turtle shells now give you 30 seconds of water breathing when on your head, rather than 10.
+Turtle shells have received two important changes. Turtle scutes now take 20 minutes to despawn, and turtle shells now give you 30 seconds of water breathing when equipped, rather than 10.

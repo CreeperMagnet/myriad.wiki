@@ -3,6 +3,7 @@
 * [Badlands Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Badlands-Temple)
 * [Crashed End Ship](https://github.com/CreeperMagnet/the-creepers-code/wiki/Crashed-End-Ship)
 * [Desert Well Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Desert-Well-Rework)
+* [End City Loot Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/End-City-Loot-Improvements)
 * [Jungle Temple Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jungle-Temple-Rework)
 * [Nether Gold Ore Vein](https://github.com/CreeperMagnet/the-creepers-code/wiki/Nether-Gold-Ore-Vein)
 * [Ocean Monument Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Monument-Rework)

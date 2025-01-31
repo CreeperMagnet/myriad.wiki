@@ -25,4 +25,4 @@ Creeper: Drops 2 more gunpowder
 [[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/witch_hat.png]]
 
 Quite a fashion statement!
-A perfect outfit for your next brewing session.
+It can also be dyed if you want to make sure it matches your outfit.

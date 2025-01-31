@@ -1,1 +1,1 @@
-The glazed terracotta recipes are now grouped in the furnace, rather than taking up 16 different spaces.
+The glazed terracotta recipes are now grouped in the furnace recipe book, rather than taking up 16 different spaces.

@@ -1,4 +1,4 @@
-The crashed end ship is a new structure that spawns rarely in the outer end islands, and contains the [gobblerift](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gobblerift) and minor loot as its cargo. It has been worn down with time and become infested with endermites.
+The crashed end ship is a new rare end structure that contains a heavily damaged, unenchantable, irrepairable elytra, 2 loot chests, and plenty of endermites. A good way to break up the tedium of the end with some flight.
 
 [[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/crashed_end_ship.png]]
 

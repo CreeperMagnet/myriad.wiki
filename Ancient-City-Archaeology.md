@@ -1,1 +1,3 @@
 The ancient city now has small archaeology sections, which include the "Mourner" and "Plenty" pottery sherds (transferred from the [cold ocean ruin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Ruin-Archaeology-Rework)), along with swift sneak books, the "Ward" trim, and the "Silence" trim (incredibly rarely.)
+
+Snowy [archaeologist](https://github.com/CreeperMagnet/the-creepers-code/wiki/Archaeologist) villagers (those with a snowy outfit, found in snowy villages) will sell a map to ancient cities, giving you a better method than "dig around under snowy mountains" to find them.

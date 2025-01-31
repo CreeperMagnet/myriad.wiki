@@ -1,0 +1,1 @@
+You can now find [gobblerift seeds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Gobblerift) in end cities, as well as iron axes, diamond axes, lapis lazuli, and name tags. These items replace the inventory-clogging horse armors, beetroot seeds, and saddles previously found here.
