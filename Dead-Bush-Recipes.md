@@ -1,0 +1,1 @@
+You can now smelt bushes or firefly bushes to make dead bushes, similarly to how leaf litter is crafted. When smelting firefly bushes, you get slightly more experience due to all those fireflies you're killing! How grim.

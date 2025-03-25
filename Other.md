@@ -2,6 +2,7 @@
 * [Accessible Music Discs](https://github.com/CreeperMagnet/the-creepers-code/wiki/Accessible-Music-Discs)
 * [Biome-Based Fishing](https://github.com/CreeperMagnet/the-creepers-code/wiki/Biome-Based-Fishing)
 * [Compendium Guide](https://github.com/CreeperMagnet/the-creepers-code/wiki/Compendium-Guide)
+* [Dry Grass Beetroot Seeds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Dry-Grass-Beetroot-Seeds)
 * [Emoji](https://github.com/CreeperMagnet/the-creepers-code/wiki/Emoji)
 * [Fishing Treasure Particles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fishing-Treasure-Particles)
 * [Frost Walker Mounts](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frost-Walker-Mounts)

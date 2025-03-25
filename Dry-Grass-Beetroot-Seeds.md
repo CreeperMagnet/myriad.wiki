@@ -1,0 +1,1 @@
+Short and tall dry grass now both have a chance to drop beetroot seeds, similarly to how grass can drop wheat seeds.
