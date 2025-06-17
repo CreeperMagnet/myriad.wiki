@@ -1,0 +1,1 @@
+You can now dye your compasses all 16 colors. When dyed, they no longer have the enchantment glint, so they are more easily readable. When dyed, they maintain the lodestone that they are tracking and any custom name you may have given them.

@@ -1,0 +1,1 @@
+To incentivize the difficult, dangerous task of breeding hoglins, they will now have 2-3 babies when breeding rather than just one. The chance for 3 babies at once is 50%. They also have a 1/256 chance to have 8 babies at once.

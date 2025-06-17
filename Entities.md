@@ -8,6 +8,7 @@
 * [Enchanter](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter)
 * [Geomancer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Geomancer)
 * [Glow Lichen Zombie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Glow-Lichen-Zombie)
+* [Hoglin Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Hoglin-Improvements)
 * [Iceologer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer)
 * [Increased Shulker Drops](https://github.com/CreeperMagnet/the-creepers-code/wiki/Increased-Shulker-Drops)
 * [More Sniffer Loot](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Sniffer-Loot)

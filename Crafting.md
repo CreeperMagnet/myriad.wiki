@@ -1,4 +1,5 @@
 
+* [Consistent Dye Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Dye-Recipes)
 * [Consistent Loom Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Loom-Recipe)
 * [Consistent Rib Armor Trim Duplication](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Rib-Armor-Trim-Duplication)
 * [Consistent Stair Recipe Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Consistent-Stair-Recipe-Yield)
@@ -10,7 +11,6 @@
 * [Grouped Glazed Terracotta Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Grouped-Glazed-Terracotta-Recipes)
 * [Improved Prismarine Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Prismarine-Recipes)
 * [Increased Chain Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Increased-Chain-Yield)
-* [Logical White Tulip Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Logical-White-Tulip-Recipe)
 * [More Mossy Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mossy-Recipes)
 * [More Stonecutter Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stonecutter-Recipes)
 * [More Stone Substitutions](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stone-Substitutions)
