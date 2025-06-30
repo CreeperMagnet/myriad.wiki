@@ -1,0 +1,1 @@
+You can now dye both books and quills as well as signed books. When dyed, they no longer have the enchantment glint, so they are more easily readable. They also keep anything you may have written in them and their title.

@@ -1,1 +1,1 @@
-If you type "/trigger tcc.emoji" in chat, a menu will come up with many various emoji you can click to print out. Each emoji has its own number as well. For example, running "/trigger tcc.emoji set 3" makes an angry emoji. Express yourself!
+If you type "/trigger tcc.emoji" in chat, a menu will come up with many various emoji you can click to print out. You can also press the "G" (or whatever you have quick actions bound to) key on your keyboard to bring up this menu. Have fun!
