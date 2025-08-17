@@ -1,5 +1,1 @@
-Enchanted golden carrots give you night vision for 15 minutes. They give the same amount of hunger as a normal golden carrot.
-
-[[recipes/enchanted_golden_carrot.png]]
-
-Same recipe as normal golden carrots, but with gold ingots instead of gold nuggets.
+Enchanted golden carrots give you night vision for 40 minutes. They give the same amount of hunger as golden carrots. They are found in [mansion](https://github.com/CreeperMagnet/the-creepers-code/wiki/Woodland-Mansion-Rework) and [badlands temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Badlands-Temple) chests in groups of 2-3, and also found in [ancient city archaeology](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ancient-City-Archaeology).

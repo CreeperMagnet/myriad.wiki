@@ -5,7 +5,6 @@
 * [Dry Grass Beetroot Seeds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Dry-Grass-Beetroot-Seeds)
 * [Emoji](https://github.com/CreeperMagnet/the-creepers-code/wiki/Emoji)
 * [Fishing Treasure Particles](https://github.com/CreeperMagnet/the-creepers-code/wiki/Fishing-Treasure-Particles)
-* [Frost Walker Mounts](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frost-Walker-Mounts)
 * [Improved Trident Enchantments](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Trident-Enchantments)
 * [Mace Renewability](https://github.com/CreeperMagnet/the-creepers-code/wiki/Mace-Renewability)
 * [Silk Touch Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Silk-Touch-Improvements)

@@ -18,6 +18,7 @@
 * [Golden Apple Pie](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Apple-Pie)
 * [Golden Chorus Fruit](https://github.com/CreeperMagnet/the-creepers-code/wiki/Golden-Chorus-Fruit)
 * [Heartbeet](https://github.com/CreeperMagnet/the-creepers-code/wiki/Heartbeet)
+* [Horse Armor Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Horse-Armor-Improvements)
 * [Locket of Learning](https://github.com/CreeperMagnet/the-creepers-code/wiki/Locket-of-Learning)
 * [More Suspicious Stews](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Suspicious-Stews)
 * [Paintbrush](https://github.com/CreeperMagnet/the-creepers-code/wiki/Paintbrush)

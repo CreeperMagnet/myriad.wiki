@@ -14,4 +14,5 @@
 * [More Mossy Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mossy-Recipes)
 * [More Stonecutter Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stonecutter-Recipes)
 * [More Stone Substitutions](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stone-Substitutions)
+* [Rooted Dirt Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Rooted-Dirt-Recipe)
 * [Sculk Recipe](https://github.com/CreeperMagnet/the-creepers-code/wiki/Sculk-Recipe)
