@@ -1,0 +1,1 @@
+Spyglasses, brushes, trial keys, and ominous trial keys can now be smelted down into copper nuggets. Good if you have a few extras you have no use for.

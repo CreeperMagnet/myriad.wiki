@@ -12,6 +12,7 @@
 * [Iceologer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Iceologer)
 * [Increased Shulker Drops](https://github.com/CreeperMagnet/the-creepers-code/wiki/Increased-Shulker-Drops)
 * [More Sniffer Loot](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Sniffer-Loot)
+* [More Undead Nugget Drops](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Undead-Nugget-Drops)
 * [Piglin Bartering Archaeology](https://github.com/CreeperMagnet/the-creepers-code/wiki/Piglin-Bartering-Archaeology)
 * [Pig Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pig-Improvements)
 * [Ravager Sentry Armor Trim Drop](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ravager-Sentry-Armor-Trim-Drop)
@@ -19,5 +20,4 @@
 * [Sprouter](https://github.com/CreeperMagnet/the-creepers-code/wiki/Sprouter)
 * [Wandering Trader Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Wandering-Trader-Rework)
 * [Wandering Witch](https://github.com/CreeperMagnet/the-creepers-code/wiki/Wandering-Witch)
-* [Zombie Iron Nugget Drop](https://github.com/CreeperMagnet/the-creepers-code/wiki/Zombie-Iron-Nugget-Drop)
 * [Zombie Villager Emerald Drop](https://github.com/CreeperMagnet/the-creepers-code/wiki/Zombie-Villager-Emerald-Drop)

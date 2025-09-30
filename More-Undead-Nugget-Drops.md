@@ -1,0 +1,1 @@
+Zombies and husks now drop 0-1 iron nuggets on death. Drowned do the same, but with copper nuggets. This allows for cheap early-game farms for copper & iron, and adds some consistency with zombified piglins.

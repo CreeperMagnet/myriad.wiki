@@ -11,6 +11,7 @@
 * [Grouped Glazed Terracotta Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Grouped-Glazed-Terracotta-Recipes)
 * [Improved Prismarine Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/Improved-Prismarine-Recipes)
 * [Increased Chain Yield](https://github.com/CreeperMagnet/the-creepers-code/wiki/Increased-Chain-Yield)
+* [More Copper Smeltables](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Copper-Smeltables)
 * [More Mossy Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Mossy-Recipes)
 * [More Stonecutter Recipes](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stonecutter-Recipes)
 * [More Stone Substitutions](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stone-Substitutions)

@@ -1,1 +1,0 @@
-Zombies and husks now drop 0-1 iron nuggets on death, similarly to zombified piglins. This allows for a bit more early-game iron intake and enables a very simple (but inefficient) iron farm using a zombie spawner.
