@@ -2,6 +2,7 @@
 * [Ancient City Archaeology](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ancient-City-Archaeology)
 * [Badlands Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Badlands-Temple)
 * [Crashed End Ship](https://github.com/CreeperMagnet/the-creepers-code/wiki/Crashed-End-Ship)
+* [Creaking Crypt](https://github.com/CreeperMagnet/the-creepers-code/wiki/Creaking-Crypt)
 * [Desert Well Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Desert-Well-Rework)
 * [End City Loot Improvements](https://github.com/CreeperMagnet/the-creepers-code/wiki/End-City-Loot-Improvements)
 * [Jungle Temple Rework](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jungle-Temple-Rework)

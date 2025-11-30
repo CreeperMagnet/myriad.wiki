@@ -1,6 +1,6 @@
 The woodland mansion has been completely reworked, to include lots of new rooms, better loot, and [enchanters](https://github.com/CreeperMagnet/the-creepers-code/wiki/Enchanter). The main reward for the mansion, the [locket of learning](https://github.com/CreeperMagnet/the-creepers-code/wiki/Locket-of-Learning), is located in the hidden basement section. Keep an eye out for hidden rooms!
 
-The basement section also includes hidden archaeology rooms with the "Blade" and "Explorer" pottery sherds (transferred from the [cold ocean ruin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Ruin-Archaeology-Rework)). These rooms are also the only place to find the "Vex" armor trim. Look for cracked walls!
+The basement also has hidden archaeology rooms with the "Moon", "Shade", and "Slumber" [resin brick sherds](https://github.com/CreeperMagnet/the-creepers-code/wiki/Resin-Brick-Pottery), as well as a map to the [creaking crypt](https://github.com/CreeperMagnet/the-creepers-code/wiki/Creaking-Crypt). This is also the only place to find the "Vex" armor trim. Look for cracks in the walls!
 
 [[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/woodland_mansion_rework.0.png]]
 

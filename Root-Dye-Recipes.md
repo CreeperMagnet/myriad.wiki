@@ -1,0 +1,1 @@
+You can now smelt warped roots into cyan dye, crimson roots into red dye, and hanging roots into brown dye. This gives you an alternative source of these dyes, albeit for a bit higher cost of smelting instead of just simple crafting.

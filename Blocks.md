@@ -21,6 +21,7 @@
 * [Phantom Item Frame](https://github.com/CreeperMagnet/the-creepers-code/wiki/Phantom-Item-Frame)
 * [Pottery Table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pottery-Table)
 * [Prismarine Pottery](https://github.com/CreeperMagnet/the-creepers-code/wiki/Prismarine-Pottery)
+* [Resin Brick Pottery](https://github.com/CreeperMagnet/the-creepers-code/wiki/Resin-Brick-Pottery)
 * [Soul Conductor](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soul-Conductor)
 * [Soul Seer](https://github.com/CreeperMagnet/the-creepers-code/wiki/Soul-Seer)
 * [Waxed Note Blocks](https://github.com/CreeperMagnet/the-creepers-code/wiki/Waxed-Note-Blocks)

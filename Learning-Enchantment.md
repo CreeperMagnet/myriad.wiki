@@ -1,0 +1,1 @@
+Learning is a new sword enchantment. It has 3 levels, and multiplies the amount of experience from killing mobs. 33% more on level 1, 66% on level 2, and 100% on level 3 (effectively doubling the amount). It is incompatible with looting.

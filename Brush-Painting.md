@@ -1,0 +1,1 @@
+You can now paint dyeable blocks with a brush by holding a brush in one hand, and dye in the other. This does not consume dye, but will consume brush durability. This also works with the brush in the offhand, letting you use your hotbar as a palette.
