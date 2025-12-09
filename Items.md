@@ -6,6 +6,7 @@
 * [Potion of Blind Rage](https://github.com/CreeperMagnet/the-creepers-code/wiki/Potion-of-Blind-Rage)
 * [Boomerang](https://github.com/CreeperMagnet/the-creepers-code/wiki/Boomerang)
 * [Brush Painting](https://github.com/CreeperMagnet/the-creepers-code/wiki/Brush-Painting)
+* [Craftable Nautilus Armor](https://github.com/CreeperMagnet/the-creepers-code/wiki/Craftable-Nautilus-Armor)
 * [Crescent Banner Pattern](https://github.com/CreeperMagnet/the-creepers-code/wiki/Crescent-Banner-Pattern)
 * [Cursed Crown](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cursed-Crown)
 * [Diluted Potions](https://github.com/CreeperMagnet/the-creepers-code/wiki/Diluted-Potions)
