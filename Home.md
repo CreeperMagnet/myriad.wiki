@@ -1,6 +1,6 @@
-# **About TCC**
+# **About**
 
-The Creeper's Code is a large vanilla+ Minecraft datapack, dedicated to pushing the boundaries of datapacks, all while maintaining a seamless survival experience.
+Myriad is a large vanilla+ Minecraft datapack, dedicated to pushing the boundaries of datapacks, all while maintaining a seamless survival experience.
 
 # **How to Play**
 
@@ -17,4 +17,4 @@ The first, this wiki. You can see sorted categories on the sidebar to the right.
 
 This wiki is complete, but not the best at conveying information.
 
-The second, the compendium, the in-game guidebook. To get a compendium in-game, craft gunpowder and a book together. You also spawn with one. The compendium gives the best experience for learning about TCC. 
+The second, the compendium, the in-game guidebook. To get a compendium in-game, craft gunpowder and a book together. You also spawn with one. The compendium gives the best experience for learning about Myriad. 
