@@ -1,1 +1,1 @@
-Bat wings are dropped by bats in amounts of 1-2, and can be crafted into leather. Cats can also bring them as their [morning gifts](https://github.com/CreeperMagnet/the-creepers-code/wiki/Cat-Improvements). Helpful for early-game leather!
+Bat wings are dropped by bats in amounts of 1-2, and can be crafted into leather. Cats can also bring them as their [morning gifts](https://github.com/CreeperMagnet/myriad/wiki/Cat-Improvements). Helpful for early-game leather!

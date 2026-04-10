@@ -1,1 +1,1 @@
-The rarities of fish now depend on the biome you're in. Salmon are four times as common in rivers, tropical fish and pufferfish are twice as common in warm oceans, and [swordfish](https://github.com/CreeperMagnet/the-creepers-code/wiki/Swordfish) are twice as common in frozen oceans.
+The rarities of fish now depend on the biome you're in. Salmon are four times as common in rivers, tropical fish and pufferfish are twice as common in warm oceans, and [swordfish](https://github.com/CreeperMagnet/myriad/wiki/Swordfish) are twice as common in frozen oceans.

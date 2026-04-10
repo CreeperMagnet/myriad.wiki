@@ -11,5 +11,5 @@ Wandering traders have now been completely reworked. They now have the following
 
 7. Four emeralds for ocean items (Coral plants, sea pickles, kelp, nautilus shells, turtle eggs)
 
-8. Five emeralds for a bucketed mob ([snail](https://github.com/CreeperMagnet/the-creepers-code/wiki/Snail), axolotl, fish, tadpole)
+8. Five emeralds for a bucketed mob ([snail](https://github.com/CreeperMagnet/myriad/wiki/Snail), axolotl, fish, tadpole)
 All trades have four uses except the bucketed mob trade.

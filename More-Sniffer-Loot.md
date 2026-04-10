@@ -1,1 +1,1 @@
-Sniffers now dig up 1-3 ancient seeds at a time, rather than just one at a time. They can also dig up [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when in [tundra keeps](https://github.com/CreeperMagnet/the-creepers-code/wiki/Tundra-Keep).
+Sniffers now dig up 1-3 ancient seeds at a time, rather than just one at a time. They can also dig up [frostblooms](https://github.com/CreeperMagnet/myriad/wiki/Frostbloom) when in [tundra keeps](https://github.com/CreeperMagnet/myriad/wiki/Tundra-Keep).

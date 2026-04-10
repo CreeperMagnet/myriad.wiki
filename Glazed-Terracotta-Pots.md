@@ -2,7 +2,7 @@
 
 Glazed terracotta pots are new decorative blocks with 16 fun variants to make!
 
-[[https://github.com/CreeperMagnet/the-creepers-code/blob/master/resourcepack/assets/tcc.compendium/textures/images/glazed_terracotta_pots.png]]
+[[https://github.com/CreeperMagnet/myriad/blob/master/resourcepack/assets/myriad.compendium/textures/images/glazed_terracotta_pots.png]]
 
 All 16 colors of glazed terracotta pot.
 

@@ -1,1 +1,1 @@
-When a sculk shrieker that can summon wardens is triggered, any amethyst clusters hit by its shriek particles will be broken and have a 25% chance to drop an echo shard. Very useful for many of the items in TCC that require echo shards.
+When a sculk shrieker that can summon wardens is triggered, any amethyst clusters hit by its shriek particles will be broken and have a 25% chance to drop an echo shard. Very useful for many of the items in myriad that require echo shards.

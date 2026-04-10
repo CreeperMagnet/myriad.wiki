@@ -1,4 +1,4 @@
-The archaeologist is a new villager that uses the [pottery table](https://github.com/CreeperMagnet/the-creepers-code/wiki/Pottery-Table) as its workstation.
+The archaeologist is a new villager that uses the [pottery table](https://github.com/CreeperMagnet/myriad/wiki/Pottery-Table) as its workstation.
 
 Its trades are listed on the following pages.
 
@@ -15,11 +15,11 @@ Level 5: 20-30 emeralds and a compass -> explorer map to an archaeology site bas
 The structure for each biome outfit is listed on the next page.
 
 Taiga/Plains: Trail Ruins
-Snowy: [Ancient City](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ancient-City-Archaeology)
-Jungle: [Jungle Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Jungle-Temple-Rework)
-Desert: Desert Temple, [Desert Well](https://github.com/CreeperMagnet/the-creepers-code/wiki/Desert-Well-Rework)
+Snowy: [Ancient City](https://github.com/CreeperMagnet/myriad/wiki/Ancient-City-Archaeology)
+Jungle: [Jungle Temple](https://github.com/CreeperMagnet/myriad/wiki/Jungle-Temple-Rework)
+Desert: Desert Temple, [Desert Well](https://github.com/CreeperMagnet/myriad/wiki/Desert-Well-Rework)
 Swamp: Ocean Ruins
-Savanna: [Badlands Temple](https://github.com/CreeperMagnet/the-creepers-code/wiki/Badlands-Temple)
+Savanna: [Badlands Temple](https://github.com/CreeperMagnet/myriad/wiki/Badlands-Temple)
 The [villager rework pack](https://minecraft.wiki/w/Villager_Trade_Rebalance) is very helpful for this feature.
 
 When you have hero of the village, archaeologists will give you bricks, decorated pots, and brushes.

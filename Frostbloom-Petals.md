@@ -1,1 +1,1 @@
-When eaten, these petals give regeneration II for 8 seconds and slowness II for 30 seconds. Very powerful healing, but at the cost of your mobility. They drop from [frostblooms](https://github.com/CreeperMagnet/the-creepers-code/wiki/Frostbloom) when bone-mealed.
+When eaten, these petals give regeneration II for 8 seconds and slowness II for 30 seconds. Very powerful healing, but at the cost of your mobility. They drop from [frostblooms](https://github.com/CreeperMagnet/myriad/wiki/Frostbloom) when bone-mealed.

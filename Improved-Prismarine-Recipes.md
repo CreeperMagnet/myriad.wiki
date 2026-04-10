@@ -1,6 +1,6 @@
 The recipes for prismarine bricks, dark prismarine, and sea lanterns have been tweaked to be more consistent with other blocks.
 
-Additionally, prismarine can now be [stonecut](https://github.com/CreeperMagnet/the-creepers-code/wiki/More-Stonecutter-Recipes) into prismarine bricks.
+Additionally, prismarine can now be [stonecut](https://github.com/CreeperMagnet/myriad/wiki/More-Stonecutter-Recipes) into prismarine bricks.
 
 [[recipes/improved_prismarine_recipes.0.png]]
 

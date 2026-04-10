@@ -1,1 +1,1 @@
-If you type "/trigger tcc.emoji" in chat, a menu will come up with many various emoji you can click to print out. You can also press the "G" (or whatever you have quick actions bound to) key on your keyboard to bring up this menu. Have fun!
+If you type "/trigger myriad.emoji" in chat, a menu will come up with many various emoji you can click to print out. You can also press the "G" (or whatever you have quick actions bound to) key on your keyboard to bring up this menu. Have fun!

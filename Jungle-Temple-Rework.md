@@ -1,5 +1,5 @@
 Jungle temples have been reworked to include have slightly better traps, loot, and puzzles. It rewards slightly more loot, along with emerald blocks sometimes hidden throughout. It also has an archaeology section now.
 
-The archaeology section contains 3 sherds: "Angler", "Shelter", and "Snort", all transferred from the [warm ocean ruin](https://github.com/CreeperMagnet/the-creepers-code/wiki/Ocean-Ruin-Archaeology-Rework). This section is also now the only place you can find the wild armor trim, rather than in the structure's chests.
+The archaeology section contains 3 sherds: "Angler", "Shelter", and "Snort", all transferred from the [warm ocean ruin](https://github.com/CreeperMagnet/myriad/wiki/Ocean-Ruin-Archaeology-Rework). This section is also now the only place you can find the wild armor trim, rather than in the structure's chests.
 
-Jungle [archaeologist](https://github.com/CreeperMagnet/the-creepers-code/wiki/Archaeologist) villagers (those with a jungle outfit, found in [sparse jungle villages](https://github.com/CreeperMagnet/the-creepers-code/wiki/Sparse-Jungle-Village)) also trade a map to this structure if you can't find one in the dense jungle.
+Jungle [archaeologist](https://github.com/CreeperMagnet/myriad/wiki/Archaeologist) villagers (those with a jungle outfit, found in [sparse jungle villages](https://github.com/CreeperMagnet/myriad/wiki/Sparse-Jungle-Village)) also trade a map to this structure if you can't find one in the dense jungle.
