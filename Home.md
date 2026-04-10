@@ -1,4 +1,4 @@
-# **About Myriad**
+# **About**
 
 Myriad is a large vanilla+ Minecraft datapack, dedicated to pushing the boundaries of datapacks, all while maintaining a seamless survival experience.
 
